@@ -1,0 +1,145 @@
+[
+  {
+    "id": "ecuatii-in-c-11-01",
+    "tip": "simplu",
+    "intrebare": "Rezolvă în $\\mathbb C$: $z^2=-1$.",
+    "variante": [
+      "$z=i$",
+      "nu are soluții",
+      "$z=\\pm1$",
+      "$z=\\pm i$"
+    ],
+    "corect": 3,
+    "explicatie": "$i^2=-1$ și $(-i)^2=-1$."
+  },
+  {
+    "id": "ecuatii-in-c-11-02",
+    "tip": "simplu",
+    "intrebare": "Rezolvă în $\\mathbb C$: $z^2=-9$.",
+    "variante": [
+      "$z=\\pm3$",
+      "$z=3i$",
+      "nu are soluții",
+      "$z=\\pm3i$"
+    ],
+    "corect": 3,
+    "explicatie": "$(3i)^2=-9$."
+  },
+  {
+    "id": "ecuatii-in-c-11-03",
+    "tip": "simplu",
+    "intrebare": "Rezolvă în $\\mathbb C$: $z^2+16=0$.",
+    "variante": [
+      "nu are soluții",
+      "$z=\\pm16i$",
+      "$z=\\pm4i$",
+      "$z=\\pm4$"
+    ],
+    "corect": 2,
+    "explicatie": "$z^2=-16$."
+  },
+  {
+    "id": "ecuatii-in-c-11-04",
+    "tip": "simplu",
+    "intrebare": "Dacă $\\Delta<0$, în $\\mathbb C$ ecuația de gradul II are:",
+    "variante": [
+      "două soluții",
+      "o infinitate de soluții",
+      "nicio soluție",
+      "o soluție"
+    ],
+    "corect": 0,
+    "explicatie": "Soluțiile sunt complexe conjugate."
+  },
+  {
+    "id": "ecuatii-in-c-11-05",
+    "tip": "simplu",
+    "intrebare": "Dacă $\\Delta=-4$, atunci $\\sqrt\\Delta$ în $\\mathbb C$ se scrie:",
+    "variante": [
+      "$\\pm2i$",
+      "$-2$",
+      "$\\pm4i$",
+      "$\\pm2$"
+    ],
+    "corect": 0,
+    "explicatie": "$(2i)^2=-4$."
+  },
+  {
+    "id": "ecuatii-in-c-11-06",
+    "tip": "simplu",
+    "intrebare": "O soluție a ecuației cu coeficienți reali este $2+3i$. Cealaltă este:",
+    "variante": [
+      "$-2-3i$",
+      "$3+2i$",
+      "$-2+3i$",
+      "$2-3i$"
+    ],
+    "corect": 3,
+    "explicatie": "Soluțiile sunt conjugate."
+  },
+  {
+    "id": "ecuatii-in-c-11-07",
+    "tip": "simplu",
+    "intrebare": "Pentru $z^2-2z+5=0$, $\\Delta=$",
+    "variante": [
+      "$16$",
+      "$-16$",
+      "$-20$",
+      "$24$"
+    ],
+    "corect": 1,
+    "explicatie": "$4-20=-16$."
+  },
+  {
+    "id": "ecuatii-in-c-11-08",
+    "tip": "simplu",
+    "intrebare": "Pentru $z^2-2z+5=0$, soluțiile sunt:",
+    "variante": [
+      "$1\\pm4i$",
+      "$2\\pm i$",
+      "$1\\pm2i$",
+      "$-1\\pm2i$"
+    ],
+    "corect": 2,
+    "explicatie": "$\\dfrac{2\\pm4i}2$."
+  },
+  {
+    "id": "ecuatii-in-c-11-09",
+    "tip": "simplu",
+    "intrebare": "Rezolvă în $\\mathbb C$: $z+2i=5$.",
+    "variante": [
+      "$z=5+2i$",
+      "$z=5-2i$",
+      "$z=3i$",
+      "$z=-5+2i$"
+    ],
+    "corect": 1,
+    "explicatie": "Mutăm $2i$ cu semn schimbat."
+  },
+  {
+    "id": "ecuatii-in-c-11-10",
+    "tip": "simplu",
+    "intrebare": "Rezolvă în $\\mathbb C$: $iz=1$.",
+    "variante": [
+      "$z=-1$",
+      "$z=-i$",
+      "$z=1$",
+      "$z=i$"
+    ],
+    "corect": 1,
+    "explicatie": "$\\dfrac1i=-i$."
+  },
+  {
+    "id": "ecuatii-in-c-11-11",
+    "tip": "simplu",
+    "intrebare": "La $z^4+5z^2+4=0$ notăm:",
+    "variante": [
+      "$t=2z$",
+      "$t=z^2$",
+      "$t=5z$",
+      "$t=z^4$"
+    ],
+    "corect": 1,
+    "explicatie": "Obținem $t^2+5t+4=0$."
+  }
+]

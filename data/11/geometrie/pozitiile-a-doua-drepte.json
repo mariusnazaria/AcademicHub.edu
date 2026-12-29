@@ -1,0 +1,134 @@
+[
+  {
+    "id": "pozitiile-a-doua-drepte-11-01",
+    "tip": "simplu",
+    "intrebare": "În cubul din figură, dreptele $AB$ și $D_1C_1$ sunt:",
+    "variante": [
+      "concurente",
+      "paralele",
+      "necoplanare",
+      "perpendiculare"
+    ],
+    "corect": 1,
+    "imagine": "data/imagini/g11-k.svg",
+    "explicatie": "Ambele sunt paralele cu $DC$."
+  },
+  {
+    "id": "pozitiile-a-doua-drepte-11-02",
+    "tip": "simplu",
+    "intrebare": "În cubul din figură, dreptele $AB$ și $BC$ sunt:",
+    "variante": [
+      "paralele",
+      "concurente",
+      "necoplanare"
+    ],
+    "corect": 1,
+    "imagine": "data/imagini/g11-k.svg",
+    "explicatie": "Se întâlnesc în $B$."
+  },
+  {
+    "id": "pozitiile-a-doua-drepte-11-03",
+    "tip": "simplu",
+    "intrebare": "În cubul din figură, dreptele $AB$ și $CC_1$ sunt:",
+    "variante": [
+      "concurente",
+      "necoplanare",
+      "paralele"
+    ],
+    "corect": 1,
+    "imagine": "data/imagini/g11-k.svg",
+    "explicatie": "Nu se întâlnesc și nu sunt paralele."
+  },
+  {
+    "id": "pozitiile-a-doua-drepte-11-04",
+    "tip": "simplu",
+    "intrebare": "În cubul din figură, dreptele $AA_1$ și $CC_1$ sunt:",
+    "variante": [
+      "paralele",
+      "necoplanare",
+      "concurente"
+    ],
+    "corect": 0,
+    "imagine": "data/imagini/g11-k.svg",
+    "explicatie": "Toate muchiile laterale sunt paralele."
+  },
+  {
+    "id": "pozitiile-a-doua-drepte-11-05",
+    "tip": "simplu",
+    "intrebare": "În cubul din figură, dreptele $AA_1$ și $BC$ sunt:",
+    "variante": [
+      "concurente",
+      "paralele",
+      "necoplanare"
+    ],
+    "corect": 2,
+    "imagine": "data/imagini/g11-k.svg",
+    "explicatie": "Nu există un plan care să le conțină pe ambele."
+  },
+  {
+    "id": "pozitiile-a-doua-drepte-11-06",
+    "tip": "simplu",
+    "intrebare": "În cubul din figură, dreptele $A_1B$ și $D_1C$ sunt:",
+    "variante": [
+      "concurente",
+      "paralele",
+      "necoplanare"
+    ],
+    "corect": 1,
+    "imagine": "data/imagini/g11-k.svg",
+    "explicatie": "Sunt diagonalele a două fețe opuse, în aceeași direcție."
+  },
+  {
+    "id": "pozitiile-a-doua-drepte-11-07",
+    "tip": "simplu",
+    "intrebare": "În cubul din figură, dreptele $AC$ și $BD$ sunt:",
+    "variante": [
+      "concurente",
+      "necoplanare",
+      "paralele"
+    ],
+    "corect": 0,
+    "imagine": "data/imagini/g11-k.svg",
+    "explicatie": "Sunt diagonalele bazei."
+  },
+  {
+    "id": "pozitiile-a-doua-drepte-11-08",
+    "tip": "simplu",
+    "intrebare": "Două drepte necoplanare:",
+    "variante": [
+      "nu se întâlnesc și nu sunt paralele",
+      "sunt paralele",
+      "se întâlnesc într-un punct",
+      "sunt în același plan"
+    ],
+    "corect": 0,
+    "explicatie": "Nu există un plan care să le conțină pe ambele."
+  },
+  {
+    "id": "pozitiile-a-doua-drepte-11-09",
+    "tip": "simplu",
+    "intrebare": "Dacă $a\\parallel b$ și $b\\parallel c$, atunci:",
+    "variante": [
+      "$a\\parallel c$",
+      "$a$ și $c$ sunt concurente",
+      "$a\\perp c$",
+      "$a$ și $c$ sunt necoplanare"
+    ],
+    "corect": 0,
+    "explicatie": "Paralelismul se transmite."
+  },
+  {
+    "id": "pozitiile-a-doua-drepte-11-10",
+    "tip": "simplu",
+    "intrebare": "Câte muchii ale cubului din figură sunt paralele cu $AB$ (fără $AB$)?",
+    "variante": [
+      "$3$",
+      "$4$",
+      "$2$",
+      "$1$"
+    ],
+    "corect": 0,
+    "imagine": "data/imagini/g11-k.svg",
+    "explicatie": "$DC,\\ A_1B_1,\\ D_1C_1$."
+  }
+]

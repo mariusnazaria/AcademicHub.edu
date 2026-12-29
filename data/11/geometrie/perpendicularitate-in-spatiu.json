@@ -1,0 +1,137 @@
+[
+  {
+    "id": "perpendicularitate-in-spatiu-11-01",
+    "tip": "simplu",
+    "intrebare": "În cubul din figură, dreapta $AA_1$ este perpendiculară pe planul:",
+    "variante": [
+      "$(ABB_1)$",
+      "$(ADD_1)$",
+      "$(ABC)$",
+      "$(BCC_1)$"
+    ],
+    "corect": 2,
+    "imagine": "data/imagini/g11-k.svg",
+    "explicatie": "Muchia laterală este perpendiculară pe bază."
+  },
+  {
+    "id": "perpendicularitate-in-spatiu-11-02",
+    "tip": "simplu",
+    "intrebare": "În cubul din figură, dreapta $AB$ este perpendiculară pe planul:",
+    "variante": [
+      "$(DCC_1)$",
+      "$(ABC)$",
+      "$(A_1B_1C_1)$",
+      "$(BCC_1)$"
+    ],
+    "corect": 3,
+    "imagine": "data/imagini/g11-k.svg",
+    "explicatie": "$AB\\perp BC$ și $AB\\perp BB_1$."
+  },
+  {
+    "id": "perpendicularitate-in-spatiu-11-03",
+    "tip": "simplu",
+    "intrebare": "În cubul din figură, unghiul dintre $AB$ și $CC_1$ are:",
+    "variante": [
+      "$45^\\circ$",
+      "$60^\\circ$",
+      "$90^\\circ$",
+      "$0^\\circ$"
+    ],
+    "corect": 2,
+    "imagine": "data/imagini/g11-k.svg",
+    "explicatie": "$CC_1\\parallel BB_1$, iar $BB_1\\perp AB$."
+  },
+  {
+    "id": "perpendicularitate-in-spatiu-11-04",
+    "tip": "simplu",
+    "intrebare": "În cubul din figură, unghiul dintre $AB_1$ și $CC_1$ are:",
+    "variante": [
+      "$60^\\circ$",
+      "$30^\\circ$",
+      "$90^\\circ$",
+      "$45^\\circ$"
+    ],
+    "corect": 3,
+    "imagine": "data/imagini/g11-k.svg",
+    "explicatie": "$CC_1\\parallel BB_1$, iar $AB_1$ este diagonala pătratului."
+  },
+  {
+    "id": "perpendicularitate-in-spatiu-11-05",
+    "tip": "simplu",
+    "intrebare": "În cubul din figură, unghiul dintre $AC$ și $BD$ are:",
+    "variante": [
+      "$30^\\circ$",
+      "$60^\\circ$",
+      "$45^\\circ$",
+      "$90^\\circ$"
+    ],
+    "corect": 3,
+    "imagine": "data/imagini/g11-k.svg",
+    "explicatie": "Diagonalele pătratului sunt perpendiculare."
+  },
+  {
+    "id": "perpendicularitate-in-spatiu-11-06",
+    "tip": "simplu",
+    "intrebare": "O dreaptă este perpendiculară pe un plan dacă este perpendiculară pe:",
+    "variante": [
+      "două drepte concurente din plan",
+      "un punct din plan",
+      "două drepte paralele din plan",
+      "o dreaptă din plan"
+    ],
+    "corect": 0,
+    "explicatie": "Ajung două drepte concurente."
+  },
+  {
+    "id": "perpendicularitate-in-spatiu-11-07",
+    "tip": "simplu",
+    "intrebare": "$d\\perp\\alpha$ și dreapta $a$ este în $\\alpha$. Atunci:",
+    "variante": [
+      "$d\\perp a$",
+      "$d\\parallel a$",
+      "$d=a$",
+      "unghiul are $45^\\circ$"
+    ],
+    "corect": 0,
+    "explicatie": "$d$ este perpendiculară pe orice dreaptă din plan."
+  },
+  {
+    "id": "perpendicularitate-in-spatiu-11-08",
+    "tip": "simplu",
+    "intrebare": "Două drepte perpendiculare pe același plan sunt:",
+    "variante": [
+      "concurente",
+      "paralele",
+      "perpendiculare",
+      "necoplanare"
+    ],
+    "corect": 1,
+    "explicatie": "Au aceeași direcție."
+  },
+  {
+    "id": "perpendicularitate-in-spatiu-11-09",
+    "tip": "simplu",
+    "intrebare": "Două plane perpendiculare pe aceeași dreaptă sunt:",
+    "variante": [
+      "secante",
+      "paralele",
+      "perpendiculare"
+    ],
+    "corect": 1,
+    "explicatie": "Ca podeaua și tavanul."
+  },
+  {
+    "id": "perpendicularitate-in-spatiu-11-10",
+    "tip": "simplu",
+    "intrebare": "Muchia cubului din figură este $5$. Distanța de la $A_1$ la planul $(ABC)$ este:",
+    "variante": [
+      "$5\\sqrt3$",
+      "$5$",
+      "$10$",
+      "$5\\sqrt2$"
+    ],
+    "corect": 1,
+    "imagine": "data/imagini/g11-k.svg",
+    "explicatie": "Este lungimea perpendicularei $A_1A$."
+  }
+]

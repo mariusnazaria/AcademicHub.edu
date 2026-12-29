@@ -1,0 +1,158 @@
+[
+  {
+    "id": "puncte-critice-11-01",
+    "tip": "simplu",
+    "intrebare": "Punctele critice se află din:",
+    "variante": [
+      "$f'(x)=0$",
+      "$f''(x)=0$",
+      "$f'(x)=1$",
+      "$f(x)=0$"
+    ],
+    "corect": 0,
+    "explicatie": "Acolo derivata se anulează."
+  },
+  {
+    "id": "puncte-critice-11-02",
+    "tip": "simplu",
+    "intrebare": "Punctul critic al funcției $f(x)=x^2-6x$ este:",
+    "variante": [
+      "$x=-3$",
+      "$x=3$",
+      "$x=0$",
+      "$x=6$"
+    ],
+    "corect": 1,
+    "explicatie": "$2x-6=0$."
+  },
+  {
+    "id": "puncte-critice-11-03",
+    "tip": "simplu",
+    "intrebare": "Punctul critic al funcției $f(x)=x^2+4x+1$ este:",
+    "variante": [
+      "$x=2$",
+      "$x=-2$",
+      "$x=-4$",
+      "$x=1$"
+    ],
+    "corect": 1,
+    "explicatie": "$2x+4=0$."
+  },
+  {
+    "id": "puncte-critice-11-04",
+    "tip": "simplu",
+    "intrebare": "Punctele critice ale funcției $f(x)=x^3-3x$ sunt:",
+    "variante": [
+      "$x=0$",
+      "$x=\\pm\\sqrt3$",
+      "$x=\\pm1$",
+      "$x=\\pm3$"
+    ],
+    "corect": 2,
+    "explicatie": "$3x^2-3=0$."
+  },
+  {
+    "id": "puncte-critice-11-05",
+    "tip": "simplu",
+    "intrebare": "Punctele critice ale funcției $f(x)=x^3-12x$ sunt:",
+    "variante": [
+      "$x=\\pm4$",
+      "$x=\\pm2$",
+      "$x=0$",
+      "$x=\\pm12$"
+    ],
+    "corect": 1,
+    "explicatie": "$3x^2-12=0$."
+  },
+  {
+    "id": "puncte-critice-11-06",
+    "tip": "simplu",
+    "intrebare": "$f'$ trece prin $x_0$ de la $+$ la $-$. Atunci $x_0$ este punct de:",
+    "variante": [
+      "minim",
+      "maxim",
+      "inflexiune",
+      "discontinuitate"
+    ],
+    "corect": 1,
+    "explicatie": "Funcția crește, apoi scade."
+  },
+  {
+    "id": "puncte-critice-11-07",
+    "tip": "simplu",
+    "intrebare": "$f'$ trece prin $x_0$ de la $-$ la $+$. Atunci $x_0$ este punct de:",
+    "variante": [
+      "discontinuitate",
+      "inflexiune",
+      "maxim",
+      "minim"
+    ],
+    "corect": 3,
+    "explicatie": "Funcția scade, apoi crește."
+  },
+  {
+    "id": "puncte-critice-11-08",
+    "tip": "simplu",
+    "intrebare": "$f'(x)>0$ pe $(1;5)$. Atunci pe $(1;5)$ funcția $f$ este:",
+    "variante": [
+      "crescătoare",
+      "constantă",
+      "pozitivă",
+      "descrescătoare"
+    ],
+    "corect": 0,
+    "explicatie": "Derivata pozitivă înseamnă funcție crescătoare."
+  },
+  {
+    "id": "puncte-critice-11-09",
+    "tip": "simplu",
+    "intrebare": "$f'(x)=2x-8$. Funcția $f$ crește pentru:",
+    "variante": [
+      "$x>0$",
+      "$x>4$",
+      "$x>8$",
+      "$x<4$"
+    ],
+    "corect": 1,
+    "explicatie": "$2x-8>0$."
+  },
+  {
+    "id": "puncte-critice-11-10",
+    "tip": "simplu",
+    "intrebare": "$f'(x)=6-3x$. Funcția $f$ crește pentru:",
+    "variante": [
+      "$x<2$",
+      "$x>2$",
+      "$x>6$",
+      "$x<3$"
+    ],
+    "corect": 0,
+    "explicatie": "$6-3x>0$."
+  },
+  {
+    "id": "puncte-critice-11-11",
+    "tip": "simplu",
+    "intrebare": "Funcția $f(x)=x^2-2x$ are minim în:",
+    "variante": [
+      "$x=0$",
+      "$x=1$",
+      "$x=2$",
+      "$x=-1$"
+    ],
+    "corect": 1,
+    "explicatie": "$2x-2=0$."
+  },
+  {
+    "id": "puncte-critice-11-12",
+    "tip": "simplu",
+    "intrebare": "Funcția $f(x)=-x^2+8x$ are maxim în:",
+    "variante": [
+      "$x=8$",
+      "$x=0$",
+      "$x=-4$",
+      "$x=4$"
+    ],
+    "corect": 3,
+    "explicatie": "$-2x+8=0$."
+  }
+]

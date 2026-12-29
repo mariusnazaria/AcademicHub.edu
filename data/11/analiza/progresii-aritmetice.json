@@ -1,0 +1,210 @@
+[
+  {
+    "id": "progresii-aritmetice-11-01",
+    "tip": "simplu",
+    "intrebare": "Care este formula termenului general al progresiei aritmetice?",
+    "variante": [
+      "$a_n=a_1+nr$",
+      "$a_n=a_1+r^n$",
+      "$a_n=a_1+(n-1)r$",
+      "$a_n=a_1\\cdot r^{n-1}$"
+    ],
+    "corect": 2,
+    "explicatie": "Fiecare termen se obține din $a_1$ adăugând rația de $n-1$ ori: $a_n=a_1+(n-1)r$."
+  },
+  {
+    "id": "progresii-aritmetice-11-02",
+    "tip": "simplu",
+    "intrebare": "Progresie aritmetică cu $a_1=2$, $r=3$. Cât este $a_5$?",
+    "variante": [
+      "$17$",
+      "$14$",
+      "$15$",
+      "$11$"
+    ],
+    "corect": 1,
+    "explicatie": "$a_5=a_1+4r=2+4\\cdot3=14$."
+  },
+  {
+    "id": "progresii-aritmetice-11-03",
+    "tip": "simplu",
+    "intrebare": "Progresia aritmetică $2,5,8,\\dots$ are rația:",
+    "variante": [
+      "$4$",
+      "$2$",
+      "$\\frac52$",
+      "$3$"
+    ],
+    "corect": 3,
+    "explicatie": "Rația este diferența a doi termeni consecutivi: $5-2=3$."
+  },
+  {
+    "id": "progresii-aritmetice-11-04",
+    "tip": "simplu",
+    "intrebare": "Cât este suma $1+2+3+\\dots+10$?",
+    "variante": [
+      "$55$",
+      "$50$",
+      "$100$",
+      "$45$"
+    ],
+    "corect": 0,
+    "explicatie": "Suma lui Gauss: $\\frac{10\\cdot11}{2}=55$."
+  },
+  {
+    "id": "progresii-aritmetice-11-05",
+    "tip": "simplu",
+    "intrebare": "Cum se calculează suma primilor $n$ termeni ai progresiei aritmetice?",
+    "variante": [
+      "$S_n=(a_1+a_n)\\cdot n$",
+      "$S_n=\\frac{(a_1+a_n)}{2n}$",
+      "$S_n=\\frac{(a_1+a_n)\\cdot n}{2}$",
+      "$S_n=\\frac{a_1\\cdot a_n}{2}$"
+    ],
+    "corect": 2,
+    "explicatie": "Suma este media dintre primul și ultimul termen înmulțită cu numărul de termeni: $\\frac{(a_1+a_n)n}{2}$."
+  },
+  {
+    "id": "progresii-aritmetice-11-06",
+    "tip": "simplu",
+    "intrebare": "Care șir este progresie aritmetică?",
+    "variante": [
+      "$1,4,9,16$",
+      "$1,2,4,8$",
+      "$3,6,12,24$",
+      "$2,4,6,8$"
+    ],
+    "corect": 3,
+    "explicatie": "Diferența dintre termeni consecutivi este constantă ($2$) la $2,4,6,8$."
+  },
+  {
+    "id": "progresii-aritmetice-11-07",
+    "tip": "simplu",
+    "intrebare": "Progresie aritmetică cu $a_1=1$, $r=2$. Cât este $a_4$?",
+    "variante": [
+      "$8$",
+      "$9$",
+      "$7$",
+      "$5$"
+    ],
+    "corect": 2,
+    "explicatie": "$a_4=a_1+3r=1+6=7$."
+  },
+  {
+    "id": "progresii-aritmetice-11-08",
+    "tip": "simplu",
+    "intrebare": "Progresie aritmetică cu $a_1=10$, $r=-2$. Cât este $a_3$?",
+    "variante": [
+      "$8$",
+      "$4$",
+      "$14$",
+      "$6$"
+    ],
+    "corect": 3,
+    "explicatie": "$a_3=a_1+2r=10-4=6$."
+  },
+  {
+    "id": "progresii-aritmetice-11-09",
+    "tip": "simplu",
+    "intrebare": "Rația progresiei aritmetice se află așa:",
+    "variante": [
+      "$r=\\dfrac{a_{n+1}}{a_n}$",
+      "$r=a_{n+1}+a_n$",
+      "$r=a_{n+1}-a_n$",
+      "$r=a_n-a_{n+1}$"
+    ],
+    "corect": 2,
+    "explicatie": "Scădem doi termeni vecini."
+  },
+  {
+    "id": "progresii-aritmetice-11-10",
+    "tip": "simplu",
+    "intrebare": "Progresie aritmetică: $a_1=3$, $r=5$. Atunci $a_4=$",
+    "variante": [
+      "$18$",
+      "$23$",
+      "$15$",
+      "$20$"
+    ],
+    "corect": 0,
+    "explicatie": "$3+3\\cdot5=18$."
+  },
+  {
+    "id": "progresii-aritmetice-11-11",
+    "tip": "simplu",
+    "intrebare": "Progresia aritmetică $20,17,14,\\dots$ are rația:",
+    "variante": [
+      "$3$",
+      "$-3$",
+      "$17$",
+      "$-6$"
+    ],
+    "corect": 1,
+    "explicatie": "$17-20=-3$."
+  },
+  {
+    "id": "progresii-aritmetice-11-12",
+    "tip": "simplu",
+    "intrebare": "Progresie aritmetică: $a_1=4$, $a_{10}=22$. Atunci $S_{10}=$",
+    "variante": [
+      "$220$",
+      "$130$",
+      "$260$",
+      "$26$"
+    ],
+    "corect": 1,
+    "explicatie": "$\\dfrac{(4+22)\\cdot10}2=130$."
+  },
+  {
+    "id": "progresii-aritmetice-11-13",
+    "tip": "simplu",
+    "intrebare": "$a,\\ b,\\ c$ sunt în progresie aritmetică. Atunci:",
+    "variante": [
+      "$b^2=a\\cdot c$",
+      "$2b=a\\cdot c$",
+      "$2b=a+c$",
+      "$b=a+c$"
+    ],
+    "corect": 2,
+    "explicatie": "Termenul din mijloc este media vecinilor."
+  },
+  {
+    "id": "progresii-aritmetice-11-14",
+    "tip": "simplu",
+    "intrebare": "$3,\\ x,\\ 11$ sunt în progresie aritmetică. Atunci $x=$",
+    "variante": [
+      "$14$",
+      "$6$",
+      "$8$",
+      "$7$"
+    ],
+    "corect": 3,
+    "explicatie": "$\\dfrac{3+11}2=7$."
+  },
+  {
+    "id": "progresii-aritmetice-11-15",
+    "tip": "simplu",
+    "intrebare": "$a_1=2$, $a_2=6$. Progresia este aritmetică. Atunci $a_3=$",
+    "variante": [
+      "$12$",
+      "$10$",
+      "$18$",
+      "$8$"
+    ],
+    "corect": 1,
+    "explicatie": "Rația este $4$."
+  },
+  {
+    "id": "progresii-aritmetice-11-16",
+    "tip": "simplu",
+    "intrebare": "$1+2+3+\\dots+100=$",
+    "variante": [
+      "$5000$",
+      "$1000$",
+      "$10100$",
+      "$5050$"
+    ],
+    "corect": 3,
+    "explicatie": "$\\dfrac{(1+100)\\cdot100}2$."
+  }
+]

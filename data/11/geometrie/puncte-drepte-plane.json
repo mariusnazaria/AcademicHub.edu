@@ -1,0 +1,135 @@
+[
+  {
+    "id": "puncte-drepte-plane-11-01",
+    "tip": "simplu",
+    "intrebare": "Trei puncte necoliniare determină:",
+    "variante": [
+      "un singur plan",
+      "două plane",
+      "o singură dreaptă",
+      "o infinitate de plane"
+    ],
+    "corect": 0,
+    "explicatie": "Este axioma planului."
+  },
+  {
+    "id": "puncte-drepte-plane-11-02",
+    "tip": "simplu",
+    "intrebare": "Două puncte distincte determină:",
+    "variante": [
+      "o infinitate de drepte",
+      "o singură dreaptă",
+      "două drepte",
+      "un singur plan"
+    ],
+    "corect": 1,
+    "explicatie": "Este axioma dreptei."
+  },
+  {
+    "id": "puncte-drepte-plane-11-03",
+    "tip": "simplu",
+    "intrebare": "O dreaptă și un punct din afara ei determină:",
+    "variante": [
+      "o infinitate de plane",
+      "un singur plan",
+      "două plane",
+      "niciun plan"
+    ],
+    "corect": 1,
+    "explicatie": "Două puncte de pe dreaptă și punctul dat sunt necoliniare."
+  },
+  {
+    "id": "puncte-drepte-plane-11-04",
+    "tip": "simplu",
+    "intrebare": "Două drepte concurente determină:",
+    "variante": [
+      "două plane",
+      "niciun plan",
+      "o infinitate de plane",
+      "un singur plan"
+    ],
+    "corect": 3,
+    "explicatie": "Sunt mereu în același plan."
+  },
+  {
+    "id": "puncte-drepte-plane-11-05",
+    "tip": "simplu",
+    "intrebare": "Două drepte paralele determină:",
+    "variante": [
+      "un singur plan",
+      "o infinitate de plane",
+      "niciun plan",
+      "două plane"
+    ],
+    "corect": 0,
+    "explicatie": "Sunt mereu în același plan."
+  },
+  {
+    "id": "puncte-drepte-plane-11-06",
+    "tip": "simplu",
+    "intrebare": "Două plane distincte cu un punct comun au în comun:",
+    "variante": [
+      "doar acel punct",
+      "o dreaptă",
+      "un triunghi",
+      "tot planul"
+    ],
+    "corect": 1,
+    "explicatie": "Intersecția a două plane secante este o dreaptă."
+  },
+  {
+    "id": "puncte-drepte-plane-11-07",
+    "tip": "simplu",
+    "intrebare": "Dacă două puncte ale unei drepte sunt într-un plan, atunci dreapta:",
+    "variante": [
+      "este toată în plan",
+      "este perpendiculară pe plan",
+      "taie planul într-un punct",
+      "este paralelă cu planul"
+    ],
+    "corect": 0,
+    "explicatie": "Două puncte fixează dreapta."
+  },
+  {
+    "id": "puncte-drepte-plane-11-08",
+    "tip": "simplu",
+    "intrebare": "În cubul din figură, planele $(ABC)$ și $(ABB_1)$ au în comun dreapta:",
+    "variante": [
+      "$BB_1$",
+      "$BC$",
+      "$AC$",
+      "$AB$"
+    ],
+    "corect": 3,
+    "imagine": "data/imagini/g11-k.svg",
+    "explicatie": "$A$ și $B$ sunt în ambele plane."
+  },
+  {
+    "id": "puncte-drepte-plane-11-09",
+    "tip": "simplu",
+    "intrebare": "În cubul din figură, punctul $D$ se află în planul:",
+    "variante": [
+      "$(ABC)$",
+      "$(BCC_1)$",
+      "$(ABB_1)$",
+      "$(A_1B_1C_1)$"
+    ],
+    "corect": 0,
+    "imagine": "data/imagini/g11-k.svg",
+    "explicatie": "$ABCD$ este baza."
+  },
+  {
+    "id": "puncte-drepte-plane-11-10",
+    "tip": "simplu",
+    "intrebare": "În cubul din figură, punctul $C_1$ nu se află în planul:",
+    "variante": [
+      "$(BCB_1)$",
+      "$(ABC)$",
+      "$(A_1B_1D_1)$",
+      "$(CDD_1)$"
+    ],
+    "corect": 1,
+    "imagine": "data/imagini/g11-k.svg",
+    "explicatie": "$C_1$ este pe baza de sus."
+  }
+]

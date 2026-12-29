@@ -1,0 +1,197 @@
+[
+  {
+    "id": "matrice-11-01",
+    "tip": "simplu",
+    "intrebare": "Cât este $\\begin{pmatrix}1&2\\\\3&4\\end{pmatrix}+\\begin{pmatrix}1&0\\\\0&1\\end{pmatrix}$?",
+    "variante": [
+      "$\\begin{pmatrix}2&3\\\\2&5\\end{pmatrix}$",
+      "$\\begin{pmatrix}2&2\\\\3&5\\end{pmatrix}$",
+      "$\\begin{pmatrix}2&2\\\\3&4\\end{pmatrix}$",
+      "$\\begin{pmatrix}1&2\\\\3&5\\end{pmatrix}$"
+    ],
+    "corect": 1,
+    "explicatie": "Adunăm element cu element: $1+1=2$, $2+0=2$, $3+0=3$, $4+1=5$."
+  },
+  {
+    "id": "matrice-11-02",
+    "tip": "simplu",
+    "intrebare": "Cât este $2\\cdot\\begin{pmatrix}1&3\\\\0&2\\end{pmatrix}$?",
+    "variante": [
+      "$\\begin{pmatrix}2&3\\\\0&2\\end{pmatrix}$",
+      "$\\begin{pmatrix}2&6\\\\0&4\\end{pmatrix}$",
+      "$\\begin{pmatrix}3&5\\\\2&4\\end{pmatrix}$",
+      "$\\begin{pmatrix}2&6\\\\2&4\\end{pmatrix}$"
+    ],
+    "corect": 1,
+    "explicatie": "Înmulțirea cu un scalar multiplică fiecare element: $2\\cdot1,2\\cdot3,2\\cdot0,2\\cdot2$."
+  },
+  {
+    "id": "matrice-11-03",
+    "tip": "simplu",
+    "intrebare": "Ce dimensiune are produsul unei matrici $2\\times3$ cu una $3\\times2$?",
+    "variante": [
+      "$3\\times3$",
+      "$2\\times2$",
+      "$2\\times3$",
+      "$3\\times2$"
+    ],
+    "corect": 1,
+    "explicatie": "Produsul unei matrici $m\\times n$ cu una $n\\times p$ are dimensiunea $m\\times p$, deci aici $2\\times2$."
+  },
+  {
+    "id": "matrice-11-04",
+    "tip": "simplu",
+    "intrebare": "Ce este matricea unitate $I_2$?",
+    "variante": [
+      "$\\begin{pmatrix}0&0\\\\0&0\\end{pmatrix}$",
+      "$\\begin{pmatrix}1&1\\\\1&1\\end{pmatrix}$",
+      "$\\begin{pmatrix}1&0\\\\0&1\\end{pmatrix}$",
+      "$\\begin{pmatrix}0&1\\\\1&0\\end{pmatrix}$"
+    ],
+    "corect": 2,
+    "explicatie": "Matricea unitate are 1 pe diagonala principală și 0 în rest."
+  },
+  {
+    "id": "matrice-11-05",
+    "tip": "simplu",
+    "intrebare": "Cât este $A\\cdot I_2$?",
+    "variante": [
+      "$2A$",
+      "$0$",
+      "$A$",
+      "$I_2$"
+    ],
+    "corect": 2,
+    "explicatie": "Matricea unitate este elementul neutru la înmulțire: $A\\cdot I_2=A$."
+  },
+  {
+    "id": "matrice-11-06",
+    "tip": "simplu",
+    "intrebare": "$\\begin{pmatrix}5&4\\\\3&2\\end{pmatrix}-\\begin{pmatrix}1&1\\\\1&1\\end{pmatrix}=$",
+    "variante": [
+      "$\\begin{pmatrix}4&3\\\\2&1\\end{pmatrix}$",
+      "$\\begin{pmatrix}4&5\\\\2&3\\end{pmatrix}$",
+      "$\\begin{pmatrix}6&5\\\\4&3\\end{pmatrix}$",
+      "$\\begin{pmatrix}4&4\\\\3&1\\end{pmatrix}$"
+    ],
+    "corect": 0,
+    "explicatie": "Scădem element cu element."
+  },
+  {
+    "id": "matrice-11-07",
+    "tip": "simplu",
+    "intrebare": "$3\\cdot\\begin{pmatrix}1&0\\\\2&-1\\end{pmatrix}=$",
+    "variante": [
+      "$\\begin{pmatrix}3&0\\\\6&-3\\end{pmatrix}$",
+      "$\\begin{pmatrix}3&0\\\\2&-1\\end{pmatrix}$",
+      "$\\begin{pmatrix}4&3\\\\5&2\\end{pmatrix}$",
+      "$\\begin{pmatrix}3&3\\\\6&-3\\end{pmatrix}$"
+    ],
+    "corect": 0,
+    "explicatie": "Înmulțim fiecare element cu $3$."
+  },
+  {
+    "id": "matrice-11-08",
+    "tip": "simplu",
+    "intrebare": "Matricea $\\begin{pmatrix}1&2&3\\\\4&5&6\\end{pmatrix}$ are dimensiunea:",
+    "variante": [
+      "$2\\times3$",
+      "$2\\times2$",
+      "$6\\times1$",
+      "$3\\times2$"
+    ],
+    "corect": 0,
+    "explicatie": "Întâi liniile, apoi coloanele."
+  },
+  {
+    "id": "matrice-11-09",
+    "tip": "simplu",
+    "intrebare": "$A=\\begin{pmatrix}1&2\\\\3&4\\end{pmatrix}$. Elementul $a_{12}$ este:",
+    "variante": [
+      "$2$",
+      "$1$",
+      "$4$",
+      "$3$"
+    ],
+    "corect": 0,
+    "explicatie": "Linia $1$, coloana $2$."
+  },
+  {
+    "id": "matrice-11-10",
+    "tip": "simplu",
+    "intrebare": "$A=\\begin{pmatrix}1&2\\\\3&4\\end{pmatrix}$. Transpusa $A^t$ este:",
+    "variante": [
+      "$\\begin{pmatrix}2&1\\\\4&3\\end{pmatrix}$",
+      "$\\begin{pmatrix}3&4\\\\1&2\\end{pmatrix}$",
+      "$\\begin{pmatrix}1&3\\\\2&4\\end{pmatrix}$",
+      "$\\begin{pmatrix}4&2\\\\3&1\\end{pmatrix}$"
+    ],
+    "corect": 2,
+    "explicatie": "Liniile devin coloane."
+  },
+  {
+    "id": "matrice-11-11",
+    "tip": "simplu",
+    "intrebare": "$A+B$ se poate calcula dacă:",
+    "variante": [
+      "$A$ are atâtea coloane câte linii are $B$",
+      "$\\det A=\\det B$",
+      "$A$ este pătratică",
+      "$A$ și $B$ au aceeași dimensiune"
+    ],
+    "corect": 3,
+    "explicatie": "Adunăm element cu element."
+  },
+  {
+    "id": "matrice-11-12",
+    "tip": "simplu",
+    "intrebare": "$A\\cdot B$ se poate calcula dacă:",
+    "variante": [
+      "$\\det A\\neq0$",
+      "$A$ are atâtea coloane câte linii are $B$",
+      "$A$ are atâtea linii câte coloane are $B$",
+      "$A$ și $B$ au aceeași dimensiune"
+    ],
+    "corect": 1,
+    "explicatie": "Înmulțim linie cu coloană."
+  },
+  {
+    "id": "matrice-11-13",
+    "tip": "simplu",
+    "intrebare": "$A$ are dimensiunea $2\\times3$, $B$ are $3\\times4$. Atunci $A\\cdot B$ are dimensiunea:",
+    "variante": [
+      "nu se poate înmulți",
+      "$2\\times4$",
+      "$3\\times3$",
+      "$4\\times2$"
+    ],
+    "corect": 1,
+    "explicatie": "Rămân liniile lui $A$ și coloanele lui $B$."
+  },
+  {
+    "id": "matrice-11-14",
+    "tip": "simplu",
+    "intrebare": "$\\begin{pmatrix}1&2\\end{pmatrix}\\cdot\\begin{pmatrix}3\\\\4\\end{pmatrix}=$",
+    "variante": [
+      "$(7)$",
+      "$(11)$",
+      "$(10)$",
+      "$(24)$"
+    ],
+    "corect": 1,
+    "explicatie": "$1\\cdot3+2\\cdot4=11$."
+  },
+  {
+    "id": "matrice-11-15",
+    "tip": "simplu",
+    "intrebare": "$\\begin{pmatrix}1&2\\\\0&1\\end{pmatrix}+\\begin{pmatrix}2&0\\\\3&1\\end{pmatrix}=$",
+    "variante": [
+      "$\\begin{pmatrix}3&2\\\\3&1\\end{pmatrix}$",
+      "$\\begin{pmatrix}3&2\\\\3&2\\end{pmatrix}$",
+      "$\\begin{pmatrix}2&2\\\\3&2\\end{pmatrix}$",
+      "$\\begin{pmatrix}2&0\\\\0&1\\end{pmatrix}$"
+    ],
+    "corect": 1,
+    "explicatie": "Adunăm element cu element."
+  }
+]

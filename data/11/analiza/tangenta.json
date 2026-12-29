@@ -1,0 +1,258 @@
+[
+  {
+    "id": "tangenta-11-01",
+    "tip": "simplu",
+    "intrebare": "Dreapta portocalie este tangenta la grafic în punctul marcat. Care este panta ei?",
+    "variante": [
+      "$2$",
+      "$1$",
+      "$0$",
+      "$-1$"
+    ],
+    "corect": 1,
+    "imagine": "data/imagini/g-tg1.svg",
+    "explicatie": "Tangenta urcă cu $1$ pe verticală la fiecare $1$ pe orizontală, deci panta ei este $1$."
+  },
+  {
+    "id": "tangenta-11-02",
+    "tip": "simplu",
+    "intrebare": "Cât este $f^{\\prime}(1)$, dacă tangenta în $x=1$ este dreapta portocalie?",
+    "variante": [
+      "$1$",
+      "$-1$",
+      "$0$",
+      "$\\frac12$"
+    ],
+    "corect": 0,
+    "imagine": "data/imagini/g-tg1.svg",
+    "explicatie": "Panta tangentei este $f^{\\prime}(1)$, iar dreapta portocalie are panta $1$, deci $f^{\\prime}(1)=1$."
+  },
+  {
+    "id": "tangenta-11-03",
+    "tip": "simplu",
+    "intrebare": "Panta tangentei este:",
+    "variante": [
+      "negativă",
+      "nu există",
+      "zero",
+      "pozitivă"
+    ],
+    "corect": 3,
+    "imagine": "data/imagini/g-tg1.svg",
+    "explicatie": "Tangenta urcă de la stânga la dreapta, deci panta ei este pozitivă."
+  },
+  {
+    "id": "tangenta-11-04",
+    "tip": "simplu",
+    "intrebare": "Tangenta portocalie în punctul marcat ($x=-1$): panta ei este:",
+    "variante": [
+      "negativă",
+      "nu există",
+      "zero",
+      "pozitivă"
+    ],
+    "corect": 0,
+    "imagine": "data/imagini/g-tg2.svg",
+    "explicatie": "Tangenta coboară de la stânga la dreapta, deci panta ei este negativă."
+  },
+  {
+    "id": "tangenta-11-05",
+    "tip": "simplu",
+    "intrebare": "Cât este $f^{\\prime}(-1)$?",
+    "variante": [
+      "$0$",
+      "$1$",
+      "$-1$",
+      "$2$"
+    ],
+    "corect": 2,
+    "imagine": "data/imagini/g-tg2.svg",
+    "explicatie": "Tangenta coboară cu $1$ la fiecare $1$ spre dreapta, deci $f^{\\prime}(-1)=-1$."
+  },
+  {
+    "id": "tangenta-11-06",
+    "tip": "simplu",
+    "intrebare": "Tangenta portocalie în origine este orizontală. Cât este $f^{\\prime}(0)$?",
+    "variante": [
+      "$0$",
+      "nu există",
+      "$1$",
+      "$-1$"
+    ],
+    "corect": 0,
+    "imagine": "data/imagini/g-tg3.svg",
+    "explicatie": "Tangenta orizontală are panta $0$, iar panta tangentei este derivata în punct: $f^{\\prime}(0)=0$."
+  },
+  {
+    "id": "tangenta-11-07",
+    "tip": "simplu",
+    "intrebare": "Tangenta orizontală $y=2$ atinge graficul în $x=-1$. Cât este $f^{\\prime}(-1)$?",
+    "variante": [
+      "$0$",
+      "$-1$",
+      "$2$",
+      "$-2$"
+    ],
+    "corect": 0,
+    "imagine": "data/imagini/g-tg4.svg",
+    "explicatie": "Tangenta orizontală are panta $0$, iar panta este derivata în punct, deci $f^{\\prime}(-1)=0$."
+  },
+  {
+    "id": "tangenta-11-08",
+    "tip": "simplu",
+    "intrebare": "Graficul lui $f(x)=2x-1$ este o dreaptă. Care este panta tangentei în orice punct?",
+    "variante": [
+      "$2$",
+      "$1$",
+      "depinde de punct",
+      "$-1$"
+    ],
+    "corect": 0,
+    "imagine": "data/imagini/g-tg5.svg",
+    "explicatie": "Pentru o dreaptă, tangenta este chiar dreapta: panta este mereu coeficientul lui $x$, adică $2$."
+  },
+  {
+    "id": "tangenta-11-09",
+    "tip": "simplu",
+    "intrebare": "Tangenta în punctul marcat $(2;2)$ are panta:",
+    "variante": [
+      "$2$",
+      "$4$",
+      "$0$",
+      "$1$"
+    ],
+    "corect": 0,
+    "imagine": "data/imagini/g-tg6.svg",
+    "explicatie": "Panta tangentei se citește din grafic: la fiecare $1$ spre dreapta tangenta urcă cu $2$, deci panta este $2$."
+  },
+  {
+    "id": "tangenta-11-10",
+    "tip": "simplu",
+    "intrebare": "Panta tangentei la graficul lui $f$ în $x=a$ este:",
+    "variante": [
+      "$f(a)$",
+      "$f^{\\prime\\prime}(a)$",
+      "$f^{\\prime}(a)$",
+      "$a$"
+    ],
+    "corect": 2,
+    "explicatie": "Panta tangentei la grafic în $x=a$ este, prin definiție, derivata $f^{\\prime}(a)$."
+  },
+  {
+    "id": "tangenta-11-11",
+    "tip": "simplu",
+    "intrebare": "Ecuația tangentei în $x=a$ este:",
+    "variante": [
+      "$y=f^{\\prime}(a)$",
+      "$y=f(a)x$",
+      "$y-f(a)=f^{\\prime}(a)(x-a)$",
+      "$y-a=f(a)(x-f(a))$"
+    ],
+    "corect": 2,
+    "explicatie": "Ecuația tangentei: dreapta cu panta $f^{\\prime}(a)$ prin punctul $(a;f(a))$, adică $y-f(a)=f^{\\prime}(a)(x-a)$."
+  },
+  {
+    "id": "tangenta-11-12",
+    "tip": "simplu",
+    "intrebare": "Dacă tangenta este paralelă cu $Ox$, atunci $f^{\\prime}(a)=$",
+    "variante": [
+      "$0$",
+      "$1$",
+      "$-1$",
+      "nu există"
+    ],
+    "corect": 0,
+    "explicatie": "O dreaptă paralelă cu $Ox$ are panta $0$, iar panta tangentei este $f^{\\prime}(a)$, deci $f^{\\prime}(a)=0$."
+  },
+  {
+    "id": "tangenta-11-13",
+    "tip": "simplu",
+    "intrebare": "Dacă tangenta formează cu $Ox$ un unghi de $45^\\circ$, panta este:",
+    "variante": [
+      "$\\sqrt3$",
+      "$-1$",
+      "$0$",
+      "$1$"
+    ],
+    "corect": 3,
+    "explicatie": "Panta este tangenta unghiului cu $Ox$: $\\operatorname{tg}45^\\circ=1$."
+  },
+  {
+    "id": "tangenta-11-14",
+    "tip": "simplu",
+    "intrebare": "Dacă tangenta formează cu $Ox$ un unghi de $135^\\circ$, panta este:",
+    "variante": [
+      "$1$",
+      "$-1$",
+      "$0$",
+      "$-\\sqrt3$"
+    ],
+    "corect": 1,
+    "explicatie": "Panta este $\\operatorname{tg}135^\\circ$, iar $135^\\circ$ este în cadranul II, deci $\\operatorname{tg}135^\\circ=-1$."
+  },
+  {
+    "id": "tangenta-11-15",
+    "tip": "simplu",
+    "intrebare": "Panta tangentei la graficul lui $f(x)=x^2$ în $x_0=3$ este:",
+    "variante": [
+      "$2$",
+      "$6$",
+      "$3$",
+      "$9$"
+    ],
+    "corect": 1,
+    "explicatie": "$f'(x)=2x$, deci $f'(3)=6$."
+  },
+  {
+    "id": "tangenta-11-16",
+    "tip": "simplu",
+    "intrebare": "Panta tangentei la graficul lui $f(x)=x^3$ în $x_0=1$ este:",
+    "variante": [
+      "$6$",
+      "$3$",
+      "$0$",
+      "$1$"
+    ],
+    "corect": 1,
+    "explicatie": "$f'(x)=3x^2$."
+  },
+  {
+    "id": "tangenta-11-17",
+    "tip": "simplu",
+    "intrebare": "Panta tangentei la graficul lui $f(x)=x^2$ în $x_0=-1$ este:",
+    "variante": [
+      "$1$",
+      "$2$",
+      "$-2$",
+      "$-1$"
+    ],
+    "corect": 2,
+    "explicatie": "$f'(x)=2x$."
+  },
+  {
+    "id": "tangenta-11-18",
+    "tip": "simplu",
+    "intrebare": "Panta tangentei la graficul lui $f(x)=e^x$ în $x_0=0$ este:",
+    "variante": [
+      "$-1$",
+      "$1$",
+      "$e$",
+      "$0$"
+    ],
+    "corect": 1,
+    "explicatie": "$f'(0)=e^0=1$."
+  },
+  {
+    "id": "tangenta-11-19",
+    "tip": "simplu",
+    "intrebare": "Panta tangentei la graficul lui $f(x)=\\ln x$ în $x_0=1$ este:",
+    "variante": [
+      "$e$",
+      "$1$",
+      "$0$",
+      "$-1$"
+    ],
+    "corect": 1,
+    "explicatie": "$f'(x)=\\dfrac1x$."
+  }
+]

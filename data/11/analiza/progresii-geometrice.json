@@ -1,0 +1,236 @@
+[
+  {
+    "id": "progresii-geometrice-11-01",
+    "tip": "simplu",
+    "intrebare": "Care este formula termenului general al progresiei geometrice?",
+    "variante": [
+      "$b_n=b_1\\cdot q^n$",
+      "$b_n=b_1\\cdot q^{n-1}$",
+      "$b_n=b_1^q$",
+      "$b_n=b_1+(n-1)q$"
+    ],
+    "corect": 1,
+    "explicatie": "Pornim de la $b_1$ și înmulțim cu rația de $n-1$ ori: $b_n=b_1q^{n-1}$."
+  },
+  {
+    "id": "progresii-geometrice-11-02",
+    "tip": "simplu",
+    "intrebare": "Progresie geometrică cu $b_1=2$, $q=3$. Cât este $b_3$?",
+    "variante": [
+      "$18$",
+      "$12$",
+      "$8$",
+      "$54$"
+    ],
+    "corect": 0,
+    "explicatie": "$b_3=b_1q^2=2\\cdot9=18$."
+  },
+  {
+    "id": "progresii-geometrice-11-03",
+    "tip": "simplu",
+    "intrebare": "Progresia geometrică $3,6,12,\\dots$ are rația:",
+    "variante": [
+      "$3$",
+      "$\\frac12$",
+      "$4$",
+      "$2$"
+    ],
+    "corect": 3,
+    "explicatie": "Rația este câtul a doi termeni consecutivi: $6:3=2$."
+  },
+  {
+    "id": "progresii-geometrice-11-04",
+    "tip": "simplu",
+    "intrebare": "Cât este suma $1+2+4+8$?",
+    "variante": [
+      "$12$",
+      "$15$",
+      "$16$",
+      "$14$"
+    ],
+    "corect": 1,
+    "explicatie": "Progresie geometrică cu $b_1=1$, $q=2$: $S_4=\\frac{2^4-1}{2-1}=15$ (sau $1+2+4+8=15$)."
+  },
+  {
+    "id": "progresii-geometrice-11-05",
+    "tip": "simplu",
+    "intrebare": "Cum se calculează suma primilor $n$ termeni ai progresiei geometrice?",
+    "variante": [
+      "$S_n=\\frac{b_1(q^n+1)}{q+1}$",
+      "$S_n=\\frac{b_1q^n}{q-1}$",
+      "$S_n=\\frac{b_1(q^n-1)}{q-1}$",
+      "$S_n=\\frac{b_1(1-q)}{1-q^n}$"
+    ],
+    "corect": 2,
+    "explicatie": "Formula sumei: $S_n=\\frac{b_1(q^n-1)}{q-1}$, pentru $q\\neq1$."
+  },
+  {
+    "id": "progresii-geometrice-11-06",
+    "tip": "simplu",
+    "intrebare": "Care șir este progresie geometrică?",
+    "variante": [
+      "$2,4,6,8$",
+      "$1,3,9,27$",
+      "$5,10,15,20$",
+      "$1,2,3,5$"
+    ],
+    "corect": 1,
+    "explicatie": "Câtul termenilor consecutivi este constant ($3$): $\\frac39=\\frac13$ și $\\frac{9}{27}=\\frac13$."
+  },
+  {
+    "id": "progresii-geometrice-11-07",
+    "tip": "simplu",
+    "intrebare": "Progresia geometrică $1,\\frac12,\\frac14,\\dots$ are rația:",
+    "variante": [
+      "$\\frac14$",
+      "$2$",
+      "$-\\frac12$",
+      "$\\frac12$"
+    ],
+    "corect": 3,
+    "explicatie": "Rația este câtul termenilor consecutivi: $\\frac12:1=\\frac12$."
+  },
+  {
+    "id": "progresii-geometrice-11-08",
+    "tip": "simplu",
+    "intrebare": "Cât este suma infinită $b_1+b_2+\\dots$ cu $|q|<1$?",
+    "variante": [
+      "$\\frac{b_1}{1-q}$",
+      "$b_1\\cdot q$",
+      "$\\frac{b_1}{1+q}$",
+      "$b_1(1-q)$"
+    ],
+    "corect": 0,
+    "explicatie": "Pentru $|q|<1$ suma infinită este $\\frac{b_1}{1-q}$."
+  },
+  {
+    "id": "progresii-geometrice-11-09",
+    "tip": "simplu",
+    "intrebare": "Progresia geometrică $2,6,18,\\dots$ are rația:",
+    "variante": [
+      "$12$",
+      "$2$",
+      "$4$",
+      "$3$"
+    ],
+    "corect": 3,
+    "explicatie": "$6:2=3$ și $18:6=3$."
+  },
+  {
+    "id": "progresii-geometrice-11-10",
+    "tip": "simplu",
+    "intrebare": "Progresie geometrică cu $b_1=1$, $q=2$. Atunci $b_5=$",
+    "variante": [
+      "$32$",
+      "$16$",
+      "$10$",
+      "$9$"
+    ],
+    "corect": 1,
+    "explicatie": "$1\\cdot2^4=16$."
+  },
+  {
+    "id": "progresii-geometrice-11-11",
+    "tip": "simplu",
+    "intrebare": "Rația progresiei geometrice se află așa:",
+    "variante": [
+      "$q=b_{n+1}\\cdot b_n$",
+      "$q=\\dfrac{b_n}{b_{n+1}}$",
+      "$q=\\dfrac{b_{n+1}}{b_n}$",
+      "$q=b_{n+1}-b_n$"
+    ],
+    "corect": 2,
+    "explicatie": "Împărțim doi termeni vecini."
+  },
+  {
+    "id": "progresii-geometrice-11-12",
+    "tip": "simplu",
+    "intrebare": "Progresie geometrică: $b_1=5$, $q=2$. Atunci $b_4=$",
+    "variante": [
+      "$40$",
+      "$30$",
+      "$80$",
+      "$20$"
+    ],
+    "corect": 0,
+    "explicatie": "$5\\cdot2^3=40$."
+  },
+  {
+    "id": "progresii-geometrice-11-13",
+    "tip": "simplu",
+    "intrebare": "Progresia geometrică $81,27,9,\\dots$ are rația:",
+    "variante": [
+      "$3$",
+      "$-54$",
+      "$\\dfrac13$",
+      "$-3$"
+    ],
+    "corect": 2,
+    "explicatie": "$27:81=\\dfrac13$."
+  },
+  {
+    "id": "progresii-geometrice-11-14",
+    "tip": "simplu",
+    "intrebare": "$a,\\ b,\\ c>0$ sunt în progresie geometrică. Atunci:",
+    "variante": [
+      "$b^2=a+c$",
+      "$b^2=a\\cdot c$",
+      "$2b=a+c$",
+      "$b=a\\cdot c$"
+    ],
+    "corect": 1,
+    "explicatie": "Termenul din mijloc este media geometrică a vecinilor."
+  },
+  {
+    "id": "progresii-geometrice-11-15",
+    "tip": "simplu",
+    "intrebare": "$4,\\ x,\\ 9$ sunt în progresie geometrică, $x>0$. Atunci $x=$",
+    "variante": [
+      "$5$",
+      "$6$",
+      "$6{,}5$",
+      "$36$"
+    ],
+    "corect": 1,
+    "explicatie": "$x^2=4\\cdot9=36$."
+  },
+  {
+    "id": "progresii-geometrice-11-16",
+    "tip": "simplu",
+    "intrebare": "$b_1=3$, $b_2=12$. Progresia este geometrică. Atunci $b_3=$",
+    "variante": [
+      "$21$",
+      "$36$",
+      "$48$",
+      "$24$"
+    ],
+    "corect": 2,
+    "explicatie": "Rația este $4$."
+  },
+  {
+    "id": "progresii-geometrice-11-17",
+    "tip": "simplu",
+    "intrebare": "Suma progresiei geometrice infinite cu $b_1=6$, $q=\\dfrac12$ este:",
+    "variante": [
+      "$9$",
+      "$12$",
+      "$6{,}5$",
+      "$3$"
+    ],
+    "corect": 1,
+    "explicatie": "$\\dfrac6{1-\\frac12}=12$."
+  },
+  {
+    "id": "progresii-geometrice-11-18",
+    "tip": "simplu",
+    "intrebare": "Suma progresiei geometrice infinite cu $b_1=2$, $q=\\dfrac13$ este:",
+    "variante": [
+      "$\\dfrac23$",
+      "$6$",
+      "$\\dfrac73$",
+      "$3$"
+    ],
+    "corect": 3,
+    "explicatie": "$\\dfrac2{1-\\frac13}=3$."
+  }
+]

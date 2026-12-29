@@ -1,0 +1,184 @@
+[
+  {
+    "id": "limita-unui-sir-11-01",
+    "tip": "simplu",
+    "intrebare": "$\\displaystyle\\lim_{n\\to\\infty}\\dfrac1n=$",
+    "variante": [
+      "$1$",
+      "$+\\infty$",
+      "$0$",
+      "$-1$"
+    ],
+    "corect": 2,
+    "explicatie": "$1$ împărțit la numere tot mai mari."
+  },
+  {
+    "id": "limita-unui-sir-11-02",
+    "tip": "simplu",
+    "intrebare": "$\\displaystyle\\lim_{n\\to\\infty}\\dfrac5{n^2}=$",
+    "variante": [
+      "$5$",
+      "$0$",
+      "$+\\infty$",
+      "$\\dfrac52$"
+    ],
+    "corect": 1,
+    "explicatie": "Numitorul crește la infinit."
+  },
+  {
+    "id": "limita-unui-sir-11-03",
+    "tip": "simplu",
+    "intrebare": "$\\displaystyle\\lim_{n\\to\\infty}(3n+1)=$",
+    "variante": [
+      "$+\\infty$",
+      "$4$",
+      "$0$",
+      "$3$"
+    ],
+    "corect": 0,
+    "explicatie": "Termenii cresc oricât de mult."
+  },
+  {
+    "id": "limita-unui-sir-11-04",
+    "tip": "simplu",
+    "intrebare": "$\\displaystyle\\lim_{n\\to\\infty}\\dfrac{2n+1}n=$",
+    "variante": [
+      "$0$",
+      "$+\\infty$",
+      "$3$",
+      "$2$"
+    ],
+    "corect": 3,
+    "explicatie": "$2+\\dfrac1n\\to2$."
+  },
+  {
+    "id": "limita-unui-sir-11-05",
+    "tip": "simplu",
+    "intrebare": "$\\displaystyle\\lim_{n\\to\\infty}\\dfrac{4n-1}{2n+3}=$",
+    "variante": [
+      "$-\\dfrac13$",
+      "$+\\infty$",
+      "$2$",
+      "$4$"
+    ],
+    "corect": 2,
+    "explicatie": "Grade egale: $\\dfrac42=2$."
+  },
+  {
+    "id": "limita-unui-sir-11-06",
+    "tip": "simplu",
+    "intrebare": "$\\displaystyle\\lim_{n\\to\\infty}\\dfrac{n^2+1}{3n^2-n}=$",
+    "variante": [
+      "$3$",
+      "$+\\infty$",
+      "$\\dfrac13$",
+      "$0$"
+    ],
+    "corect": 2,
+    "explicatie": "Grade egale: împărțim coeficienții lui $n^2$."
+  },
+  {
+    "id": "limita-unui-sir-11-07",
+    "tip": "simplu",
+    "intrebare": "$\\displaystyle\\lim_{n\\to\\infty}\\dfrac{n+1}{n^2}=$",
+    "variante": [
+      "$+\\infty$",
+      "$0$",
+      "$2$",
+      "$1$"
+    ],
+    "corect": 1,
+    "explicatie": "Gradul de jos este mai mare."
+  },
+  {
+    "id": "limita-unui-sir-11-08",
+    "tip": "simplu",
+    "intrebare": "$\\displaystyle\\lim_{n\\to\\infty}\\dfrac{n^3}{n^2+1}=$",
+    "variante": [
+      "$1$",
+      "$0$",
+      "$3$",
+      "$+\\infty$"
+    ],
+    "corect": 3,
+    "explicatie": "Gradul de sus este mai mare."
+  },
+  {
+    "id": "limita-unui-sir-11-09",
+    "tip": "simplu",
+    "intrebare": "$\\displaystyle\\lim_{n\\to\\infty}\\left(\\dfrac12\\right)^n=$",
+    "variante": [
+      "$1$",
+      "$0$",
+      "$\\dfrac12$",
+      "$+\\infty$"
+    ],
+    "corect": 1,
+    "explicatie": "Baza este între $0$ și $1$."
+  },
+  {
+    "id": "limita-unui-sir-11-10",
+    "tip": "simplu",
+    "intrebare": "$\\displaystyle\\lim_{n\\to\\infty}3^n=$",
+    "variante": [
+      "$+\\infty$",
+      "$1$",
+      "$3$",
+      "$0$"
+    ],
+    "corect": 0,
+    "explicatie": "Baza este mai mare ca $1$."
+  },
+  {
+    "id": "limita-unui-sir-11-11",
+    "tip": "simplu",
+    "intrebare": "$\\displaystyle\\lim_{n\\to\\infty}\\left(1+\\dfrac1n\\right)^n=$",
+    "variante": [
+      "$1$",
+      "$+\\infty$",
+      "$0$",
+      "$e$"
+    ],
+    "corect": 3,
+    "explicatie": "Așa se definește numărul $e$."
+  },
+  {
+    "id": "limita-unui-sir-11-12",
+    "tip": "simplu",
+    "intrebare": "Numărul $e$ este aproximativ:",
+    "variante": [
+      "$2$",
+      "$2{,}72$",
+      "$1{,}41$",
+      "$3{,}14$"
+    ],
+    "corect": 1,
+    "explicatie": "$e=2{,}718\\dots$"
+  },
+  {
+    "id": "limita-unui-sir-11-13",
+    "tip": "simplu",
+    "intrebare": "$\\displaystyle\\lim_{n\\to\\infty}\\left(1+\\dfrac1n\\right)^{2n}=$",
+    "variante": [
+      "$1$",
+      "$e$",
+      "$2e$",
+      "$e^2$"
+    ],
+    "corect": 3,
+    "explicatie": "$\\left(\\left(1+\\dfrac1n\\right)^n\\right)^2$."
+  },
+  {
+    "id": "limita-unui-sir-11-14",
+    "tip": "simplu",
+    "intrebare": "Un șir convergent are:",
+    "variante": [
+      "limită finită",
+      "limita $+\\infty$",
+      "doar termeni egali",
+      "doar termeni pozitivi"
+    ],
+    "corect": 0,
+    "explicatie": "Convergent înseamnă că se apropie de un număr."
+  }
+]

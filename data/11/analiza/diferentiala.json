@@ -1,0 +1,132 @@
+[
+  {
+    "id": "diferentiala-11-01",
+    "tip": "simplu",
+    "intrebare": "Formula diferențialei: $df=$",
+    "variante": [
+      "$f'(x)\\,dx$",
+      "$f(x)\\,dx$",
+      "$f'(x)$",
+      "$\\dfrac{f'(x)}{dx}$"
+    ],
+    "corect": 0,
+    "explicatie": "Derivata înmulțită cu $dx$."
+  },
+  {
+    "id": "diferentiala-11-02",
+    "tip": "simplu",
+    "intrebare": "$d(x^2)=$",
+    "variante": [
+      "$x^2\\,dx$",
+      "$2\\,dx$",
+      "$2x\\,dx$",
+      "$2x$"
+    ],
+    "corect": 2,
+    "explicatie": "$(x^2)'=2x$."
+  },
+  {
+    "id": "diferentiala-11-03",
+    "tip": "simplu",
+    "intrebare": "$d(x^3)=$",
+    "variante": [
+      "$x^3\\,dx$",
+      "$3x^2\\,dx$",
+      "$3x^2$",
+      "$3x\\,dx$"
+    ],
+    "corect": 1,
+    "explicatie": "$(x^3)'=3x^2$."
+  },
+  {
+    "id": "diferentiala-11-04",
+    "tip": "simplu",
+    "intrebare": "$d(5x)=$",
+    "variante": [
+      "$5\\,dx$",
+      "$5x\\,dx$",
+      "$5$",
+      "$dx$"
+    ],
+    "corect": 0,
+    "explicatie": "$(5x)'=5$."
+  },
+  {
+    "id": "diferentiala-11-05",
+    "tip": "simplu",
+    "intrebare": "$d(\\sin x)=$",
+    "variante": [
+      "$-\\cos x\\,dx$",
+      "$\\cos x\\,dx$",
+      "$\\cos x$",
+      "$\\sin x\\,dx$"
+    ],
+    "corect": 1,
+    "explicatie": "$(\\sin x)'=\\cos x$."
+  },
+  {
+    "id": "diferentiala-11-06",
+    "tip": "simplu",
+    "intrebare": "$d(\\cos x)=$",
+    "variante": [
+      "$-\\sin x\\,dx$",
+      "$\\cos x\\,dx$",
+      "$-\\sin x$",
+      "$\\sin x\\,dx$"
+    ],
+    "corect": 0,
+    "explicatie": "$(\\cos x)'=-\\sin x$."
+  },
+  {
+    "id": "diferentiala-11-07",
+    "tip": "simplu",
+    "intrebare": "$d(e^x)=$",
+    "variante": [
+      "$e^x$",
+      "$dx$",
+      "$e^x\\,dx$",
+      "$xe^{x-1}\\,dx$"
+    ],
+    "corect": 2,
+    "explicatie": "$(e^x)'=e^x$."
+  },
+  {
+    "id": "diferentiala-11-08",
+    "tip": "simplu",
+    "intrebare": "$d(\\ln x)=$",
+    "variante": [
+      "$\\dfrac1x$",
+      "$\\ln x\\,dx$",
+      "$\\dfrac{dx}x$",
+      "$x\\,dx$"
+    ],
+    "corect": 2,
+    "explicatie": "$(\\ln x)'=\\dfrac1x$."
+  },
+  {
+    "id": "diferentiala-11-09",
+    "tip": "simplu",
+    "intrebare": "$d(7)=$",
+    "variante": [
+      "$7$",
+      "$dx$",
+      "$7\\,dx$",
+      "$0$"
+    ],
+    "corect": 3,
+    "explicatie": "Derivata constantei este $0$."
+  },
+  {
+    "id": "diferentiala-11-10",
+    "tip": "simplu",
+    "intrebare": "$d(x^2+3x)=$",
+    "variante": [
+      "$(x^2+3)\\,dx$",
+      "$2x+3$",
+      "$(2x+3)\\,dx$",
+      "$(2x+3x)\\,dx$"
+    ],
+    "corect": 2,
+    "explicatie": "$(x^2+3x)'=2x+3$."
+  }
+]

@@ -1,0 +1,146 @@
+[
+  {
+    "id": "trei-perpendiculare-si-unghi-diedru-11-01",
+    "tip": "simplu",
+    "intrebare": "Teorema celor trei perpendiculare: o dreaptă din plan, perpendiculară pe proiecția oblicei, este perpendiculară pe:",
+    "variante": [
+      "plan",
+      "oblică",
+      "orice dreaptă din plan",
+      "perpendiculara pe plan, doar"
+    ],
+    "corect": 1,
+    "explicatie": "Perpendiculară pe proiecție înseamnă perpendiculară pe oblică."
+  },
+  {
+    "id": "trei-perpendiculare-si-unghi-diedru-11-02",
+    "tip": "simplu",
+    "intrebare": "$MA\\perp(ABC)$ și $AB\\perp BC$. Atunci:",
+    "variante": [
+      "$MC\\perp BC$",
+      "$MB\\perp AB$",
+      "$MB\\perp AC$",
+      "$MB\\perp BC$"
+    ],
+    "corect": 3,
+    "explicatie": "$AB$ este proiecția lui $MB$."
+  },
+  {
+    "id": "trei-perpendiculare-si-unghi-diedru-11-03",
+    "tip": "simplu",
+    "intrebare": "$MA\\perp(ABC)$ și $AB\\perp BC$. Distanța de la $M$ la $BC$ este:",
+    "variante": [
+      "$MB$",
+      "$MC$",
+      "$AB$",
+      "$MA$"
+    ],
+    "corect": 0,
+    "explicatie": "$MB\\perp BC$."
+  },
+  {
+    "id": "trei-perpendiculare-si-unghi-diedru-11-04",
+    "tip": "simplu",
+    "intrebare": "$MA\\perp(ABC)$, $AB\\perp BC$, $MA=3$, $AB=4$. Distanța de la $M$ la $BC$ este:",
+    "variante": [
+      "$4$",
+      "$5$",
+      "$7$",
+      "$3$"
+    ],
+    "corect": 1,
+    "explicatie": "$MB=\\sqrt{9+16}$."
+  },
+  {
+    "id": "trei-perpendiculare-si-unghi-diedru-11-05",
+    "tip": "simplu",
+    "intrebare": "$MA\\perp(ABC)$. Distanța de la $M$ la planul $(ABC)$ este:",
+    "variante": [
+      "$AB$",
+      "$MB$",
+      "$MA$",
+      "$MC$"
+    ],
+    "corect": 2,
+    "explicatie": "Distanța este perpendiculara."
+  },
+  {
+    "id": "trei-perpendiculare-si-unghi-diedru-11-06",
+    "tip": "simplu",
+    "intrebare": "Unghiul liniar al diedrului are laturile:",
+    "variante": [
+      "paralele cu muchia",
+      "perpendiculare pe muchie",
+      "perpendiculare pe fețe",
+      "pe muchie"
+    ],
+    "corect": 1,
+    "explicatie": "Câte o perpendiculară pe muchie în fiecare față."
+  },
+  {
+    "id": "trei-perpendiculare-si-unghi-diedru-11-07",
+    "tip": "simplu",
+    "intrebare": "În cubul din figură, unghiul dintre planele $(ABC)$ și $(ABB_1)$ are:",
+    "variante": [
+      "$90^\\circ$",
+      "$45^\\circ$",
+      "$60^\\circ$",
+      "$0^\\circ$"
+    ],
+    "corect": 0,
+    "imagine": "data/imagini/g11-k.svg",
+    "explicatie": "Fețele vecine sunt perpendiculare."
+  },
+  {
+    "id": "trei-perpendiculare-si-unghi-diedru-11-08",
+    "tip": "simplu",
+    "intrebare": "În cubul din figură, unghiul dintre planele $(ABC)$ și $(ABC_1)$ are:",
+    "variante": [
+      "$30^\\circ$",
+      "$60^\\circ$",
+      "$90^\\circ$",
+      "$45^\\circ$"
+    ],
+    "corect": 3,
+    "imagine": "data/imagini/g11-k.svg",
+    "explicatie": "Este unghiul $C_1BC$, cu diagonala pătratului."
+  },
+  {
+    "id": "trei-perpendiculare-si-unghi-diedru-11-09",
+    "tip": "simplu",
+    "intrebare": "Două plane sunt perpendiculare dacă unul dintre ele conține o dreaptă:",
+    "variante": [
+      "paralelă cu celălalt",
+      "comună cu celălalt",
+      "perpendiculară pe celălalt"
+    ],
+    "corect": 2,
+    "explicatie": "Este criteriul de perpendicularitate a planelor."
+  },
+  {
+    "id": "trei-perpendiculare-si-unghi-diedru-11-10",
+    "tip": "simplu",
+    "intrebare": "Aria proiecției unui triunghi pe un plan ($\\varphi$ este unghiul dintre plane):",
+    "variante": [
+      "$S\\cos\\varphi$",
+      "$S\\sin\\varphi$",
+      "$\\dfrac S{\\cos\\varphi}$",
+      "$S\\operatorname{tg}\\varphi$"
+    ],
+    "corect": 0,
+    "explicatie": "La fel ca la segmente: înmulțim cu $\\cos\\varphi$."
+  },
+  {
+    "id": "trei-perpendiculare-si-unghi-diedru-11-11",
+    "tip": "simplu",
+    "intrebare": "Aria triunghiului este $12$, unghiul dintre plane are $60^\\circ$. Aria proiecției este:",
+    "variante": [
+      "$24$",
+      "$6$",
+      "$6\\sqrt3$",
+      "$12$"
+    ],
+    "corect": 1,
+    "explicatie": "$12\\cos60^\\circ=6$."
+  }
+]

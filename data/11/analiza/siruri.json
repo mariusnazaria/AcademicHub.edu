@@ -1,0 +1,181 @@
+[
+  {
+    "id": "siruri-11-01",
+    "tip": "simplu",
+    "intrebare": "$a_n=2n+3$. Atunci $a_1=$",
+    "variante": [
+      "$5$",
+      "$3$",
+      "$2$",
+      "$23$"
+    ],
+    "corect": 0,
+    "explicatie": "$2\\cdot1+3=5$."
+  },
+  {
+    "id": "siruri-11-02",
+    "tip": "simplu",
+    "intrebare": "$a_n=n^2$. Atunci $a_5=$",
+    "variante": [
+      "$10$",
+      "$25$",
+      "$7$",
+      "$32$"
+    ],
+    "corect": 1,
+    "explicatie": "$5^2=25$."
+  },
+  {
+    "id": "siruri-11-03",
+    "tip": "simplu",
+    "intrebare": "$a_n=(-1)^n$. Atunci $a_{10}=$",
+    "variante": [
+      "$1$",
+      "$-10$",
+      "$10$",
+      "$-1$"
+    ],
+    "corect": 0,
+    "explicatie": "La putere pară obținem $1$."
+  },
+  {
+    "id": "siruri-11-04",
+    "tip": "simplu",
+    "intrebare": "$a_n=\\dfrac1n$. Atunci $a_4=$",
+    "variante": [
+      "$-4$",
+      "$\\dfrac34$",
+      "$\\dfrac14$",
+      "$4$"
+    ],
+    "corect": 2,
+    "explicatie": "Înlocuim $n$ cu $4$."
+  },
+  {
+    "id": "siruri-11-05",
+    "tip": "simplu",
+    "intrebare": "$a_n=2^n$. Atunci $a_3=$",
+    "variante": [
+      "$6$",
+      "$5$",
+      "$8$",
+      "$9$"
+    ],
+    "corect": 2,
+    "explicatie": "$2^3=8$."
+  },
+  {
+    "id": "siruri-11-06",
+    "tip": "simplu",
+    "intrebare": "$a_1=3$ și $a_{n+1}=a_n+4$. Atunci $a_2=$",
+    "variante": [
+      "$11$",
+      "$4$",
+      "$12$",
+      "$7$"
+    ],
+    "corect": 3,
+    "explicatie": "$3+4=7$."
+  },
+  {
+    "id": "siruri-11-07",
+    "tip": "simplu",
+    "intrebare": "$a_1=2$ și $a_{n+1}=3a_n$. Atunci $a_3=$",
+    "variante": [
+      "$6$",
+      "$18$",
+      "$8$",
+      "$54$"
+    ],
+    "corect": 1,
+    "explicatie": "$2,\\ 6,\\ 18$."
+  },
+  {
+    "id": "siruri-11-08",
+    "tip": "simplu",
+    "intrebare": "Formula șirului $2,4,6,8,\\dots$ este:",
+    "variante": [
+      "$a_n=n+2$",
+      "$a_n=n^2$",
+      "$a_n=2^n$",
+      "$a_n=2n$"
+    ],
+    "corect": 3,
+    "explicatie": "Sunt numerele pare."
+  },
+  {
+    "id": "siruri-11-09",
+    "tip": "simplu",
+    "intrebare": "Formula șirului $1,4,9,16,\\dots$ este:",
+    "variante": [
+      "$a_n=2n$",
+      "$a_n=3n-2$",
+      "$a_n=2^n$",
+      "$a_n=n^2$"
+    ],
+    "corect": 3,
+    "explicatie": "Sunt pătratele numerelor naturale."
+  },
+  {
+    "id": "siruri-11-10",
+    "tip": "simplu",
+    "intrebare": "Formula șirului $1,3,5,7,\\dots$ este:",
+    "variante": [
+      "$a_n=3n$",
+      "$a_n=2n-1$",
+      "$a_n=n+2$",
+      "$a_n=2n+1$"
+    ],
+    "corect": 1,
+    "explicatie": "Pentru $n=1$ obținem $1$."
+  },
+  {
+    "id": "siruri-11-11",
+    "tip": "simplu",
+    "intrebare": "Șirul $(a_n)$ este strict crescător dacă:",
+    "variante": [
+      "$a_{n+1}>a_n$",
+      "$a_{n+1}=a_n$",
+      "$a_{n+1}<a_n$",
+      "$a_n>0$"
+    ],
+    "corect": 0,
+    "explicatie": "Fiecare termen este mai mare decât cel dinaintea lui."
+  },
+  {
+    "id": "siruri-11-12",
+    "tip": "simplu",
+    "intrebare": "Șirul $a_n=\\dfrac1n$ este:",
+    "variante": [
+      "crescător",
+      "descrescător",
+      "constant"
+    ],
+    "corect": 1,
+    "explicatie": "$1,\\ \\dfrac12,\\ \\dfrac13,\\dots$"
+  },
+  {
+    "id": "siruri-11-13",
+    "tip": "simplu",
+    "intrebare": "Șirul $a_n=3n-1$ este:",
+    "variante": [
+      "descrescător",
+      "crescător",
+      "constant"
+    ],
+    "corect": 1,
+    "explicatie": "$2,\\ 5,\\ 8,\\dots$"
+  },
+  {
+    "id": "siruri-11-14",
+    "tip": "simplu",
+    "intrebare": "Șirul $a_n=5$ este:",
+    "variante": [
+      "constant",
+      "crescător",
+      "descrescător"
+    ],
+    "corect": 0,
+    "explicatie": "Toți termenii sunt $5$."
+  }
+]

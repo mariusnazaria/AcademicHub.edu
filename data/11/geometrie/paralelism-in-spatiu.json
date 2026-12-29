@@ -1,0 +1,135 @@
+[
+  {
+    "id": "paralelism-in-spatiu-11-01",
+    "tip": "simplu",
+    "intrebare": "În cubul din figură, dreapta $A_1B_1$ este paralelă cu planul:",
+    "variante": [
+      "$(ABC)$",
+      "$(BCC_1)$",
+      "$(ABB_1)$",
+      "$(ADD_1)$"
+    ],
+    "corect": 0,
+    "imagine": "data/imagini/g11-k.svg",
+    "explicatie": "$A_1B_1\\parallel AB$, iar $AB$ este în $(ABC)$."
+  },
+  {
+    "id": "paralelism-in-spatiu-11-02",
+    "tip": "simplu",
+    "intrebare": "În cubul din figură, planul $(ABC)$ este paralel cu planul:",
+    "variante": [
+      "$(ABB_1)$",
+      "$(BCC_1)$",
+      "$(ACC_1)$",
+      "$(A_1B_1C_1)$"
+    ],
+    "corect": 3,
+    "imagine": "data/imagini/g11-k.svg",
+    "explicatie": "Bazele cubului sunt paralele."
+  },
+  {
+    "id": "paralelism-in-spatiu-11-03",
+    "tip": "simplu",
+    "intrebare": "În cubul din figură, planul $(ABB_1)$ este paralel cu planul:",
+    "variante": [
+      "$(BCC_1)$",
+      "$(ADD_1)$",
+      "$(ABC)$",
+      "$(DCC_1)$"
+    ],
+    "corect": 3,
+    "imagine": "data/imagini/g11-k.svg",
+    "explicatie": "Fețele opuse sunt paralele."
+  },
+  {
+    "id": "paralelism-in-spatiu-11-04",
+    "tip": "simplu",
+    "intrebare": "În cubul din figură, dreapta $AA_1$ și planul $(BCC_1)$ sunt:",
+    "variante": [
+      "paralele",
+      "dreapta este în plan",
+      "secante"
+    ],
+    "corect": 0,
+    "imagine": "data/imagini/g11-k.svg",
+    "explicatie": "$AA_1\\parallel BB_1$, iar $BB_1$ este în plan."
+  },
+  {
+    "id": "paralelism-in-spatiu-11-05",
+    "tip": "simplu",
+    "intrebare": "În cubul din figură, dreapta $AB$ și planul $(BCC_1)$ sunt:",
+    "variante": [
+      "dreapta este în plan",
+      "paralele",
+      "secante"
+    ],
+    "corect": 2,
+    "imagine": "data/imagini/g11-k.svg",
+    "explicatie": "Se întâlnesc în $B$."
+  },
+  {
+    "id": "paralelism-in-spatiu-11-06",
+    "tip": "simplu",
+    "intrebare": "În cubul din figură, dreapta $AC$ și planul $(ABC)$ sunt:",
+    "variante": [
+      "dreapta este în plan",
+      "paralele",
+      "secante"
+    ],
+    "corect": 0,
+    "imagine": "data/imagini/g11-k.svg",
+    "explicatie": "$A$ și $C$ sunt puncte ale planului."
+  },
+  {
+    "id": "paralelism-in-spatiu-11-07",
+    "tip": "simplu",
+    "intrebare": "O dreaptă este paralelă cu un plan dacă:",
+    "variante": [
+      "are două puncte în plan",
+      "este perpendiculară pe o dreaptă din plan",
+      "taie planul",
+      "este paralelă cu o dreaptă din plan"
+    ],
+    "corect": 3,
+    "explicatie": "Dreapta nu trebuie să fie în plan."
+  },
+  {
+    "id": "paralelism-in-spatiu-11-08",
+    "tip": "simplu",
+    "intrebare": "Două plane sunt paralele dacă:",
+    "variante": [
+      "au un punct comun",
+      "au o dreaptă comună",
+      "o dreaptă dintr-un plan taie celălalt plan",
+      "două drepte concurente dintr-un plan sunt paralele cu celălalt"
+    ],
+    "corect": 3,
+    "explicatie": "Ajung două drepte concurente."
+  },
+  {
+    "id": "paralelism-in-spatiu-11-09",
+    "tip": "simplu",
+    "intrebare": "Un plan taie două plane paralele după două drepte:",
+    "variante": [
+      "concurente",
+      "paralele",
+      "perpendiculare",
+      "necoplanare"
+    ],
+    "corect": 1,
+    "explicatie": "Sunt în același plan și nu se pot întâlni."
+  },
+  {
+    "id": "paralelism-in-spatiu-11-10",
+    "tip": "simplu",
+    "intrebare": "Dreptele paralele cuprinse între două plane paralele formează segmente:",
+    "variante": [
+      "perpendiculare",
+      "de lungimi diferite",
+      "concurente",
+      "egale"
+    ],
+    "corect": 3,
+    "explicatie": "Formează un paralelogram."
+  }
+]

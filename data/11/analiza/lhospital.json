@@ -1,0 +1,132 @@
+[
+  {
+    "id": "lhospital-11-01",
+    "tip": "simplu",
+    "intrebare": "Regula lui l'Hospital se aplică la:",
+    "variante": [
+      "orice fracție",
+      "$\\dfrac00$ și $\\dfrac\\infty\\infty$",
+      "$\\dfrac01$ și $\\dfrac10$",
+      "doar $\\dfrac\\infty\\infty$"
+    ],
+    "corect": 1,
+    "explicatie": "Doar la aceste două forme."
+  },
+  {
+    "id": "lhospital-11-02",
+    "tip": "simplu",
+    "intrebare": "Regula lui l'Hospital: $\\lim\\dfrac fg=$",
+    "variante": [
+      "$\\lim\\dfrac{g'}{f'}$",
+      "$\\lim\\left(\\dfrac fg\\right)'$",
+      "$\\lim f'\\cdot g'$",
+      "$\\lim\\dfrac{f'}{g'}$"
+    ],
+    "corect": 3,
+    "explicatie": "Derivăm separat sus și jos."
+  },
+  {
+    "id": "lhospital-11-03",
+    "tip": "simplu",
+    "intrebare": "Ce formă are $\\displaystyle\\lim_{x\\to2}\\dfrac{x^2-4}{x-2}$?",
+    "variante": [
+      "$\\dfrac00$",
+      "$\\dfrac\\infty\\infty$",
+      "$\\dfrac04$",
+      "$\\dfrac40$"
+    ],
+    "corect": 0,
+    "explicatie": "Înlocuim $x$ cu $2$ sus și jos."
+  },
+  {
+    "id": "lhospital-11-04",
+    "tip": "simplu",
+    "intrebare": "Ce formă are $\\displaystyle\\lim_{x\\to+\\infty}\\dfrac{e^x}x$?",
+    "variante": [
+      "$\\dfrac00$",
+      "$0\\cdot\\infty$",
+      "$1^\\infty$",
+      "$\\dfrac\\infty\\infty$"
+    ],
+    "corect": 3,
+    "explicatie": "Ambele cresc la infinit."
+  },
+  {
+    "id": "lhospital-11-05",
+    "tip": "simplu",
+    "intrebare": "$\\displaystyle\\lim_{x\\to0}\\dfrac{e^x-1}x$. După l'Hospital obținem:",
+    "variante": [
+      "$\\displaystyle\\lim_{x\\to0}\\dfrac1{e^x}$",
+      "$\\displaystyle\\lim_{x\\to0}\\dfrac{e^x-1}1$",
+      "$\\displaystyle\\lim_{x\\to0}\\dfrac{e^x}1$",
+      "$\\displaystyle\\lim_{x\\to0}\\dfrac{xe^x}1$"
+    ],
+    "corect": 2,
+    "explicatie": "$(e^x-1)'=e^x$, iar $x'=1$."
+  },
+  {
+    "id": "lhospital-11-06",
+    "tip": "simplu",
+    "intrebare": "$\\displaystyle\\lim_{x\\to1}\\dfrac{\\ln x}{x-1}=$",
+    "variante": [
+      "$0$",
+      "$+\\infty$",
+      "$1$",
+      "$e$"
+    ],
+    "corect": 2,
+    "explicatie": "După derivare: $\\dfrac1x$ în $x=1$."
+  },
+  {
+    "id": "lhospital-11-07",
+    "tip": "simplu",
+    "intrebare": "$\\displaystyle\\lim_{x\\to1}\\dfrac{x^3-1}{x-1}=$",
+    "variante": [
+      "$2$",
+      "$0$",
+      "$1$",
+      "$3$"
+    ],
+    "corect": 3,
+    "explicatie": "După derivare: $3x^2$ în $x=1$."
+  },
+  {
+    "id": "lhospital-11-08",
+    "tip": "simplu",
+    "intrebare": "$\\displaystyle\\lim_{x\\to+\\infty}\\dfrac{\\ln x}x=$",
+    "variante": [
+      "$1$",
+      "$e$",
+      "$+\\infty$",
+      "$0$"
+    ],
+    "corect": 3,
+    "explicatie": "După derivare: $\\dfrac1x\\to0$."
+  },
+  {
+    "id": "lhospital-11-09",
+    "tip": "simplu",
+    "intrebare": "$\\displaystyle\\lim_{x\\to+\\infty}\\dfrac{e^x}x=$",
+    "variante": [
+      "$e$",
+      "$+\\infty$",
+      "$0$",
+      "$1$"
+    ],
+    "corect": 1,
+    "explicatie": "După derivare: $e^x\\to+\\infty$."
+  },
+  {
+    "id": "lhospital-11-10",
+    "tip": "simplu",
+    "intrebare": "$\\displaystyle\\lim_{x\\to+\\infty}\\dfrac x{e^x}=$",
+    "variante": [
+      "$+\\infty$",
+      "$1$",
+      "$0$",
+      "$\\dfrac1e$"
+    ],
+    "corect": 2,
+    "explicatie": "După derivare: $\\dfrac1{e^x}\\to0$."
+  }
+]

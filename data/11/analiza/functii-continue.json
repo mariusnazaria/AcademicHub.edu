@@ -1,0 +1,162 @@
+[
+  {
+    "id": "functii-continue-11-01",
+    "tip": "simplu",
+    "intrebare": "Funcția din figură nu este continuă în:",
+    "variante": [
+      "$x=-1$",
+      "este continuă peste tot",
+      "$x=1$",
+      "$x=0$"
+    ],
+    "corect": 3,
+    "imagine": "data/imagini/g11-h.svg",
+    "explicatie": "În $x=0$ graficul se rupe."
+  },
+  {
+    "id": "functii-continue-11-02",
+    "tip": "simplu",
+    "intrebare": "Funcția din figură nu este continuă în:",
+    "variante": [
+      "$x=3$",
+      "$x=1$",
+      "$x=0$",
+      "$x=-2$"
+    ],
+    "corect": 1,
+    "imagine": "data/imagini/g11-j.svg",
+    "explicatie": "Acolo graficul face un salt."
+  },
+  {
+    "id": "functii-continue-11-03",
+    "tip": "simplu",
+    "intrebare": "Limita la stânga în $x=1$ a funcției din figură este:",
+    "variante": [
+      "$0$",
+      "$1$",
+      "$-1$",
+      "$3$"
+    ],
+    "corect": 3,
+    "imagine": "data/imagini/g11-j.svg",
+    "explicatie": "Venim din stânga pe partea de sus."
+  },
+  {
+    "id": "functii-continue-11-04",
+    "tip": "simplu",
+    "intrebare": "Limita la dreapta în $x=1$ a funcției din figură este:",
+    "variante": [
+      "$2$",
+      "$1$",
+      "$3$",
+      "$0$"
+    ],
+    "corect": 3,
+    "imagine": "data/imagini/g11-j.svg",
+    "explicatie": "Venim din dreapta pe partea de jos."
+  },
+  {
+    "id": "functii-continue-11-05",
+    "tip": "simplu",
+    "intrebare": "Funcția din figură este:",
+    "variante": [
+      "continuă pe $\\mathbb R$",
+      "discontinuă în $x=1$",
+      "discontinuă în $x=0$"
+    ],
+    "corect": 0,
+    "imagine": "data/imagini/g11-p_1_m2_m1.svg",
+    "explicatie": "Graficul se desenează fără să ridicăm creionul."
+  },
+  {
+    "id": "functii-continue-11-06",
+    "tip": "simplu",
+    "intrebare": "$f$ este continuă în $x_0$ dacă:",
+    "variante": [
+      "$\\displaystyle\\lim_{x\\to x_0}f(x)=f(x_0)$",
+      "$\\displaystyle\\lim_{x\\to x_0}f(x)=0$",
+      "$f(x_0)=0$",
+      "$\\displaystyle\\lim_{x\\to x_0}f(x)=+\\infty$"
+    ],
+    "corect": 0,
+    "explicatie": "Limita este egală cu valoarea funcției."
+  },
+  {
+    "id": "functii-continue-11-07",
+    "tip": "simplu",
+    "intrebare": "Funcția $f(x)=\\dfrac1{x-4}$ nu este definită în:",
+    "variante": [
+      "$x=0$",
+      "$x=4$",
+      "$x=-4$",
+      "$x=1$"
+    ],
+    "corect": 1,
+    "explicatie": "Numitorul devine $0$."
+  },
+  {
+    "id": "functii-continue-11-08",
+    "tip": "simplu",
+    "intrebare": "Funcția $f(x)=x^2-3x+1$ este continuă pe:",
+    "variante": [
+      "$(0;+\\infty)$",
+      "$[1;3]$ doar",
+      "$\\mathbb R\\setminus\\{3\\}$",
+      "$\\mathbb R$"
+    ],
+    "corect": 3,
+    "explicatie": "Polinoamele sunt continue peste tot."
+  },
+  {
+    "id": "functii-continue-11-09",
+    "tip": "simplu",
+    "intrebare": "Funcția $f(x)=\\ln x$ este continuă pe:",
+    "variante": [
+      "$\\mathbb R$",
+      "$[0;+\\infty)$",
+      "$(0;+\\infty)$",
+      "$(1;+\\infty)$ doar"
+    ],
+    "corect": 2,
+    "explicatie": "Este continuă pe tot domeniul ei."
+  },
+  {
+    "id": "functii-continue-11-10",
+    "tip": "simplu",
+    "intrebare": "$f$ este continuă pe $[1;2]$, $f(1)=-3$ și $f(2)=5$. Atunci pe $(1;2)$ funcția are:",
+    "variante": [
+      "doar valori negative",
+      "doar valori pozitive",
+      "niciun zerou",
+      "cel puțin un zerou"
+    ],
+    "corect": 3,
+    "explicatie": "Trece de la minus la plus, deci taie axa $Ox$."
+  },
+  {
+    "id": "functii-continue-11-11",
+    "tip": "simplu",
+    "intrebare": "$f(x)=x+a$ pentru $x<0$ și $f(x)=5$ pentru $x\\geq0$. $f$ este continuă dacă:",
+    "variante": [
+      "$a=1$",
+      "$a=0$",
+      "$a=5$",
+      "$a=-5$"
+    ],
+    "corect": 2,
+    "explicatie": "În $x=0$ avem $0+a=5$."
+  },
+  {
+    "id": "functii-continue-11-12",
+    "tip": "simplu",
+    "intrebare": "$f(x)=ax$ pentru $x<2$ și $f(x)=6$ pentru $x\\geq2$. $f$ este continuă dacă:",
+    "variante": [
+      "$a=6$",
+      "$a=2$",
+      "$a=3$",
+      "$a=12$"
+    ],
+    "corect": 2,
+    "explicatie": "În $x=2$ avem $2a=6$."
+  }
+]

@@ -1,0 +1,145 @@
+[
+  {
+    "id": "sisteme-cramer-11-01",
+    "tip": "simplu",
+    "intrebare": "Regula lui Cramer: $x=$",
+    "variante": [
+      "$\\Delta_x-\\Delta$",
+      "$\\dfrac{\\Delta_x}\\Delta$",
+      "$\\dfrac\\Delta{\\Delta_x}$",
+      "$\\Delta_x\\cdot\\Delta$"
+    ],
+    "corect": 1,
+    "explicatie": "La numitor este determinantul sistemului."
+  },
+  {
+    "id": "sisteme-cramer-11-02",
+    "tip": "simplu",
+    "intrebare": "Regula lui Cramer se aplică dacă:",
+    "variante": [
+      "$\\Delta_x=0$",
+      "$\\Delta\\neq0$",
+      "$\\Delta_x\\neq0$",
+      "$\\Delta=0$"
+    ],
+    "corect": 1,
+    "explicatie": "$\\Delta$ este la numitor."
+  },
+  {
+    "id": "sisteme-cramer-11-03",
+    "tip": "simplu",
+    "intrebare": "Dacă $\\Delta\\neq0$, sistemul are:",
+    "variante": [
+      "o singură soluție",
+      "nicio soluție",
+      "două soluții",
+      "o infinitate de soluții"
+    ],
+    "corect": 0,
+    "explicatie": "Sistemul este compatibil determinat."
+  },
+  {
+    "id": "sisteme-cramer-11-04",
+    "tip": "simplu",
+    "intrebare": "Determinantul sistemului $\\begin{cases}2x+y=5\\\\x+3y=10\\end{cases}$ este:",
+    "variante": [
+      "$\\Delta=\\begin{vmatrix}2&5\\\\1&10\\end{vmatrix}$",
+      "$\\Delta=\\begin{vmatrix}5&1\\\\10&3\\end{vmatrix}$",
+      "$\\Delta=\\begin{vmatrix}2&1\\\\1&3\\end{vmatrix}$",
+      "$\\Delta=\\begin{vmatrix}1&2\\\\3&1\\end{vmatrix}$"
+    ],
+    "corect": 2,
+    "explicatie": "Luăm coeficienții lui $x$ și $y$."
+  },
+  {
+    "id": "sisteme-cramer-11-05",
+    "tip": "simplu",
+    "intrebare": "La sistemul $\\begin{cases}2x+y=5\\\\x+3y=10\\end{cases}$:",
+    "variante": [
+      "$\\Delta_x=\\begin{vmatrix}1&5\\\\3&10\\end{vmatrix}$",
+      "$\\Delta_x=\\begin{vmatrix}5&1\\\\10&3\\end{vmatrix}$",
+      "$\\Delta_x=\\begin{vmatrix}2&1\\\\1&3\\end{vmatrix}$",
+      "$\\Delta_x=\\begin{vmatrix}2&5\\\\1&10\\end{vmatrix}$"
+    ],
+    "corect": 1,
+    "explicatie": "Coloana lui $x$ se înlocuiește cu termenii liberi."
+  },
+  {
+    "id": "sisteme-cramer-11-06",
+    "tip": "simplu",
+    "intrebare": "La sistemul $\\begin{cases}2x+y=5\\\\x+3y=10\\end{cases}$:",
+    "variante": [
+      "$\\Delta_y=\\begin{vmatrix}5&2\\\\10&1\\end{vmatrix}$",
+      "$\\Delta_y=\\begin{vmatrix}2&1\\\\1&3\\end{vmatrix}$",
+      "$\\Delta_y=\\begin{vmatrix}5&1\\\\10&3\\end{vmatrix}$",
+      "$\\Delta_y=\\begin{vmatrix}2&5\\\\1&10\\end{vmatrix}$"
+    ],
+    "corect": 3,
+    "explicatie": "Coloana lui $y$ se înlocuiește cu termenii liberi."
+  },
+  {
+    "id": "sisteme-cramer-11-07",
+    "tip": "simplu",
+    "intrebare": "$\\Delta=5$, $\\Delta_x=10$, $\\Delta_y=15$. Soluția este:",
+    "variante": [
+      "$(3;2)$",
+      "$(10;15)$",
+      "$(2;3)$",
+      "$\\left(\\dfrac12;\\dfrac13\\right)$"
+    ],
+    "corect": 2,
+    "explicatie": "$x=\\dfrac{10}5$, $y=\\dfrac{15}5$."
+  },
+  {
+    "id": "sisteme-cramer-11-08",
+    "tip": "simplu",
+    "intrebare": "$\\Delta=-2$, $\\Delta_x=8$. Atunci $x=$",
+    "variante": [
+      "$4$",
+      "$-4$",
+      "$10$",
+      "$-16$"
+    ],
+    "corect": 1,
+    "explicatie": "$8:(-2)=-4$."
+  },
+  {
+    "id": "sisteme-cramer-11-09",
+    "tip": "simplu",
+    "intrebare": "Un sistem fără soluții se numește:",
+    "variante": [
+      "incompatibil",
+      "compatibil nedeterminat",
+      "omogen",
+      "compatibil determinat"
+    ],
+    "corect": 0,
+    "explicatie": "Ecuațiile se contrazic."
+  },
+  {
+    "id": "sisteme-cramer-11-10",
+    "tip": "simplu",
+    "intrebare": "Un sistem cu o infinitate de soluții se numește:",
+    "variante": [
+      "triunghiular",
+      "compatibil determinat",
+      "compatibil nedeterminat",
+      "incompatibil"
+    ],
+    "corect": 2,
+    "explicatie": "Are soluții, dar nu una singură."
+  },
+  {
+    "id": "sisteme-cramer-11-11",
+    "tip": "simplu",
+    "intrebare": "Sistemul omogen (termenii liberi sunt $0$) are mereu soluția:",
+    "variante": [
+      "nu are soluții",
+      "nulă",
+      "$(1;0)$",
+      "$(1;1)$"
+    ],
+    "corect": 1,
+    "explicatie": "Toate necunoscutele egale cu $0$ verifică sistemul."
+  }
+]

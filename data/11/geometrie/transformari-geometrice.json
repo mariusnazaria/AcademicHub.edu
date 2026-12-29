@@ -1,0 +1,158 @@
+[
+  {
+    "id": "transformari-geometrice-11-01",
+    "tip": "simplu",
+    "intrebare": "Simetricul punctului $A(2;3)$ față de origine este:",
+    "variante": [
+      "$(-2;3)$",
+      "$(3;2)$",
+      "$(2;-3)$",
+      "$(-2;-3)$"
+    ],
+    "corect": 3,
+    "explicatie": "Schimbăm ambele semne."
+  },
+  {
+    "id": "transformari-geometrice-11-02",
+    "tip": "simplu",
+    "intrebare": "Simetricul punctului $A(2;3)$ față de axa $Ox$ este:",
+    "variante": [
+      "$(3;2)$",
+      "$(-2;3)$",
+      "$(-2;-3)$",
+      "$(2;-3)$"
+    ],
+    "corect": 3,
+    "explicatie": "Se schimbă doar semnul lui $y$."
+  },
+  {
+    "id": "transformari-geometrice-11-03",
+    "tip": "simplu",
+    "intrebare": "Simetricul punctului $A(2;3)$ față de axa $Oy$ este:",
+    "variante": [
+      "$(-2;3)$",
+      "$(2;-3)$",
+      "$(-2;-3)$",
+      "$(3;2)$"
+    ],
+    "corect": 0,
+    "explicatie": "Se schimbă doar semnul lui $x$."
+  },
+  {
+    "id": "transformari-geometrice-11-04",
+    "tip": "simplu",
+    "intrebare": "Translatăm punctul $A(1;4)$ cu $3$ unități la dreapta. Obținem:",
+    "variante": [
+      "$(1;7)$",
+      "$(4;7)$",
+      "$(4;4)$",
+      "$(-2;4)$"
+    ],
+    "corect": 2,
+    "explicatie": "La dreapta crește $x$."
+  },
+  {
+    "id": "transformari-geometrice-11-05",
+    "tip": "simplu",
+    "intrebare": "Izometria este transformarea care păstrează:",
+    "variante": [
+      "distanțele",
+      "doar unghiurile drepte",
+      "doar punctul $O$",
+      "doar ariile"
+    ],
+    "corect": 0,
+    "explicatie": "Figura rămâne la fel de mare."
+  },
+  {
+    "id": "transformari-geometrice-11-06",
+    "tip": "simplu",
+    "intrebare": "Care transformare nu este mereu izometrie?",
+    "variante": [
+      "rotația",
+      "translația",
+      "omotetia",
+      "simetria centrală"
+    ],
+    "corect": 2,
+    "explicatie": "Omotetia mărește sau micșorează figura."
+  },
+  {
+    "id": "transformari-geometrice-11-07",
+    "tip": "simplu",
+    "intrebare": "Omotetia cu coeficientul $3$ transformă un segment de $5$ într-un segment de:",
+    "variante": [
+      "$15$",
+      "$8$",
+      "$5$",
+      "$\\dfrac53$"
+    ],
+    "corect": 0,
+    "explicatie": "Lungimea se înmulțește cu $3$."
+  },
+  {
+    "id": "transformari-geometrice-11-08",
+    "tip": "simplu",
+    "intrebare": "Omotetia cu centrul $O(0;0)$ și $k=2$ duce punctul $A(3;1)$ în:",
+    "variante": [
+      "$(6;2)$",
+      "$(5;3)$",
+      "$(6;1)$",
+      "$\\left(\\dfrac32;\\dfrac12\\right)$"
+    ],
+    "corect": 0,
+    "explicatie": "Înmulțim ambele coordonate cu $2$."
+  },
+  {
+    "id": "transformari-geometrice-11-09",
+    "tip": "simplu",
+    "intrebare": "Rotația cu $90^\\circ$ duce un segment de $6$ într-un segment de:",
+    "variante": [
+      "$12$",
+      "$6$",
+      "$3$",
+      "$6\\sqrt2$"
+    ],
+    "corect": 1,
+    "explicatie": "Rotația păstrează distanțele."
+  },
+  {
+    "id": "transformari-geometrice-11-10",
+    "tip": "simplu",
+    "intrebare": "Câte axe de simetrie are pătratul?",
+    "variante": [
+      "$2$",
+      "$4$",
+      "$1$",
+      "$8$"
+    ],
+    "corect": 1,
+    "explicatie": "Două diagonale și două drepte prin mijloacele laturilor."
+  },
+  {
+    "id": "transformari-geometrice-11-11",
+    "tip": "simplu",
+    "intrebare": "Câte axe de simetrie are triunghiul echilateral?",
+    "variante": [
+      "$2$",
+      "$6$",
+      "$1$",
+      "$3$"
+    ],
+    "corect": 3,
+    "explicatie": "Cele trei înălțimi."
+  },
+  {
+    "id": "transformari-geometrice-11-12",
+    "tip": "simplu",
+    "intrebare": "Care figură are centru de simetrie?",
+    "variante": [
+      "triunghiul isoscel",
+      "trapezul isoscel",
+      "triunghiul echilateral",
+      "paralelogramul"
+    ],
+    "corect": 3,
+    "explicatie": "Centrul este intersecția diagonalelor."
+  }
+]

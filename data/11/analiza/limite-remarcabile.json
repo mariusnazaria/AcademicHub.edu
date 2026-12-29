@@ -1,0 +1,184 @@
+[
+  {
+    "id": "limite-remarcabile-11-01",
+    "tip": "simplu",
+    "intrebare": "$\\displaystyle\\lim_{x\\to0}\\dfrac{\\sin x}x=$",
+    "variante": [
+      "$+\\infty$",
+      "$1$",
+      "$0$",
+      "nu există"
+    ],
+    "corect": 1,
+    "explicatie": "Prima limită remarcabilă."
+  },
+  {
+    "id": "limite-remarcabile-11-02",
+    "tip": "simplu",
+    "intrebare": "$\\displaystyle\\lim_{x\\to0}\\dfrac{\\operatorname{tg}x}x=$",
+    "variante": [
+      "$0$",
+      "$+\\infty$",
+      "$1$",
+      "nu există"
+    ],
+    "corect": 2,
+    "explicatie": "$\\dfrac{\\sin x}x\\cdot\\dfrac1{\\cos x}$."
+  },
+  {
+    "id": "limite-remarcabile-11-03",
+    "tip": "simplu",
+    "intrebare": "$\\displaystyle\\lim_{x\\to\\infty}\\left(1+\\dfrac1x\\right)^x=$",
+    "variante": [
+      "$+\\infty$",
+      "$1$",
+      "$0$",
+      "$e$"
+    ],
+    "corect": 3,
+    "explicatie": "A doua limită remarcabilă."
+  },
+  {
+    "id": "limite-remarcabile-11-04",
+    "tip": "simplu",
+    "intrebare": "$\\displaystyle\\lim_{x\\to0}(1+x)^{\\frac1x}=$",
+    "variante": [
+      "$e$",
+      "$+\\infty$",
+      "$0$",
+      "$1$"
+    ],
+    "corect": 0,
+    "explicatie": "A doua limită remarcabilă, cu $x\\to0$."
+  },
+  {
+    "id": "limite-remarcabile-11-05",
+    "tip": "simplu",
+    "intrebare": "$\\displaystyle\\lim_{x\\to0}\\dfrac{e^x-1}x=$",
+    "variante": [
+      "$1$",
+      "$+\\infty$",
+      "$0$",
+      "$e$"
+    ],
+    "corect": 0,
+    "explicatie": "Limită remarcabilă."
+  },
+  {
+    "id": "limite-remarcabile-11-06",
+    "tip": "simplu",
+    "intrebare": "$\\displaystyle\\lim_{x\\to0}\\dfrac{a^x-1}x=$",
+    "variante": [
+      "$1$",
+      "$\\ln a$",
+      "$0$",
+      "$a$"
+    ],
+    "corect": 1,
+    "explicatie": "Pentru $a=e$ obținem $1$."
+  },
+  {
+    "id": "limite-remarcabile-11-07",
+    "tip": "simplu",
+    "intrebare": "$\\displaystyle\\lim_{x\\to0}\\dfrac{\\ln(1+x)}x=$",
+    "variante": [
+      "$0$",
+      "$e$",
+      "$+\\infty$",
+      "$1$"
+    ],
+    "corect": 3,
+    "explicatie": "Limită remarcabilă."
+  },
+  {
+    "id": "limite-remarcabile-11-08",
+    "tip": "simplu",
+    "intrebare": "$\\displaystyle\\lim_{x\\to0}\\dfrac{\\sin5x}{5x}=$",
+    "variante": [
+      "$5$",
+      "$1$",
+      "$\\dfrac15$",
+      "$0$"
+    ],
+    "corect": 1,
+    "explicatie": "Sus și jos apare același $5x$."
+  },
+  {
+    "id": "limite-remarcabile-11-09",
+    "tip": "simplu",
+    "intrebare": "$\\displaystyle\\lim_{x\\to0}\\dfrac{\\sin4x}x=$",
+    "variante": [
+      "$1$",
+      "$0$",
+      "$4$",
+      "$\\dfrac14$"
+    ],
+    "corect": 2,
+    "explicatie": "$4\\cdot\\dfrac{\\sin4x}{4x}$."
+  },
+  {
+    "id": "limite-remarcabile-11-10",
+    "tip": "simplu",
+    "intrebare": "$\\displaystyle\\lim_{x\\to0}\\dfrac{\\sin x}{2x}=$",
+    "variante": [
+      "$1$",
+      "$2$",
+      "$0$",
+      "$\\dfrac12$"
+    ],
+    "corect": 3,
+    "explicatie": "$\\dfrac12\\cdot\\dfrac{\\sin x}x$."
+  },
+  {
+    "id": "limite-remarcabile-11-11",
+    "tip": "simplu",
+    "intrebare": "$\\displaystyle\\lim_{x\\to0}\\dfrac{\\sin3x}{\\sin2x}=$",
+    "variante": [
+      "$1$",
+      "$\\dfrac32$",
+      "$\\dfrac23$",
+      "$0$"
+    ],
+    "corect": 1,
+    "explicatie": "Rămâne raportul coeficienților."
+  },
+  {
+    "id": "limite-remarcabile-11-12",
+    "tip": "simplu",
+    "intrebare": "$\\displaystyle\\lim_{x\\to0}\\dfrac{e^{2x}-1}x=$",
+    "variante": [
+      "$1$",
+      "$\\dfrac12$",
+      "$e^2$",
+      "$2$"
+    ],
+    "corect": 3,
+    "explicatie": "$2\\cdot\\dfrac{e^{2x}-1}{2x}$."
+  },
+  {
+    "id": "limite-remarcabile-11-13",
+    "tip": "simplu",
+    "intrebare": "$\\displaystyle\\lim_{x\\to0}\\dfrac{\\ln(1+3x)}x=$",
+    "variante": [
+      "$\\ln3$",
+      "$3$",
+      "$1$",
+      "$\\dfrac13$"
+    ],
+    "corect": 1,
+    "explicatie": "$3\\cdot\\dfrac{\\ln(1+3x)}{3x}$."
+  },
+  {
+    "id": "limite-remarcabile-11-14",
+    "tip": "simplu",
+    "intrebare": "$\\displaystyle\\lim_{x\\to\\infty}\\left(1+\\dfrac3x\\right)^x=$",
+    "variante": [
+      "$e$",
+      "$1$",
+      "$3e$",
+      "$e^3$"
+    ],
+    "corect": 3,
+    "explicatie": "Numărul de sus ajunge la exponent."
+  }
+]

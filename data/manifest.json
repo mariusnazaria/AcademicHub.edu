@@ -848,14 +848,259 @@
       "nume": "Clasa 11",
       "materii": [
         {
+          "id": "analiza",
+          "nume": "Șiruri, limite, derivate",
+          "colectii": [
+            {
+              "id": "siruri-11",
+              "nume": "Șiruri de numere",
+              "fisier": "data/11/analiza/siruri.json",
+              "nr": 14,
+              "culoare": "verde"
+            },
+            {
+              "id": "progresii-aritmetice-11",
+              "nume": "Progresii aritmetice",
+              "fisier": "data/11/analiza/progresii-aritmetice.json",
+              "nr": 16,
+              "culoare": "verde"
+            },
+            {
+              "id": "progresii-geometrice-11",
+              "nume": "Progresii geometrice",
+              "fisier": "data/11/analiza/progresii-geometrice.json",
+              "nr": 18,
+              "culoare": "verde"
+            },
+            {
+              "id": "limita-unui-sir-11",
+              "nume": "Limita unui șir",
+              "fisier": "data/11/analiza/limita-unui-sir.json",
+              "nr": 14,
+              "culoare": "verde"
+            },
+            {
+              "id": "limite-la-infinit-11",
+              "nume": "Limite de funcții la infinit",
+              "fisier": "data/11/analiza/limite-la-infinit.json",
+              "nr": 20,
+              "culoare": "verde"
+            },
+            {
+              "id": "limite-intr-un-punct-11",
+              "nume": "Limite într-un punct",
+              "fisier": "data/11/analiza/limite-intr-un-punct.json",
+              "nr": 16,
+              "culoare": "verde"
+            },
+            {
+              "id": "limite-remarcabile-11",
+              "nume": "Limite remarcabile",
+              "fisier": "data/11/analiza/limite-remarcabile.json",
+              "nr": 14,
+              "culoare": "verde"
+            },
+            {
+              "id": "lhospital-11",
+              "nume": "Regula lui l'Hospital",
+              "fisier": "data/11/analiza/lhospital.json",
+              "nr": 10,
+              "culoare": "verde"
+            },
+            {
+              "id": "functii-continue-11",
+              "nume": "Funcții continue",
+              "fisier": "data/11/analiza/functii-continue.json",
+              "nr": 12,
+              "culoare": "verde"
+            },
+            {
+              "id": "derivate-formule-11",
+              "nume": "Derivate: formule",
+              "fisier": "data/11/analiza/derivate-formule.json",
+              "nr": 20,
+              "culoare": "verde"
+            },
+            {
+              "id": "reguli-de-derivare-11",
+              "nume": "Reguli de derivare",
+              "fisier": "data/11/analiza/reguli-de-derivare.json",
+              "nr": 19,
+              "culoare": "verde"
+            },
+            {
+              "id": "derivate-inverse-si-ordinul-2-11",
+              "nume": "Derivata a doua. Derivatele funcțiilor inverse",
+              "fisier": "data/11/analiza/derivate-inverse-si-ordinul-2.json",
+              "nr": 12,
+              "culoare": "verde"
+            },
+            {
+              "id": "diferentiala-11",
+              "nume": "Diferențiala unei funcții",
+              "fisier": "data/11/analiza/diferentiala.json",
+              "nr": 10,
+              "culoare": "verde"
+            },
+            {
+              "id": "tangenta-11",
+              "nume": "Ecuația tangentei",
+              "fisier": "data/11/analiza/tangenta.json",
+              "nr": 19,
+              "culoare": "verde"
+            }
+          ]
+        },
+        {
+          "id": "aplicatii",
+          "nume": "Aplicații ale derivatelor",
+          "colectii": [
+            {
+              "id": "monotonie-si-extreme-11",
+              "nume": "Monotonie și puncte de extrem",
+              "fisier": "data/11/aplicatii/monotonie-si-extreme.json",
+              "nr": 20,
+              "culoare": "verde"
+            },
+            {
+              "id": "puncte-critice-11",
+              "nume": "Puncte critice și extreme din formulă",
+              "fisier": "data/11/aplicatii/puncte-critice.json",
+              "nr": 12,
+              "culoare": "verde"
+            },
+            {
+              "id": "convexitate-11",
+              "nume": "Convexitate și puncte de inflexiune",
+              "fisier": "data/11/aplicatii/convexitate.json",
+              "nr": 15,
+              "culoare": "verde"
+            },
+            {
+              "id": "asimptote-11",
+              "nume": "Asimptote",
+              "fisier": "data/11/aplicatii/asimptote.json",
+              "nr": 19,
+              "culoare": "verde"
+            },
+            {
+              "id": "viteza-si-acceleratia-11",
+              "nume": "Viteza și accelerația",
+              "fisier": "data/11/aplicatii/viteza-si-acceleratia.json",
+              "nr": 11,
+              "culoare": "verde"
+            }
+          ]
+        },
+        {
           "id": "algebra",
           "nume": "Algebră",
-          "colectii": []
+          "colectii": [
+            {
+              "id": "numere-complexe-11",
+              "nume": "Numere complexe: forma algebrică",
+              "fisier": "data/11/algebra/numere-complexe.json",
+              "nr": 20,
+              "culoare": "verde"
+            },
+            {
+              "id": "forma-trigonometrica-11",
+              "nume": "Forma trigonometrică a numerelor complexe",
+              "fisier": "data/11/algebra/forma-trigonometrica.json",
+              "nr": 14,
+              "culoare": "verde"
+            },
+            {
+              "id": "ecuatii-in-c-11",
+              "nume": "Ecuații în mulțimea numerelor complexe",
+              "fisier": "data/11/algebra/ecuatii-in-c.json",
+              "nr": 11,
+              "culoare": "verde"
+            },
+            {
+              "id": "matrice-11",
+              "nume": "Matrice: operații",
+              "fisier": "data/11/algebra/matrice.json",
+              "nr": 15,
+              "culoare": "verde"
+            },
+            {
+              "id": "determinanti-11",
+              "nume": "Determinanți",
+              "fisier": "data/11/algebra/determinanti.json",
+              "nr": 20,
+              "culoare": "verde"
+            },
+            {
+              "id": "matrice-inversa-11",
+              "nume": "Matrice inversabilă",
+              "fisier": "data/11/algebra/matrice-inversa.json",
+              "nr": 10,
+              "culoare": "verde"
+            },
+            {
+              "id": "sisteme-cramer-11",
+              "nume": "Sisteme liniare. Regula lui Cramer",
+              "fisier": "data/11/algebra/sisteme-cramer.json",
+              "nr": 11,
+              "culoare": "verde"
+            }
+          ]
         },
         {
           "id": "geometrie",
-          "nume": "Geometrie",
-          "colectii": []
+          "nume": "Geometrie în spațiu",
+          "colectii": [
+            {
+              "id": "puncte-drepte-plane-11",
+              "nume": "Puncte, drepte și plane",
+              "fisier": "data/11/geometrie/puncte-drepte-plane.json",
+              "nr": 10,
+              "culoare": "verde"
+            },
+            {
+              "id": "pozitiile-a-doua-drepte-11",
+              "nume": "Pozițiile a două drepte în spațiu",
+              "fisier": "data/11/geometrie/pozitiile-a-doua-drepte.json",
+              "nr": 10,
+              "culoare": "verde"
+            },
+            {
+              "id": "paralelism-in-spatiu-11",
+              "nume": "Paralelism: dreaptă și plan, două plane",
+              "fisier": "data/11/geometrie/paralelism-in-spatiu.json",
+              "nr": 10,
+              "culoare": "verde"
+            },
+            {
+              "id": "perpendicularitate-in-spatiu-11",
+              "nume": "Perpendicularitate: dreaptă și plan",
+              "fisier": "data/11/geometrie/perpendicularitate-in-spatiu.json",
+              "nr": 10,
+              "culoare": "verde"
+            },
+            {
+              "id": "proiectii-si-unghiul-cu-planul-11",
+              "nume": "Proiecții. Unghiul dintre dreaptă și plan",
+              "fisier": "data/11/geometrie/proiectii-si-unghiul-cu-planul.json",
+              "nr": 12,
+              "culoare": "verde"
+            },
+            {
+              "id": "trei-perpendiculare-si-unghi-diedru-11",
+              "nume": "Teorema celor trei perpendiculare. Unghiul diedru",
+              "fisier": "data/11/geometrie/trei-perpendiculare-si-unghi-diedru.json",
+              "nr": 11,
+              "culoare": "verde"
+            },
+            {
+              "id": "transformari-geometrice-11",
+              "nume": "Simetrii, translație, omotetie, rotație",
+              "fisier": "data/11/geometrie/transformari-geometrice.json",
+              "nr": 12,
+              "culoare": "verde"
+            }
+          ]
         }
       ]
     },

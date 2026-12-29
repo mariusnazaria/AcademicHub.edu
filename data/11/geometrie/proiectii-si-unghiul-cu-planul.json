@@ -1,0 +1,163 @@
+[
+  {
+    "id": "proiectii-si-unghiul-cu-planul-11-01",
+    "tip": "simplu",
+    "intrebare": "În cubul din figură, proiecția punctului $B_1$ pe planul $(ABC)$ este:",
+    "variante": [
+      "$B$",
+      "$A$",
+      "$D$",
+      "$C$"
+    ],
+    "corect": 0,
+    "imagine": "data/imagini/g11-k.svg",
+    "explicatie": "$B_1B\\perp(ABC)$."
+  },
+  {
+    "id": "proiectii-si-unghiul-cu-planul-11-02",
+    "tip": "simplu",
+    "intrebare": "În cubul din figură, proiecția dreptei $AB_1$ pe planul $(ABC)$ este:",
+    "variante": [
+      "$A_1B_1$",
+      "$AB$",
+      "$BB_1$",
+      "$AC$"
+    ],
+    "corect": 1,
+    "imagine": "data/imagini/g11-k.svg",
+    "explicatie": "$B_1$ se proiectează în $B$."
+  },
+  {
+    "id": "proiectii-si-unghiul-cu-planul-11-03",
+    "tip": "simplu",
+    "intrebare": "În cubul din figură, proiecția dreptei $AC_1$ pe planul $(ABC)$ este:",
+    "variante": [
+      "$AB$",
+      "$AD$",
+      "$AC$",
+      "$CC_1$"
+    ],
+    "corect": 2,
+    "imagine": "data/imagini/g11-k.svg",
+    "explicatie": "$C_1$ se proiectează în $C$."
+  },
+  {
+    "id": "proiectii-si-unghiul-cu-planul-11-04",
+    "tip": "simplu",
+    "intrebare": "În cubul din figură, unghiul dintre $AB_1$ și planul $(ABC)$ este:",
+    "variante": [
+      "$\\angle B_1BA$",
+      "$\\angle B_1AB$",
+      "$\\angle B_1AC$",
+      "$\\angle AB_1B$"
+    ],
+    "corect": 1,
+    "imagine": "data/imagini/g11-k.svg",
+    "explicatie": "Unghiul dintre dreaptă și proiecția ei."
+  },
+  {
+    "id": "proiectii-si-unghiul-cu-planul-11-05",
+    "tip": "simplu",
+    "intrebare": "În cubul din figură, unghiul dintre $AB_1$ și planul $(ABC)$ are:",
+    "variante": [
+      "$90^\\circ$",
+      "$30^\\circ$",
+      "$60^\\circ$",
+      "$45^\\circ$"
+    ],
+    "corect": 3,
+    "imagine": "data/imagini/g11-k.svg",
+    "explicatie": "$AB_1$ este diagonala pătratului."
+  },
+  {
+    "id": "proiectii-si-unghiul-cu-planul-11-06",
+    "tip": "simplu",
+    "intrebare": "Unghiul dintre o dreaptă și un plan este unghiul dintre dreaptă și:",
+    "variante": [
+      "alt plan",
+      "orice dreaptă din plan",
+      "perpendiculara pe plan",
+      "proiecția ei pe plan"
+    ],
+    "corect": 3,
+    "explicatie": "Întâi găsim proiecția."
+  },
+  {
+    "id": "proiectii-si-unghiul-cu-planul-11-07",
+    "tip": "simplu",
+    "intrebare": "Dacă $d\\perp\\alpha$, unghiul dintre $d$ și $\\alpha$ are:",
+    "variante": [
+      "$0^\\circ$",
+      "$45^\\circ$",
+      "$90^\\circ$",
+      "$180^\\circ$"
+    ],
+    "corect": 2,
+    "explicatie": "Perpendicular înseamnă $90^\\circ$."
+  },
+  {
+    "id": "proiectii-si-unghiul-cu-planul-11-08",
+    "tip": "simplu",
+    "intrebare": "Dacă $d\\parallel\\alpha$, unghiul dintre $d$ și $\\alpha$ are:",
+    "variante": [
+      "$45^\\circ$",
+      "$90^\\circ$",
+      "$60^\\circ$",
+      "$0^\\circ$"
+    ],
+    "corect": 3,
+    "explicatie": "Dreapta este paralelă cu proiecția ei."
+  },
+  {
+    "id": "proiectii-si-unghiul-cu-planul-11-09",
+    "tip": "simplu",
+    "intrebare": "Lungimea proiecției segmentului $l$ pe plan ($\\varphi$ este unghiul cu planul):",
+    "variante": [
+      "$l\\sin\\varphi$",
+      "$l\\operatorname{tg}\\varphi$",
+      "$\\dfrac l{\\cos\\varphi}$",
+      "$l\\cos\\varphi$"
+    ],
+    "corect": 3,
+    "explicatie": "Proiecția este cateta alăturată unghiului."
+  },
+  {
+    "id": "proiectii-si-unghiul-cu-planul-11-10",
+    "tip": "simplu",
+    "intrebare": "Oblica are $10$ și formează $60^\\circ$ cu planul. Proiecția ei are:",
+    "variante": [
+      "$5$",
+      "$10$",
+      "$20$",
+      "$5\\sqrt3$"
+    ],
+    "corect": 0,
+    "explicatie": "$10\\cos60^\\circ=5$."
+  },
+  {
+    "id": "proiectii-si-unghiul-cu-planul-11-11",
+    "tip": "simplu",
+    "intrebare": "Oblica are $8$ și formează $30^\\circ$ cu planul. Distanța de la capătul ei la plan este:",
+    "variante": [
+      "$4$",
+      "$16$",
+      "$4\\sqrt3$",
+      "$8$"
+    ],
+    "corect": 0,
+    "explicatie": "$8\\sin30^\\circ=4$."
+  },
+  {
+    "id": "proiectii-si-unghiul-cu-planul-11-12",
+    "tip": "simplu",
+    "intrebare": "Perpendiculara pe plan are $4$, proiecția oblicei are $3$. Oblica are:",
+    "variante": [
+      "$5$",
+      "$25$",
+      "$\\sqrt7$",
+      "$7$"
+    ],
+    "corect": 0,
+    "explicatie": "$\\sqrt{16+9}=5$."
+  }
+]

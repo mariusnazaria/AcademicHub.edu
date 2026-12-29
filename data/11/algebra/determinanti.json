@@ -1,0 +1,262 @@
+[
+  {
+    "id": "determinanti-11-01",
+    "tip": "simplu",
+    "intrebare": "Cât este determinantul $\\begin{vmatrix}a&b\\\\c&d\\end{vmatrix}$?",
+    "variante": [
+      "$ab-cd$",
+      "$ad+bc$",
+      "$ac-bd$",
+      "$ad-bc$"
+    ],
+    "corect": 3,
+    "explicatie": "Formula: $ad-bc$ (produsul diagonalei principale minus produsul diagonalei secundare)."
+  },
+  {
+    "id": "determinanti-11-02",
+    "tip": "simplu",
+    "intrebare": "Cât este $\\begin{vmatrix}1&2\\\\3&4\\end{vmatrix}$?",
+    "variante": [
+      "$10$",
+      "$-10$",
+      "$2$",
+      "$-2$"
+    ],
+    "corect": 3,
+    "explicatie": "$ad-bc=1\\cdot4-2\\cdot3=4-6=-2$."
+  },
+  {
+    "id": "determinanti-11-03",
+    "tip": "simplu",
+    "intrebare": "Cât este $\\begin{vmatrix}2&0\\\\0&3\\end{vmatrix}$?",
+    "variante": [
+      "$-6$",
+      "$5$",
+      "$0$",
+      "$6$"
+    ],
+    "corect": 3,
+    "explicatie": "$ad-bc=2\\cdot3-0\\cdot0=6$."
+  },
+  {
+    "id": "determinanti-11-04",
+    "tip": "simplu",
+    "intrebare": "Cât este $\\begin{vmatrix}1&0\\\\0&1\\end{vmatrix}$?",
+    "variante": [
+      "$-1$",
+      "$0$",
+      "$2$",
+      "$1$"
+    ],
+    "corect": 3,
+    "explicatie": "$ad-bc=1\\cdot1-0\\cdot0=1$."
+  },
+  {
+    "id": "determinanti-11-05",
+    "tip": "simplu",
+    "intrebare": "Cât este $\\begin{vmatrix}2&4\\\\1&2\\end{vmatrix}$?",
+    "variante": [
+      "$-4$",
+      "$0$",
+      "$4$",
+      "$8$"
+    ],
+    "corect": 1,
+    "explicatie": "$2\\cdot2-4\\cdot1=4-4=0$. Liniile sunt proporționale."
+  },
+  {
+    "id": "determinanti-11-06",
+    "tip": "simplu",
+    "intrebare": "Cât este determinantul matricei diagonale $\\begin{pmatrix}2&0&0\\\\0&3&0\\\\0&0&4\\end{pmatrix}$?",
+    "variante": [
+      "$24$",
+      "$1$",
+      "$0$",
+      "$9$"
+    ],
+    "corect": 0,
+    "explicatie": "La o matrice diagonală determinantul este produsul elementelor de pe diagonală: $2\\cdot3\\cdot4=24$."
+  },
+  {
+    "id": "determinanti-11-07",
+    "tip": "simplu",
+    "intrebare": "$\\begin{vmatrix}3&2\\\\1&4\\end{vmatrix}=$",
+    "variante": [
+      "$14$",
+      "$24$",
+      "$-5$",
+      "$10$"
+    ],
+    "corect": 3,
+    "explicatie": "$3\\cdot4-2\\cdot1=10$."
+  },
+  {
+    "id": "determinanti-11-08",
+    "tip": "simplu",
+    "intrebare": "$\\begin{vmatrix}5&1\\\\2&1\\end{vmatrix}=$",
+    "variante": [
+      "$-3$",
+      "$9$",
+      "$3$",
+      "$7$"
+    ],
+    "corect": 2,
+    "explicatie": "$5\\cdot1-1\\cdot2=3$."
+  },
+  {
+    "id": "determinanti-11-09",
+    "tip": "simplu",
+    "intrebare": "$\\begin{vmatrix}4&3\\\\2&2\\end{vmatrix}=$",
+    "variante": [
+      "$11$",
+      "$-2$",
+      "$14$",
+      "$2$"
+    ],
+    "corect": 3,
+    "explicatie": "$4\\cdot2-3\\cdot2=2$."
+  },
+  {
+    "id": "determinanti-11-10",
+    "tip": "simplu",
+    "intrebare": "$\\begin{vmatrix}-1&2\\\\3&1\\end{vmatrix}=$",
+    "variante": [
+      "$7$",
+      "$-7$",
+      "$5$",
+      "$-5$"
+    ],
+    "corect": 1,
+    "explicatie": "$-1\\cdot1-2\\cdot3=-7$."
+  },
+  {
+    "id": "determinanti-11-11",
+    "tip": "simplu",
+    "intrebare": "$\\begin{vmatrix}x&2\\\\3&1\\end{vmatrix}=$",
+    "variante": [
+      "$3x-2$",
+      "$x-6$",
+      "$x+6$",
+      "$6-x$"
+    ],
+    "corect": 1,
+    "explicatie": "$x\\cdot1-2\\cdot3$."
+  },
+  {
+    "id": "determinanti-11-12",
+    "tip": "simplu",
+    "intrebare": "$\\begin{vmatrix}7&2\\\\3&1\\end{vmatrix}=$",
+    "variante": [
+      "$-1$",
+      "$13$",
+      "$21$",
+      "$1$"
+    ],
+    "corect": 3,
+    "explicatie": "$7\\cdot1-2\\cdot3=1$."
+  },
+  {
+    "id": "determinanti-11-13",
+    "tip": "simplu",
+    "intrebare": "$\\begin{vmatrix}2&-1\\\\4&3\\end{vmatrix}=$",
+    "variante": [
+      "$5$",
+      "$2$",
+      "$10$",
+      "$-10$"
+    ],
+    "corect": 2,
+    "explicatie": "$2\\cdot3-(-1)\\cdot4=10$."
+  },
+  {
+    "id": "determinanti-11-14",
+    "tip": "simplu",
+    "intrebare": "Dacă schimbăm două linii între ele, determinantul:",
+    "variante": [
+      "devine $0$",
+      "se dublează",
+      "își schimbă semnul",
+      "nu se schimbă"
+    ],
+    "corect": 2,
+    "explicatie": "De la $\\Delta$ ajungem la $-\\Delta$."
+  },
+  {
+    "id": "determinanti-11-15",
+    "tip": "simplu",
+    "intrebare": "Determinantul cu două linii egale este:",
+    "variante": [
+      "$1$",
+      "$-1$",
+      "$2$",
+      "$0$"
+    ],
+    "corect": 3,
+    "explicatie": "La schimbarea lor ar trebui să se schimbe semnul, deci este $0$."
+  },
+  {
+    "id": "determinanti-11-16",
+    "tip": "simplu",
+    "intrebare": "Determinantul cu o linie de zerouri este:",
+    "variante": [
+      "$1$",
+      "$-1$",
+      "$0$",
+      "nu există"
+    ],
+    "corect": 2,
+    "explicatie": "Fiecare produs conține un $0$."
+  },
+  {
+    "id": "determinanti-11-17",
+    "tip": "simplu",
+    "intrebare": "$\\det(A^t)=$",
+    "variante": [
+      "$0$",
+      "$\\dfrac1{\\det A}$",
+      "$\\det A$",
+      "$-\\det A$"
+    ],
+    "corect": 2,
+    "explicatie": "Transpunerea nu schimbă determinantul."
+  },
+  {
+    "id": "determinanti-11-18",
+    "tip": "simplu",
+    "intrebare": "$\\det(A\\cdot B)=$",
+    "variante": [
+      "$\\det A-\\det B$",
+      "$1$",
+      "$\\det A\\cdot\\det B$",
+      "$\\det A+\\det B$"
+    ],
+    "corect": 2,
+    "explicatie": "Determinantul produsului este produsul determinanților."
+  },
+  {
+    "id": "determinanti-11-19",
+    "tip": "simplu",
+    "intrebare": "$\\det A=3$, $\\det B=5$. Atunci $\\det(A\\cdot B)=$",
+    "variante": [
+      "$8$",
+      "$1$",
+      "$2$",
+      "$15$"
+    ],
+    "corect": 3,
+    "explicatie": "$3\\cdot5=15$."
+  },
+  {
+    "id": "determinanti-11-20",
+    "tip": "simplu",
+    "intrebare": "Determinantul $\\begin{vmatrix}2&5&1\\\\0&3&7\\\\0&0&4\\end{vmatrix}=$",
+    "variante": [
+      "$24$",
+      "$13$",
+      "$0$",
+      "$9$"
+    ],
+    "corect": 0,
+    "explicatie": "Este triunghiular: înmulțim diagonala $2\\cdot3\\cdot4$."
+  }
+]

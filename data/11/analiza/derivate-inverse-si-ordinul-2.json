@@ -1,0 +1,158 @@
+[
+  {
+    "id": "derivate-inverse-si-ordinul-2-11-01",
+    "tip": "simplu",
+    "intrebare": "Dacă $f(x)=x^3$, atunci $f''(x)=$",
+    "variante": [
+      "$6x$",
+      "$6$",
+      "$3x$",
+      "$3x^2$"
+    ],
+    "corect": 0,
+    "explicatie": "$f'(x)=3x^2$, apoi derivăm încă o dată."
+  },
+  {
+    "id": "derivate-inverse-si-ordinul-2-11-02",
+    "tip": "simplu",
+    "intrebare": "Dacă $f(x)=x^2$, atunci $f''(x)=$",
+    "variante": [
+      "$0$",
+      "$2x$",
+      "$2$",
+      "$1$"
+    ],
+    "corect": 2,
+    "explicatie": "$f'(x)=2x$."
+  },
+  {
+    "id": "derivate-inverse-si-ordinul-2-11-03",
+    "tip": "simplu",
+    "intrebare": "Dacă $f(x)=5x+1$, atunci $f''(x)=$",
+    "variante": [
+      "$0$",
+      "$5$",
+      "$1$",
+      "$5x$"
+    ],
+    "corect": 0,
+    "explicatie": "$f'(x)=5$, iar derivata constantei este $0$."
+  },
+  {
+    "id": "derivate-inverse-si-ordinul-2-11-04",
+    "tip": "simplu",
+    "intrebare": "Dacă $f(x)=\\sin x$, atunci $f''(x)=$",
+    "variante": [
+      "$-\\sin x$",
+      "$-\\cos x$",
+      "$\\cos x$",
+      "$\\sin x$"
+    ],
+    "corect": 0,
+    "explicatie": "$f'(x)=\\cos x$."
+  },
+  {
+    "id": "derivate-inverse-si-ordinul-2-11-05",
+    "tip": "simplu",
+    "intrebare": "Dacă $f(x)=\\cos x$, atunci $f''(x)=$",
+    "variante": [
+      "$\\sin x$",
+      "$-\\sin x$",
+      "$-\\cos x$",
+      "$\\cos x$"
+    ],
+    "corect": 2,
+    "explicatie": "$f'(x)=-\\sin x$."
+  },
+  {
+    "id": "derivate-inverse-si-ordinul-2-11-06",
+    "tip": "simplu",
+    "intrebare": "Dacă $f(x)=e^x$, atunci $f''(x)=$",
+    "variante": [
+      "$e^x$",
+      "$1$",
+      "$2e^x$",
+      "$xe^x$"
+    ],
+    "corect": 0,
+    "explicatie": "$e^x$ nu se schimbă la derivare."
+  },
+  {
+    "id": "derivate-inverse-si-ordinul-2-11-07",
+    "tip": "simplu",
+    "intrebare": "Dacă $f(x)=e^{2x}$, atunci $f''(x)=$",
+    "variante": [
+      "$8e^{2x}$",
+      "$e^{2x}$",
+      "$4e^{2x}$",
+      "$2e^{2x}$"
+    ],
+    "corect": 2,
+    "explicatie": "La fiecare derivare înmulțim cu $2$."
+  },
+  {
+    "id": "derivate-inverse-si-ordinul-2-11-08",
+    "tip": "simplu",
+    "intrebare": "Dacă $f(x)=\\ln x$, atunci $f''(x)=$",
+    "variante": [
+      "$\\dfrac1{x^2}$",
+      "$-\\dfrac1{x^2}$",
+      "$\\dfrac1x$",
+      "$-\\dfrac1x$"
+    ],
+    "corect": 1,
+    "explicatie": "$f'(x)=\\dfrac1x$."
+  },
+  {
+    "id": "derivate-inverse-si-ordinul-2-11-09",
+    "tip": "simplu",
+    "intrebare": "$(\\arcsin x)'=$",
+    "variante": [
+      "$\\dfrac1{1+x^2}$",
+      "$\\dfrac1{\\cos x}$",
+      "$-\\dfrac1{\\sqrt{1-x^2}}$",
+      "$\\dfrac1{\\sqrt{1-x^2}}$"
+    ],
+    "corect": 3,
+    "explicatie": "Formulă directă."
+  },
+  {
+    "id": "derivate-inverse-si-ordinul-2-11-10",
+    "tip": "simplu",
+    "intrebare": "$(\\arccos x)'=$",
+    "variante": [
+      "$\\dfrac1{\\sin x}$",
+      "$-\\dfrac1{1+x^2}$",
+      "$\\dfrac1{\\sqrt{1-x^2}}$",
+      "$-\\dfrac1{\\sqrt{1-x^2}}$"
+    ],
+    "corect": 3,
+    "explicatie": "Ca la arcsin, dar cu minus."
+  },
+  {
+    "id": "derivate-inverse-si-ordinul-2-11-11",
+    "tip": "simplu",
+    "intrebare": "$(\\operatorname{arctg}x)'=$",
+    "variante": [
+      "$\\dfrac1{\\cos^2x}$",
+      "$-\\dfrac1{1+x^2}$",
+      "$\\dfrac1{1+x^2}$",
+      "$\\dfrac1{\\sqrt{1-x^2}}$"
+    ],
+    "corect": 2,
+    "explicatie": "Formulă directă."
+  },
+  {
+    "id": "derivate-inverse-si-ordinul-2-11-12",
+    "tip": "simplu",
+    "intrebare": "$(\\operatorname{arcctg}x)'=$",
+    "variante": [
+      "$-\\dfrac1{1+x^2}$",
+      "$\\dfrac1{1+x^2}$",
+      "$-\\dfrac1{\\sqrt{1-x^2}}$",
+      "$-\\dfrac1{\\sin^2x}$"
+    ],
+    "corect": 0,
+    "explicatie": "Ca la arctg, dar cu minus."
+  }
+]

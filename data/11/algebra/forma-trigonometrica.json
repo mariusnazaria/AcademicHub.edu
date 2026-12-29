@@ -1,0 +1,184 @@
+[
+  {
+    "id": "forma-trigonometrica-11-01",
+    "tip": "simplu",
+    "intrebare": "Forma trigonometrică a numărului $z$ este:",
+    "variante": [
+      "$z=r(\\cos\\varphi+i\\sin\\varphi)$",
+      "$z=r(\\sin\\varphi+i\\cos\\varphi)$",
+      "$z=\\cos r+i\\sin\\varphi$",
+      "$z=r(\\cos\\varphi-i\\sin\\varphi)$"
+    ],
+    "corect": 0,
+    "explicatie": "Cosinusul este partea reală, sinusul este la $i$."
+  },
+  {
+    "id": "forma-trigonometrica-11-02",
+    "tip": "simplu",
+    "intrebare": "În $z=r(\\cos\\varphi+i\\sin\\varphi)$, $r$ este:",
+    "variante": [
+      "partea reală",
+      "modulul lui $z$",
+      "conjugatul lui $z$",
+      "argumentul lui $z$"
+    ],
+    "corect": 1,
+    "explicatie": "$r=|z|=\\sqrt{a^2+b^2}$."
+  },
+  {
+    "id": "forma-trigonometrica-11-03",
+    "tip": "simplu",
+    "intrebare": "În $z=r(\\cos\\varphi+i\\sin\\varphi)$, $\\varphi$ este:",
+    "variante": [
+      "argumentul lui $z$",
+      "modulul lui $z$",
+      "conjugatul lui $z$",
+      "partea imaginară"
+    ],
+    "corect": 0,
+    "explicatie": "Este unghiul cu axa $Ox$."
+  },
+  {
+    "id": "forma-trigonometrica-11-04",
+    "tip": "simplu",
+    "intrebare": "Argumentul numărului $z=1+i$ este:",
+    "variante": [
+      "$\\dfrac\\pi3$",
+      "$\\dfrac\\pi4$",
+      "$\\pi$",
+      "$\\dfrac\\pi2$"
+    ],
+    "corect": 1,
+    "explicatie": "Punctul $(1;1)$ este pe bisectoare."
+  },
+  {
+    "id": "forma-trigonometrica-11-05",
+    "tip": "simplu",
+    "intrebare": "Argumentul numărului $z=i$ este:",
+    "variante": [
+      "$\\dfrac\\pi4$",
+      "$0$",
+      "$\\pi$",
+      "$\\dfrac\\pi2$"
+    ],
+    "corect": 3,
+    "explicatie": "Punctul $(0;1)$ este pe axa $Oy$."
+  },
+  {
+    "id": "forma-trigonometrica-11-06",
+    "tip": "simplu",
+    "intrebare": "Argumentul numărului $z=-1$ este:",
+    "variante": [
+      "$0$",
+      "$-1$",
+      "$\\dfrac\\pi2$",
+      "$\\pi$"
+    ],
+    "corect": 3,
+    "explicatie": "Punctul $(-1;0)$ este pe axa $Ox$, în stânga."
+  },
+  {
+    "id": "forma-trigonometrica-11-07",
+    "tip": "simplu",
+    "intrebare": "Argumentul numărului $z=5$ este:",
+    "variante": [
+      "$\\pi$",
+      "$0$",
+      "$5$",
+      "$\\dfrac\\pi2$"
+    ],
+    "corect": 1,
+    "explicatie": "Numerele pozitive sunt pe axa $Ox$, în dreapta."
+  },
+  {
+    "id": "forma-trigonometrica-11-08",
+    "tip": "simplu",
+    "intrebare": "La înmulțire, argumentele:",
+    "variante": [
+      "se înmulțesc",
+      "se scad",
+      "se adună",
+      "se împart"
+    ],
+    "corect": 2,
+    "explicatie": "Modulele se înmulțesc, argumentele se adună."
+  },
+  {
+    "id": "forma-trigonometrica-11-09",
+    "tip": "simplu",
+    "intrebare": "La împărțire, argumentele:",
+    "variante": [
+      "se înmulțesc",
+      "se adună",
+      "se împart",
+      "se scad"
+    ],
+    "corect": 3,
+    "explicatie": "Modulele se împart, argumentele se scad."
+  },
+  {
+    "id": "forma-trigonometrica-11-10",
+    "tip": "simplu",
+    "intrebare": "Formula lui Moivre: $\\left(r(\\cos\\varphi+i\\sin\\varphi)\\right)^n=$",
+    "variante": [
+      "$r^n(\\cos n\\varphi+i\\sin n\\varphi)$",
+      "$r^n(\\cos\\varphi+i\\sin\\varphi)$",
+      "$nr(\\cos n\\varphi+i\\sin n\\varphi)$",
+      "$r^n(\\cos^n\\varphi+i\\sin^n\\varphi)$"
+    ],
+    "corect": 0,
+    "explicatie": "Modulul la putere, argumentul înmulțit cu $n$."
+  },
+  {
+    "id": "forma-trigonometrica-11-11",
+    "tip": "simplu",
+    "intrebare": "$|z|=2$. Atunci $|z^3|=$",
+    "variante": [
+      "$8$",
+      "$2$",
+      "$5$",
+      "$6$"
+    ],
+    "corect": 0,
+    "explicatie": "$|z^n|=|z|^n$."
+  },
+  {
+    "id": "forma-trigonometrica-11-12",
+    "tip": "simplu",
+    "intrebare": "$|z_1|=3$ și $|z_2|=4$. Atunci $|z_1\\cdot z_2|=$",
+    "variante": [
+      "$12$",
+      "$5$",
+      "$1$",
+      "$7$"
+    ],
+    "corect": 0,
+    "explicatie": "Modulele se înmulțesc."
+  },
+  {
+    "id": "forma-trigonometrica-11-13",
+    "tip": "simplu",
+    "intrebare": "$\\cos\\dfrac\\pi2+i\\sin\\dfrac\\pi2=$",
+    "variante": [
+      "$i$",
+      "$1$",
+      "$-1$",
+      "$-i$"
+    ],
+    "corect": 0,
+    "explicatie": "$\\cos\\dfrac\\pi2=0$, $\\sin\\dfrac\\pi2=1$."
+  },
+  {
+    "id": "forma-trigonometrica-11-14",
+    "tip": "simplu",
+    "intrebare": "Câte rădăcini de ordinul $5$ are un număr complex nenul?",
+    "variante": [
+      "$2$",
+      "$1$",
+      "$10$",
+      "$5$"
+    ],
+    "corect": 3,
+    "explicatie": "Rădăcini de ordinul $n$ sunt exact $n$."
+  }
+]

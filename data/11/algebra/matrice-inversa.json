@@ -1,0 +1,132 @@
+[
+  {
+    "id": "matrice-inversa-11-01",
+    "tip": "simplu",
+    "intrebare": "Matricea $A$ este inversabilă dacă:",
+    "variante": [
+      "$\\det A=1$ doar",
+      "$\\det A=0$",
+      "$\\det A>0$ doar",
+      "$\\det A\\neq0$"
+    ],
+    "corect": 3,
+    "explicatie": "Împărțim la $\\det A$, deci nu poate fi $0$."
+  },
+  {
+    "id": "matrice-inversa-11-02",
+    "tip": "simplu",
+    "intrebare": "$A\\cdot A^{-1}=$",
+    "variante": [
+      "$I$",
+      "$A$",
+      "$O$",
+      "$A^2$"
+    ],
+    "corect": 0,
+    "explicatie": "Obținem matricea unitate."
+  },
+  {
+    "id": "matrice-inversa-11-03",
+    "tip": "simplu",
+    "intrebare": "$A\\cdot I=$",
+    "variante": [
+      "$A^{-1}$",
+      "$A$",
+      "$I$",
+      "$O$"
+    ],
+    "corect": 1,
+    "explicatie": "$I$ este ca numărul $1$ la înmulțire."
+  },
+  {
+    "id": "matrice-inversa-11-04",
+    "tip": "simplu",
+    "intrebare": "$\\det A=4$. Atunci $\\det(A^{-1})=$",
+    "variante": [
+      "$4$",
+      "$1$",
+      "$\\dfrac14$",
+      "$-4$"
+    ],
+    "corect": 2,
+    "explicatie": "$\\det A\\cdot\\det A^{-1}=1$."
+  },
+  {
+    "id": "matrice-inversa-11-05",
+    "tip": "simplu",
+    "intrebare": "Care matrice este inversabilă?",
+    "variante": [
+      "$\\begin{pmatrix}0&0\\\\3&5\\end{pmatrix}$",
+      "$\\begin{pmatrix}2&2\\\\1&1\\end{pmatrix}$",
+      "$\\begin{pmatrix}1&2\\\\3&4\\end{pmatrix}$",
+      "$\\begin{pmatrix}1&2\\\\2&4\\end{pmatrix}$"
+    ],
+    "corect": 2,
+    "explicatie": "Doar aici $\\det A=-2\\neq0$."
+  },
+  {
+    "id": "matrice-inversa-11-06",
+    "tip": "simplu",
+    "intrebare": "Matricea $\\begin{pmatrix}x&2\\\\3&1\\end{pmatrix}$ nu este inversabilă pentru:",
+    "variante": [
+      "$x=6$",
+      "$x=0$",
+      "$x=-6$",
+      "$x=5$"
+    ],
+    "corect": 0,
+    "explicatie": "$x-6=0$."
+  },
+  {
+    "id": "matrice-inversa-11-07",
+    "tip": "simplu",
+    "intrebare": "Matricea $\\begin{pmatrix}4&x\\\\2&3\\end{pmatrix}$ nu este inversabilă pentru:",
+    "variante": [
+      "$x=-6$",
+      "$x=12$",
+      "$x=6$",
+      "$x=0$"
+    ],
+    "corect": 2,
+    "explicatie": "$12-2x=0$."
+  },
+  {
+    "id": "matrice-inversa-11-08",
+    "tip": "simplu",
+    "intrebare": "Din $AX=B$ rezultă:",
+    "variante": [
+      "$X=BA^{-1}$",
+      "$X=AB$",
+      "$X=\\dfrac BA$",
+      "$X=A^{-1}B$"
+    ],
+    "corect": 3,
+    "explicatie": "Înmulțim la stânga cu $A^{-1}$."
+  },
+  {
+    "id": "matrice-inversa-11-09",
+    "tip": "simplu",
+    "intrebare": "Din $XA=B$ rezultă:",
+    "variante": [
+      "$X=BA$",
+      "$X=A^{-1}B$",
+      "$X=BA^{-1}$",
+      "$X=\\dfrac BA$"
+    ],
+    "corect": 2,
+    "explicatie": "Înmulțim la dreapta cu $A^{-1}$."
+  },
+  {
+    "id": "matrice-inversa-11-10",
+    "tip": "simplu",
+    "intrebare": "Inversa matricei $\\begin{pmatrix}2&0\\\\0&5\\end{pmatrix}$ este:",
+    "variante": [
+      "$\\begin{pmatrix}\\frac12&0\\\\0&\\frac15\\end{pmatrix}$",
+      "$\\begin{pmatrix}0&\\frac12\\\\\\frac15&0\\end{pmatrix}$",
+      "$\\begin{pmatrix}5&0\\\\0&2\\end{pmatrix}$",
+      "$\\begin{pmatrix}-2&0\\\\0&-5\\end{pmatrix}$"
+    ],
+    "corect": 0,
+    "explicatie": "La matricea diagonală inversăm fiecare număr."
+  }
+]

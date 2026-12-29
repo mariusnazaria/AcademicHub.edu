@@ -1,0 +1,145 @@
+[
+  {
+    "id": "viteza-si-acceleratia-11-01",
+    "tip": "simplu",
+    "intrebare": "Viteza este derivata:",
+    "variante": [
+      "timpului",
+      "forței",
+      "distanței",
+      "accelerației"
+    ],
+    "corect": 2,
+    "explicatie": "$v(t)=s'(t)$."
+  },
+  {
+    "id": "viteza-si-acceleratia-11-02",
+    "tip": "simplu",
+    "intrebare": "Accelerația este derivata:",
+    "variante": [
+      "masei",
+      "timpului",
+      "distanței",
+      "vitezei"
+    ],
+    "corect": 3,
+    "explicatie": "$a(t)=v'(t)$."
+  },
+  {
+    "id": "viteza-si-acceleratia-11-03",
+    "tip": "simplu",
+    "intrebare": "Accelerația, scrisă prin distanță, este:",
+    "variante": [
+      "$a=s'(t)$",
+      "$a=s''(t)$",
+      "$a=\\dfrac{s(t)}t$",
+      "$a=s(t)$"
+    ],
+    "corect": 1,
+    "explicatie": "Derivăm distanța de două ori."
+  },
+  {
+    "id": "viteza-si-acceleratia-11-04",
+    "tip": "simplu",
+    "intrebare": "$s(t)=t^2$. Viteza la momentul $t=3$ este:",
+    "variante": [
+      "$9$",
+      "$6$",
+      "$2$",
+      "$3$"
+    ],
+    "corect": 1,
+    "explicatie": "$v(t)=2t$."
+  },
+  {
+    "id": "viteza-si-acceleratia-11-05",
+    "tip": "simplu",
+    "intrebare": "$s(t)=5t$. Viteza este:",
+    "variante": [
+      "$t$",
+      "$0$",
+      "$5t$",
+      "$5$"
+    ],
+    "corect": 3,
+    "explicatie": "$(5t)'=5$."
+  },
+  {
+    "id": "viteza-si-acceleratia-11-06",
+    "tip": "simplu",
+    "intrebare": "$s(t)=t^3$. Viteza la momentul $t=2$ este:",
+    "variante": [
+      "$12$",
+      "$6$",
+      "$8$",
+      "$4$"
+    ],
+    "corect": 0,
+    "explicatie": "$v(t)=3t^2$."
+  },
+  {
+    "id": "viteza-si-acceleratia-11-07",
+    "tip": "simplu",
+    "intrebare": "$s(t)=t^2+4t$. Viteza la momentul $t=1$ este:",
+    "variante": [
+      "$5$",
+      "$4$",
+      "$2$",
+      "$6$"
+    ],
+    "corect": 3,
+    "explicatie": "$v(t)=2t+4$."
+  },
+  {
+    "id": "viteza-si-acceleratia-11-08",
+    "tip": "simplu",
+    "intrebare": "$v(t)=3t^2$. Accelerația la momentul $t=1$ este:",
+    "variante": [
+      "$3$",
+      "$1$",
+      "$6$",
+      "$9$"
+    ],
+    "corect": 2,
+    "explicatie": "$a(t)=6t$."
+  },
+  {
+    "id": "viteza-si-acceleratia-11-09",
+    "tip": "simplu",
+    "intrebare": "$s(t)=2t^2$. Accelerația este:",
+    "variante": [
+      "$4t$",
+      "$4$",
+      "$2t$",
+      "$2$"
+    ],
+    "corect": 1,
+    "explicatie": "$s'(t)=4t$, iar $s''(t)=4$."
+  },
+  {
+    "id": "viteza-si-acceleratia-11-10",
+    "tip": "simplu",
+    "intrebare": "Corpul se oprește când:",
+    "variante": [
+      "$a(t)=0$",
+      "$s(t)=0$",
+      "$v(t)=0$",
+      "$t=0$"
+    ],
+    "corect": 2,
+    "explicatie": "Oprit înseamnă viteză zero."
+  },
+  {
+    "id": "viteza-si-acceleratia-11-11",
+    "tip": "simplu",
+    "intrebare": "$v(t)=10-2t$. Corpul se oprește la momentul:",
+    "variante": [
+      "$t=10$",
+      "$t=5$",
+      "$t=2$",
+      "$t=0$"
+    ],
+    "corect": 1,
+    "explicatie": "$10-2t=0$."
+  }
+]
