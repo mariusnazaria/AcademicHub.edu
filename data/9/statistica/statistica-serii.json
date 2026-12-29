@@ -1,0 +1,171 @@
+[
+  {
+    "id": "statistica-serii-m01",
+    "tip": "simplu",
+    "intrebare": "Media aritmetică este:",
+    "variante": [
+      "valoarea care apare cel mai des",
+      "cea mai mare minus cea mai mică valoare",
+      "valoarea din mijloc",
+      "suma valorilor împărțită la numărul lor"
+    ],
+    "corect": 3,
+    "explicatie": "Adunăm valorile și împărțim la câte sunt."
+  },
+  {
+    "id": "statistica-serii-m02",
+    "tip": "simplu",
+    "intrebare": "Ce facem mai întâi ca să aflăm mediana?",
+    "variante": [
+      "ordonăm valorile",
+      "adunăm valorile",
+      "alegem valoarea cea mai mare",
+      "împărțim la $2$"
+    ],
+    "corect": 0,
+    "explicatie": "Mediana se citește doar din șirul ordonat."
+  },
+  {
+    "id": "statistica-serii-m03",
+    "tip": "simplu",
+    "intrebare": "Modulul (moda) unei serii este:",
+    "variante": [
+      "cea mai mare valoare",
+      "valoarea din mijloc",
+      "media valorilor",
+      "valoarea care apare cel mai des"
+    ],
+    "corect": 3,
+    "explicatie": "Modulul este valoarea cea mai frecventă."
+  },
+  {
+    "id": "statistica-serii-m04",
+    "tip": "simplu",
+    "intrebare": "Media numerelor $4,6,8$ este:",
+    "variante": [
+      "$18$",
+      "$9$",
+      "$6$",
+      "$4$"
+    ],
+    "corect": 2,
+    "explicatie": "$18:3=6$."
+  },
+  {
+    "id": "statistica-serii-m05",
+    "tip": "simplu",
+    "intrebare": "Media numerelor $5$ și $7$ este:",
+    "variante": [
+      "$2$",
+      "$35$",
+      "$12$",
+      "$6$"
+    ],
+    "corect": 3,
+    "explicatie": "$12:2=6$."
+  },
+  {
+    "id": "statistica-serii-m06",
+    "tip": "simplu",
+    "intrebare": "Media numerelor $2,3,7$ este:",
+    "variante": [
+      "$12$",
+      "$4$",
+      "$6$",
+      "$3$"
+    ],
+    "corect": 1,
+    "explicatie": "$12:3=4$."
+  },
+  {
+    "id": "statistica-serii-m07",
+    "tip": "simplu",
+    "intrebare": "Media notelor $10,10,7,9$ este:",
+    "variante": [
+      "$10$",
+      "$9$",
+      "$36$",
+      "$9{,}5$"
+    ],
+    "corect": 1,
+    "explicatie": "$36:4=9$."
+  },
+  {
+    "id": "statistica-serii-m08",
+    "tip": "simplu",
+    "intrebare": "Mediana șirului $1,3,9$ este:",
+    "variante": [
+      "$\\dfrac{13}3$",
+      "$1$",
+      "$3$",
+      "$9$"
+    ],
+    "corect": 2,
+    "explicatie": "Este valoarea din mijloc."
+  },
+  {
+    "id": "statistica-serii-m09",
+    "tip": "simplu",
+    "intrebare": "Mediana șirului $2,5,8,10,11$ este:",
+    "variante": [
+      "$10$",
+      "$5$",
+      "$8$",
+      "$7{,}2$"
+    ],
+    "corect": 2,
+    "explicatie": "A treia din cinci valori ordonate."
+  },
+  {
+    "id": "statistica-serii-m10",
+    "tip": "simplu",
+    "intrebare": "Mediana șirului $5,1,3$ este:",
+    "variante": [
+      "$1$",
+      "$5$",
+      "$9$",
+      "$3$"
+    ],
+    "corect": 3,
+    "explicatie": "Ordonăm: $1,3,5$."
+  },
+  {
+    "id": "statistica-serii-m11",
+    "tip": "simplu",
+    "intrebare": "Mediana șirului $2,4,6,9$ este:",
+    "variante": [
+      "$5$",
+      "$5{,}25$",
+      "$6$",
+      "$4$"
+    ],
+    "corect": 0,
+    "explicatie": "Media celor două valori din mijloc: $\\dfrac{4+6}2$."
+  },
+  {
+    "id": "statistica-serii-m12",
+    "tip": "simplu",
+    "intrebare": "Modulul șirului $2,3,3,5$ este:",
+    "variante": [
+      "$3$",
+      "$5$",
+      "$2$",
+      "$3{,}25$"
+    ],
+    "corect": 0,
+    "explicatie": "$3$ apare de cele mai multe ori."
+  },
+  {
+    "id": "statistica-serii-m13",
+    "tip": "simplu",
+    "intrebare": "Modulul șirului $7,7,8,9,9,9$ este:",
+    "variante": [
+      "$7$",
+      "$8$",
+      "$9$",
+      "$8{,}5$"
+    ],
+    "corect": 2,
+    "explicatie": "$9$ apare de trei ori."
+  }
+]

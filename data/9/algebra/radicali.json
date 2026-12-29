@@ -1,0 +1,262 @@
+[
+  {
+    "id": "radicali-m01",
+    "tip": "simplu",
+    "intrebare": "Cât este $\\sqrt{9}$?",
+    "variante": [
+      "$9$",
+      "$81$",
+      "$3$",
+      "$4{,}5$"
+    ],
+    "corect": 2,
+    "explicatie": "$3^2=9$, deci $\\sqrt{9}=3$."
+  },
+  {
+    "id": "radicali-m02",
+    "tip": "simplu",
+    "intrebare": "Cât este $(\\sqrt{5})^2$?",
+    "variante": [
+      "$10$",
+      "$25$",
+      "$5$",
+      "$\\sqrt{10}$"
+    ],
+    "corect": 2,
+    "explicatie": "Radicalul și pătratul se anulează: $(\\sqrt{5})^2=5$."
+  },
+  {
+    "id": "radicali-m03",
+    "tip": "simplu",
+    "intrebare": "Cât este $\\sqrt{ab}$ (pentru $a,b\\geq0$)?",
+    "variante": [
+      "$\\sqrt{a}\\cdot\\sqrt{b}$",
+      "$\\sqrt{a}+\\sqrt{b}$",
+      "$\\sqrt{a}:\\sqrt{b}$",
+      "$a\\sqrt{b}$"
+    ],
+    "corect": 0,
+    "explicatie": "Radicalul unui produs este produsul radicalilor: $\\sqrt{ab}=\\sqrt a\\cdot\\sqrt b$."
+  },
+  {
+    "id": "radicali-m04",
+    "tip": "simplu",
+    "intrebare": "Cât este $\\sqrt{50}$?",
+    "variante": [
+      "$2\\sqrt{5}$",
+      "$5\\sqrt{2}$",
+      "$25\\sqrt{2}$",
+      "$10\\sqrt{5}$"
+    ],
+    "corect": 1,
+    "explicatie": "$\\sqrt{50}=\\sqrt{25\\cdot2}=5\\sqrt2$."
+  },
+  {
+    "id": "radicali-m05",
+    "tip": "simplu",
+    "intrebare": "Cât este $\\sqrt{12}$?",
+    "variante": [
+      "$3\\sqrt{2}$",
+      "$2\\sqrt{3}$",
+      "$4\\sqrt{3}$",
+      "$6\\sqrt{2}$"
+    ],
+    "corect": 1,
+    "explicatie": "$\\sqrt{12}=\\sqrt{4\\cdot3}=2\\sqrt3$."
+  },
+  {
+    "id": "radicali-m06",
+    "tip": "simplu",
+    "intrebare": "Cât este $\\sqrt[3]{8}$?",
+    "variante": [
+      "$4$",
+      "$3$",
+      "$2$",
+      "$\\frac83$"
+    ],
+    "corect": 2,
+    "explicatie": "$2^3=8$, deci radicalul de ordinul $3$ din $8$ este $2$."
+  },
+  {
+    "id": "radicali-m07",
+    "tip": "simplu",
+    "intrebare": "Cât este $\\sqrt{x^2}$?",
+    "variante": [
+      "$-x$",
+      "$x^2$",
+      "$x$",
+      "$|x|$"
+    ],
+    "corect": 3,
+    "explicatie": "Radicalul unui pătrat este modulul bazei, pentru că rezultatul nu poate fi negativ: $|x|$."
+  },
+  {
+    "id": "radicali-m08",
+    "tip": "simplu",
+    "intrebare": "Cât este $\\sqrt{2}\\cdot\\sqrt{8}$?",
+    "variante": [
+      "$16$",
+      "$10$",
+      "$\\sqrt{10}$",
+      "$4$"
+    ],
+    "corect": 3,
+    "explicatie": "$\\sqrt2\\cdot\\sqrt8=\\sqrt{16}=4$."
+  },
+  {
+    "id": "radicali-m09",
+    "tip": "simplu",
+    "intrebare": "$\\sqrt{18}=$",
+    "variante": [
+      "$9\\sqrt2$",
+      "$6\\sqrt3$",
+      "$2\\sqrt3$",
+      "$3\\sqrt2$"
+    ],
+    "corect": 3,
+    "explicatie": "$\\sqrt{18}=\\sqrt{9\\cdot2}=3\\sqrt2$."
+  },
+  {
+    "id": "radicali-m10",
+    "tip": "simplu",
+    "intrebare": "Cu ce amplificăm $\\dfrac5{\\sqrt3}$ ca să raționalizăm numitorul?",
+    "variante": [
+      "$5$",
+      "$\\sqrt3$",
+      "$3$",
+      "$\\sqrt5$"
+    ],
+    "corect": 1,
+    "explicatie": "$\\sqrt3\\cdot\\sqrt3=3$, deci radicalul dispare de la numitor."
+  },
+  {
+    "id": "radicali-m11",
+    "tip": "simplu",
+    "intrebare": "Cu ce amplificăm $\\dfrac1{\\sqrt5-2}$ ca să raționalizăm numitorul?",
+    "variante": [
+      "$\\sqrt5$",
+      "$\\sqrt5-2$",
+      "$2$",
+      "$\\sqrt5+2$"
+    ],
+    "corect": 3,
+    "explicatie": "Folosim conjugata: $(\\sqrt5-2)(\\sqrt5+2)=5-4=1$."
+  },
+  {
+    "id": "radicali-m12",
+    "tip": "simplu",
+    "intrebare": "$\\sqrt{144}=$",
+    "variante": [
+      "$14$",
+      "$11$",
+      "$72$",
+      "$12$"
+    ],
+    "corect": 3,
+    "explicatie": "$12^2=144$."
+  },
+  {
+    "id": "radicali-m13",
+    "tip": "simplu",
+    "intrebare": "$\\sqrt{225}=$",
+    "variante": [
+      "$25$",
+      "$112{,}5$",
+      "$13$",
+      "$15$"
+    ],
+    "corect": 3,
+    "explicatie": "$15^2=225$."
+  },
+  {
+    "id": "radicali-m14",
+    "tip": "simplu",
+    "intrebare": "$\\sqrt{75}=$",
+    "variante": [
+      "$25\\sqrt3$",
+      "$5\\sqrt3$",
+      "$15\\sqrt5$",
+      "$3\\sqrt5$"
+    ],
+    "corect": 1,
+    "explicatie": "$\\sqrt{75}=\\sqrt{25\\cdot3}=5\\sqrt3$."
+  },
+  {
+    "id": "radicali-m15",
+    "tip": "simplu",
+    "intrebare": "$\\sqrt8=$",
+    "variante": [
+      "$4\\sqrt2$",
+      "$4$",
+      "$2\\sqrt4$",
+      "$2\\sqrt2$"
+    ],
+    "corect": 3,
+    "explicatie": "$\\sqrt8=\\sqrt{4\\cdot2}=2\\sqrt2$."
+  },
+  {
+    "id": "radicali-m16",
+    "tip": "simplu",
+    "intrebare": "$\\sqrt{\\dfrac ab}=$ ($a\\geq0,\\ b>0$)",
+    "variante": [
+      "$\\sqrt a-\\sqrt b$",
+      "$\\dfrac{\\sqrt a}b$",
+      "$\\dfrac a{\\sqrt b}$",
+      "$\\dfrac{\\sqrt a}{\\sqrt b}$"
+    ],
+    "corect": 3,
+    "explicatie": "Radicalul se aplică și numărătorului, și numitorului."
+  },
+  {
+    "id": "radicali-m17",
+    "tip": "simplu",
+    "intrebare": "$2\\sqrt3+5\\sqrt3=$",
+    "variante": [
+      "$10\\sqrt3$",
+      "$7\\sqrt3$",
+      "$21$",
+      "$7\\sqrt6$"
+    ],
+    "corect": 1,
+    "explicatie": "Adunăm coeficienții: $2+5=7$."
+  },
+  {
+    "id": "radicali-m18",
+    "tip": "simplu",
+    "intrebare": "$\\dfrac1{\\sqrt2}=$",
+    "variante": [
+      "$\\sqrt2$",
+      "$2\\sqrt2$",
+      "$\\dfrac{\\sqrt2}2$",
+      "$\\dfrac12$"
+    ],
+    "corect": 2,
+    "explicatie": "Amplificăm cu $\\sqrt2$."
+  },
+  {
+    "id": "radicali-m19",
+    "tip": "simplu",
+    "intrebare": "Cu ce amplificăm $\\dfrac3{\\sqrt7+\\sqrt2}$ ca să raționalizăm numitorul?",
+    "variante": [
+      "$\\sqrt{14}$",
+      "$\\sqrt7$",
+      "$\\sqrt7-\\sqrt2$",
+      "$\\sqrt7+\\sqrt2$"
+    ],
+    "corect": 2,
+    "explicatie": "Folosim conjugata: $(\\sqrt7+\\sqrt2)(\\sqrt7-\\sqrt2)=7-2=5$."
+  },
+  {
+    "id": "radicali-m20",
+    "tip": "simplu",
+    "intrebare": "$3\\sqrt2$, cu factorul introdus sub radical, este:",
+    "variante": [
+      "$\\sqrt{12}$",
+      "$\\sqrt{36}$",
+      "$\\sqrt6$",
+      "$\\sqrt{18}$"
+    ],
+    "corect": 3,
+    "explicatie": "$3\\sqrt2=\\sqrt{3^2\\cdot2}=\\sqrt{18}$."
+  }
+]

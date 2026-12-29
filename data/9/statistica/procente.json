@@ -1,0 +1,223 @@
+[
+  {
+    "id": "procente-m01",
+    "tip": "simplu",
+    "intrebare": "$p\\%$ din $a$ este:",
+    "variante": [
+      "$\\dfrac{100\\cdot a}p$",
+      "$\\dfrac{p\\cdot a}{100}$",
+      "$p\\cdot a$",
+      "$\\dfrac p{100}+a$"
+    ],
+    "corect": 1,
+    "explicatie": "$p\\%=\\dfrac p{100}$, deci înmulțim $a$ cu $\\dfrac p{100}$."
+  },
+  {
+    "id": "procente-m02",
+    "tip": "simplu",
+    "intrebare": "Un preț scade cu $15\\%$. Prețul nou se află înmulțind cu:",
+    "variante": [
+      "$0{,}85$",
+      "$1{,}15$",
+      "$0{,}15$",
+      "$0{,}95$"
+    ],
+    "corect": 0,
+    "explicatie": "Rămân $100\\%-15\\%=85\\%$."
+  },
+  {
+    "id": "procente-m03",
+    "tip": "simplu",
+    "intrebare": "$10\\%$ din $80$ este:",
+    "variante": [
+      "$70$",
+      "$10$",
+      "$0{,}8$",
+      "$8$"
+    ],
+    "corect": 3,
+    "explicatie": "Împărțim la $10$."
+  },
+  {
+    "id": "procente-m04",
+    "tip": "simplu",
+    "intrebare": "$25\\%$ din $40$ este:",
+    "variante": [
+      "$10$",
+      "$4$",
+      "$15$",
+      "$25$"
+    ],
+    "corect": 0,
+    "explicatie": "$25\\%$ este un sfert."
+  },
+  {
+    "id": "procente-m05",
+    "tip": "simplu",
+    "intrebare": "$50\\%$ din $90$ este:",
+    "variante": [
+      "$50$",
+      "$180$",
+      "$45$",
+      "$40$"
+    ],
+    "corect": 2,
+    "explicatie": "$50\\%$ este jumătate."
+  },
+  {
+    "id": "procente-m06",
+    "tip": "simplu",
+    "intrebare": "$1\\%$ din $300$ este:",
+    "variante": [
+      "$299$",
+      "$3$",
+      "$30$",
+      "$0{,}3$"
+    ],
+    "corect": 1,
+    "explicatie": "Împărțim la $100$."
+  },
+  {
+    "id": "procente-m07",
+    "tip": "simplu",
+    "intrebare": "$30\\%$ din $200$ este:",
+    "variante": [
+      "$170$",
+      "$6$",
+      "$30$",
+      "$60$"
+    ],
+    "corect": 3,
+    "explicatie": "$0{,}3\\cdot200=60$."
+  },
+  {
+    "id": "procente-m08",
+    "tip": "simplu",
+    "intrebare": "$20\\%$ scris ca fracție este:",
+    "variante": [
+      "$\\dfrac1{20}$",
+      "$\\dfrac12$",
+      "$\\dfrac25$",
+      "$\\dfrac15$"
+    ],
+    "corect": 3,
+    "explicatie": "$\\dfrac{20}{100}=\\dfrac15$."
+  },
+  {
+    "id": "procente-m09",
+    "tip": "simplu",
+    "intrebare": "$75\\%$ scris ca fracție este:",
+    "variante": [
+      "$\\dfrac23$",
+      "$\\dfrac14$",
+      "$\\dfrac75$",
+      "$\\dfrac34$"
+    ],
+    "corect": 3,
+    "explicatie": "$\\dfrac{75}{100}=\\dfrac34$."
+  },
+  {
+    "id": "procente-m10",
+    "tip": "simplu",
+    "intrebare": "$0{,}35$ scris în procente este:",
+    "variante": [
+      "$0{,}35\\%$",
+      "$3{,}5\\%$",
+      "$35\\%$",
+      "$350\\%$"
+    ],
+    "corect": 2,
+    "explicatie": "Înmulțim cu $100$."
+  },
+  {
+    "id": "procente-m11",
+    "tip": "simplu",
+    "intrebare": "$0{,}05$ scris în procente este:",
+    "variante": [
+      "$0{,}05\\%$",
+      "$50\\%$",
+      "$0{,}5\\%$",
+      "$5\\%$"
+    ],
+    "corect": 3,
+    "explicatie": "Înmulțim cu $100$."
+  },
+  {
+    "id": "procente-m12",
+    "tip": "simplu",
+    "intrebare": "Un preț crește cu $20\\%$. Prețul nou se află înmulțind cu:",
+    "variante": [
+      "$0{,}2$",
+      "$1{,}02$",
+      "$1{,}2$",
+      "$0{,}8$"
+    ],
+    "corect": 2,
+    "explicatie": "$100\\%+20\\%=120\\%$."
+  },
+  {
+    "id": "procente-m13",
+    "tip": "simplu",
+    "intrebare": "Un preț crește cu $5\\%$. Prețul nou se află înmulțind cu:",
+    "variante": [
+      "$0{,}05$",
+      "$1{,}5$",
+      "$1{,}05$",
+      "$0{,}95$"
+    ],
+    "corect": 2,
+    "explicatie": "$100\\%+5\\%=105\\%$."
+  },
+  {
+    "id": "procente-m14",
+    "tip": "simplu",
+    "intrebare": "Un preț scade cu $10\\%$. Prețul nou se află înmulțind cu:",
+    "variante": [
+      "$1{,}1$",
+      "$0{,}99$",
+      "$0{,}9$",
+      "$0{,}1$"
+    ],
+    "corect": 2,
+    "explicatie": "$100\\%-10\\%=90\\%$."
+  },
+  {
+    "id": "procente-m15",
+    "tip": "simplu",
+    "intrebare": "Un preț de $100$ de lei crește cu $10\\%$. Prețul nou este:",
+    "variante": [
+      "$110$ lei",
+      "$90$ lei",
+      "$101$ lei",
+      "$120$ lei"
+    ],
+    "corect": 0,
+    "explicatie": "$100\\cdot1{,}1=110$."
+  },
+  {
+    "id": "procente-m16",
+    "tip": "simplu",
+    "intrebare": "Un preț de $200$ de lei scade cu $25\\%$. Prețul nou este:",
+    "variante": [
+      "$175$ lei",
+      "$150$ lei",
+      "$250$ lei",
+      "$50$ lei"
+    ],
+    "corect": 1,
+    "explicatie": "$25\\%$ din $200$ este $50$."
+  },
+  {
+    "id": "procente-m17",
+    "tip": "simplu",
+    "intrebare": "Cât la sută este $5$ din $20$?",
+    "variante": [
+      "$25\\%$",
+      "$20\\%$",
+      "$5\\%$",
+      "$4\\%$"
+    ],
+    "corect": 0,
+    "explicatie": "$\\dfrac5{20}=\\dfrac14=25\\%$."
+  }
+]

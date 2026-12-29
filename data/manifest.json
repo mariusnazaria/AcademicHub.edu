@@ -68,108 +68,122 @@
           "nume": "Algebră",
           "colectii": [
             {
-              "id": "numere-reale",
+              "id": "numere-reale-2",
               "nume": "§1 Mulțimea numerelor reale",
               "fisier": "data/9/algebra/numere-reale.json",
-              "nr": 19,
+              "nr": 15,
               "culoare": "verde"
             },
             {
-              "id": "operatii-cu-numere-reale",
+              "id": "operatii-cu-numere-reale-2",
               "nume": "§2 Operații cu numere reale",
               "fisier": "data/9/algebra/operatii-cu-numere-reale.json",
-              "nr": 19,
+              "nr": 20,
               "culoare": "verde"
             },
             {
-              "id": "puteri-si-radicali",
-              "nume": "§3 Puteri și radicali",
+              "id": "puteri-si-radicali-2",
+              "nume": "§3 Puteri",
               "fisier": "data/9/algebra/puteri-si-radicali.json",
               "nr": 20,
               "culoare": "verde"
             },
             {
-              "id": "monoame",
-              "nume": "Monoame. Operații cu monoame",
-              "fisier": "data/9/algebra/monoame.json",
-              "nr": 17,
-              "culoare": "verde"
-            },
-            {
-              "id": "polinoame",
-              "nume": "Polinoame. Operații cu polinoame",
-              "fisier": "data/9/algebra/polinoame.json",
+              "id": "radicali-2",
+              "nume": "Radicali",
+              "fisier": "data/9/algebra/radicali.json",
               "nr": 20,
               "culoare": "verde"
             },
             {
-              "id": "impartirea-polinoamelor",
+              "id": "monoame-2",
+              "nume": "Monoame. Operații cu monoame",
+              "fisier": "data/9/algebra/monoame.json",
+              "nr": 20,
+              "culoare": "verde"
+            },
+            {
+              "id": "formule-calcul-prescurtat-2",
+              "nume": "Formule de calcul prescurtat",
+              "fisier": "data/9/algebra/formule-calcul-prescurtat.json",
+              "nr": 19,
+              "culoare": "verde"
+            },
+            {
+              "id": "polinoame-2",
+              "nume": "Polinoame. Operații cu polinoame",
+              "fisier": "data/9/algebra/polinoame.json",
+              "nr": 19,
+              "culoare": "verde"
+            },
+            {
+              "id": "impartirea-polinoamelor-2",
               "nume": "Împărțirea polinoamelor",
               "fisier": "data/9/algebra/impartirea-polinoamelor.json",
               "nr": 18,
               "culoare": "verde"
             },
             {
-              "id": "radacinile-polinoamelor",
+              "id": "radacinile-polinoamelor-2",
               "nume": "Rădăcinile polinoamelor",
               "fisier": "data/9/algebra/radacinile-polinoamelor.json",
-              "nr": 19,
+              "nr": 20,
               "culoare": "verde"
             },
             {
-              "id": "fractii-algebrice",
+              "id": "fractii-algebrice-2",
               "nume": "Operații cu fracții algebrice",
               "fisier": "data/9/algebra/fractii-algebrice.json",
-              "nr": 18,
+              "nr": 20,
               "culoare": "verde"
             },
             {
-              "id": "ecuatii-ax-plus-b",
+              "id": "ecuatii-ax-plus-b-2",
               "nume": "Ecuații de forma ax + b = 0",
               "fisier": "data/9/algebra/ecuatii-ax-plus-b.json",
               "nr": 18,
               "culoare": "verde"
             },
             {
-              "id": "ecuatii-de-gradul-2",
+              "id": "ecuatii-de-gradul-2-2",
               "nume": "Ecuații de gradul II",
               "fisier": "data/9/algebra/ecuatii-de-gradul-2.json",
-              "nr": 19,
+              "nr": 20,
               "culoare": "verde"
             },
             {
-              "id": "ecuatii-rationale",
+              "id": "ecuatii-rationale-2",
               "nume": "Ecuații raționale",
               "fisier": "data/9/algebra/ecuatii-rationale.json",
-              "nr": 16,
-              "culoare": "verde"
-            },
-            {
-              "id": "sisteme-de-ecuatii",
-              "nume": "Sisteme de ecuații",
-              "fisier": "data/9/algebra/sisteme-de-ecuatii.json",
-              "nr": 16,
-              "culoare": "verde"
-            },
-            {
-              "id": "probleme-cu-ecuatii",
-              "nume": "Rezolvarea problemelor cu ecuații",
-              "fisier": "data/9/algebra/probleme-cu-ecuatii.json",
-              "nr": 16,
-              "culoare": "verde"
-            },
-            {
-              "id": "inecuatii-de-gradul-1",
-              "nume": "Inecuații de gradul I",
-              "fisier": "data/9/algebra/inecuatii-de-gradul-1.json",
               "nr": 18,
               "culoare": "verde"
             },
             {
-              "id": "inecuatii-de-gradul-2",
+              "id": "sisteme-de-ecuatii-2",
+              "nume": "Sisteme de ecuații",
+              "fisier": "data/9/algebra/sisteme-de-ecuatii.json",
+              "nr": 18,
+              "culoare": "verde"
+            },
+            {
+              "id": "probleme-cu-ecuatii-2",
+              "nume": "Din cuvinte în formule",
+              "fisier": "data/9/algebra/probleme-cu-ecuatii.json",
+              "nr": 19,
+              "culoare": "verde"
+            },
+            {
+              "id": "inecuatii-de-gradul-1-2",
+              "nume": "Inecuații de gradul I",
+              "fisier": "data/9/algebra/inecuatii-de-gradul-1.json",
+              "nr": 20,
+              "culoare": "verde"
+            },
+            {
+              "id": "inecuatii-de-gradul-2-2",
               "nume": "Inecuații de gradul II",
               "fisier": "data/9/algebra/inecuatii-de-gradul-2.json",
-              "nr": 20,
+              "nr": 17,
               "culoare": "verde"
             }
           ]
@@ -179,45 +193,45 @@
           "nume": "Funcții",
           "colectii": [
             {
-              "id": "proprietati-ale-functiilor",
+              "id": "proprietati-ale-functiilor-2",
               "nume": "§2.1 Proprietăți ale funcțiilor numerice",
               "fisier": "data/9/functii/proprietati-ale-functiilor.json",
               "nr": 20,
               "culoare": "verde"
             },
             {
-              "id": "functia-liniara",
+              "id": "functia-liniara-2",
               "nume": "§2.2 Funcția liniară f(x) = ax + b",
               "fisier": "data/9/functii/functia-liniara.json",
-              "nr": 20,
-              "culoare": "verde"
-            },
-            {
-              "id": "functia-x-patrat",
-              "nume": "§3.1 Funcția f(x) = x²",
-              "fisier": "data/9/functii/functia-x-patrat.json",
-              "nr": 18,
-              "culoare": "verde"
-            },
-            {
-              "id": "functia-ax-patrat",
-              "nume": "§3.2 Funcția f(x) = ax²",
-              "fisier": "data/9/functii/functia-ax-patrat.json",
               "nr": 19,
               "culoare": "verde"
             },
             {
-              "id": "transformarea-graficelor",
-              "nume": "§3.3 Transformarea graficelor",
-              "fisier": "data/9/functii/transformarea-graficelor.json",
+              "id": "functia-x-patrat-2",
+              "nume": "§3.1 Funcția f(x) = x²",
+              "fisier": "data/9/functii/functia-x-patrat.json",
+              "nr": 15,
+              "culoare": "verde"
+            },
+            {
+              "id": "functia-ax-patrat-2",
+              "nume": "§3.2 Funcția f(x) = ax²",
+              "fisier": "data/9/functii/functia-ax-patrat.json",
               "nr": 18,
               "culoare": "verde"
             },
             {
-              "id": "studiul-functiei-de-gradul-2",
+              "id": "studiul-functiei-de-gradul-2-2",
               "nume": "§3.4 Studiul funcției f(x) = ax² + bx + c",
               "fisier": "data/9/functii/studiul-functiei-de-gradul-2.json",
               "nr": 20,
+              "culoare": "verde"
+            },
+            {
+              "id": "functia-x-cub-2",
+              "nume": "Funcția f(x) = x³",
+              "fisier": "data/9/functii/functia-x-cub.json",
+              "nr": 12,
               "culoare": "verde"
             },
             {
@@ -245,142 +259,155 @@
           "nume": "Geometrie",
           "colectii": [
             {
-              "id": "puncte-drepte-unghiuri",
+              "id": "puncte-drepte-unghiuri-2",
               "nume": "Puncte, drepte, unghiuri",
               "fisier": "data/9/geometrie/puncte-drepte-unghiuri.json",
               "nr": 17,
               "culoare": "verde"
             },
             {
-              "id": "triunghiul",
+              "id": "triunghiul-2",
               "nume": "Triunghiul",
               "fisier": "data/9/geometrie/triunghiul.json",
-              "nr": 19,
+              "nr": 17,
               "culoare": "verde"
             },
             {
-              "id": "congruenta-si-asemanare",
+              "id": "congruenta-si-asemanare-2",
               "nume": "Congruența și asemănarea triunghiurilor",
               "fisier": "data/9/geometrie/congruenta-si-asemanare.json",
               "nr": 16,
               "culoare": "verde"
             },
             {
-              "id": "triunghiul-dreptunghic",
+              "id": "triunghiul-dreptunghic-2",
               "nume": "Triunghiul dreptunghic",
               "fisier": "data/9/geometrie/triunghiul-dreptunghic.json",
-              "nr": 18,
+              "nr": 19,
               "culoare": "verde"
             },
             {
-              "id": "patrulatere-si-poligoane",
-              "nume": "Patrulatere. Poligoane regulate",
+              "id": "patrulatere-si-poligoane-2",
+              "nume": "Patrulatere",
               "fisier": "data/9/geometrie/patrulatere-si-poligoane.json",
               "nr": 18,
               "culoare": "verde"
             },
             {
-              "id": "cercul-elemente-pozitii",
-              "nume": "Cercul: elemente și poziții relative",
+              "id": "cercul-elemente-pozitii-2",
+              "nume": "Cercul: elemente și tangentă",
               "fisier": "data/9/geometrie/cercul-elemente-pozitii.json",
-              "nr": 17,
+              "nr": 15,
               "culoare": "verde"
             },
             {
-              "id": "unghiuri-in-cerc",
+              "id": "unghiuri-in-cerc-2",
               "nume": "Unghiuri în cerc",
               "fisier": "data/9/geometrie/unghiuri-in-cerc.json",
               "nr": 15,
               "culoare": "verde"
             },
             {
-              "id": "cercuri-inscrise-circumscrise",
-              "nume": "Cercuri înscrise și circumscrise",
+              "id": "cercuri-inscrise-circumscrise-2",
+              "nume": "Raza cercului înscris și circumscris",
               "fisier": "data/9/geometrie/cercuri-inscrise-circumscrise.json",
-              "nr": 16,
+              "nr": 18,
               "culoare": "verde"
             },
             {
-              "id": "aria-paralelogramelor",
-              "nume": "Noțiunea de arie. Aria paralelogramelor",
+              "id": "aria-paralelogramelor-2",
+              "nume": "Aria paralelogramelor",
               "fisier": "data/9/geometrie/aria-paralelogramelor.json",
-              "nr": 15,
+              "nr": 18,
               "culoare": "verde"
             },
             {
-              "id": "aria-triunghiului",
+              "id": "aria-triunghiului-2",
               "nume": "Aria triunghiului",
               "fisier": "data/9/geometrie/aria-triunghiului.json",
+              "nr": 18,
+              "culoare": "verde"
+            },
+            {
+              "id": "aria-trapezului-2",
+              "nume": "Aria trapezului",
+              "fisier": "data/9/geometrie/aria-trapezului.json",
+              "nr": 13,
+              "culoare": "verde"
+            },
+            {
+              "id": "poligoane-regulate-cerc-2",
+              "nume": "Lungimea cercului. Aria discului",
+              "fisier": "data/9/geometrie/poligoane-regulate-cerc.json",
               "nr": 16,
               "culoare": "verde"
             },
             {
-              "id": "aria-trapezului",
-              "nume": "Aria trapezului",
-              "fisier": "data/9/geometrie/aria-trapezului.json",
-              "nr": 14,
-              "culoare": "verde"
-            },
-            {
-              "id": "poligoane-regulate-cerc",
-              "nume": "Poligoane regulate. Lungimea cercului. Aria discului",
-              "fisier": "data/9/geometrie/poligoane-regulate-cerc.json",
+              "id": "poliedre-2",
+              "nume": "Cubul și paralelipipedul dreptunghic",
+              "fisier": "data/9/geometrie/poliedre.json",
               "nr": 17,
               "culoare": "verde"
             },
             {
-              "id": "poliedre",
-              "nume": "Poliedre",
-              "fisier": "data/9/geometrie/poliedre.json",
-              "nr": 16,
-              "culoare": "verde"
-            },
-            {
-              "id": "prisma",
+              "id": "prisma-2",
               "nume": "Prisma",
               "fisier": "data/9/geometrie/prisma.json",
               "nr": 16,
               "culoare": "verde"
             },
             {
-              "id": "piramida",
+              "id": "piramida-2",
               "nume": "Piramida",
               "fisier": "data/9/geometrie/piramida.json",
-              "nr": 16,
+              "nr": 17,
               "culoare": "verde"
             },
             {
-              "id": "trunchiul-de-piramida",
-              "nume": "Trunchiul de piramidă",
-              "fisier": "data/9/geometrie/trunchiul-de-piramida.json",
-              "nr": 13,
-              "culoare": "verde"
-            },
-            {
-              "id": "cilindrul",
+              "id": "cilindrul-2",
               "nume": "Cilindrul circular drept",
               "fisier": "data/9/geometrie/cilindrul.json",
               "nr": 16,
               "culoare": "verde"
             },
             {
-              "id": "conul",
+              "id": "conul-2",
               "nume": "Conul circular drept",
               "fisier": "data/9/geometrie/conul.json",
-              "nr": 16,
+              "nr": 15,
               "culoare": "verde"
             },
             {
-              "id": "trunchiul-de-con",
-              "nume": "Trunchiul de con circular drept",
-              "fisier": "data/9/geometrie/trunchiul-de-con.json",
+              "id": "sfera-2",
+              "nume": "Sfera",
+              "fisier": "data/9/geometrie/sfera.json",
+              "nr": 15,
+              "culoare": "verde"
+            }
+          ]
+        },
+        {
+          "id": "statistica",
+          "nume": "Statistică și probabilități",
+          "colectii": [
+            {
+              "id": "statistica-serii-2",
+              "nume": "Media, mediana, modulul",
+              "fisier": "data/9/statistica/statistica-serii.json",
+              "nr": 13,
+              "culoare": "verde"
+            },
+            {
+              "id": "probabilitati-2",
+              "nume": "Probabilități",
+              "fisier": "data/9/statistica/probabilitati.json",
               "nr": 14,
               "culoare": "verde"
             },
             {
-              "id": "sfera",
-              "nume": "Sfera",
-              "fisier": "data/9/geometrie/sfera.json",
+              "id": "procente-2",
+              "nume": "Procente",
+              "fisier": "data/9/statistica/procente.json",
               "nr": 17,
               "culoare": "verde"
             }

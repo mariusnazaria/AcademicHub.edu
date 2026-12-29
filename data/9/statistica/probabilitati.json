@@ -1,0 +1,184 @@
+[
+  {
+    "id": "probabilitati-m01",
+    "tip": "simplu",
+    "intrebare": "$P(A)=\\dfrac mn$. Ce înseamnă $m$?",
+    "variante": [
+      "numărul cazurilor favorabile",
+      "numărul cazurilor nefavorabile",
+      "numărul cazurilor posibile",
+      "numărul tuturor încercărilor"
+    ],
+    "corect": 0,
+    "explicatie": "$m$ sunt cazurile favorabile, $n$ sunt cazurile posibile."
+  },
+  {
+    "id": "probabilitati-m02",
+    "tip": "simplu",
+    "intrebare": "Probabilitatea evenimentului imposibil este:",
+    "variante": [
+      "$\\dfrac12$",
+      "$-1$",
+      "$1$",
+      "$0$"
+    ],
+    "corect": 3,
+    "explicatie": "Nu există cazuri favorabile: $m=0$."
+  },
+  {
+    "id": "probabilitati-m03",
+    "tip": "simplu",
+    "intrebare": "Aruncăm un zar. Pentru „cade număr par” avem:",
+    "variante": [
+      "$m=6,\\ n=3$",
+      "$m=3,\\ n=6$",
+      "$m=3,\\ n=3$",
+      "$m=2,\\ n=6$"
+    ],
+    "corect": 1,
+    "explicatie": "Numerele pare sunt $2,4,6$, iar zarul are $6$ fețe."
+  },
+  {
+    "id": "probabilitati-m04",
+    "tip": "simplu",
+    "intrebare": "Care număr nu poate fi probabilitate?",
+    "variante": [
+      "$0$",
+      "$0{,}2$",
+      "$1{,}2$",
+      "$1$"
+    ],
+    "corect": 2,
+    "explicatie": "Probabilitatea este mereu între $0$ și $1$."
+  },
+  {
+    "id": "probabilitati-m05",
+    "tip": "simplu",
+    "intrebare": "Formula probabilității este:",
+    "variante": [
+      "$P=\\dfrac nm$",
+      "$P=\\dfrac mn$",
+      "$P=n-m$",
+      "$P=m\\cdot n$"
+    ],
+    "corect": 1,
+    "explicatie": "Cazuri favorabile împărțit la cazuri posibile."
+  },
+  {
+    "id": "probabilitati-m06",
+    "tip": "simplu",
+    "intrebare": "Probabilitatea evenimentului sigur este:",
+    "variante": [
+      "$100$",
+      "$1$",
+      "$0$",
+      "$\\dfrac12$"
+    ],
+    "corect": 1,
+    "explicatie": "Toate cazurile sunt favorabile: $m=n$."
+  },
+  {
+    "id": "probabilitati-m07",
+    "tip": "simplu",
+    "intrebare": "Aruncăm o monedă. Probabilitatea să cadă stema este:",
+    "variante": [
+      "$1$",
+      "$\\dfrac14$",
+      "$\\dfrac13$",
+      "$\\dfrac12$"
+    ],
+    "corect": 3,
+    "explicatie": "$m=1,\\ n=2$."
+  },
+  {
+    "id": "probabilitati-m08",
+    "tip": "simplu",
+    "intrebare": "Aruncăm un zar. Probabilitatea să cadă $6$ este:",
+    "variante": [
+      "$1$",
+      "$\\dfrac12$",
+      "$\\dfrac16$",
+      "$\\dfrac13$"
+    ],
+    "corect": 2,
+    "explicatie": "$m=1,\\ n=6$."
+  },
+  {
+    "id": "probabilitati-m09",
+    "tip": "simplu",
+    "intrebare": "Aruncăm un zar. Pentru „cade un număr mai mare ca $4$” avem:",
+    "variante": [
+      "$m=1,\\ n=6$",
+      "$m=3,\\ n=6$",
+      "$m=2,\\ n=6$",
+      "$m=4,\\ n=6$"
+    ],
+    "corect": 2,
+    "explicatie": "Sunt favorabile $5$ și $6$."
+  },
+  {
+    "id": "probabilitati-m10",
+    "tip": "simplu",
+    "intrebare": "Într-o cutie sunt $3$ bile roșii și $7$ albe. Pentru „bila este roșie” avem:",
+    "variante": [
+      "$m=7,\\ n=10$",
+      "$m=3,\\ n=10$",
+      "$m=3,\\ n=7$",
+      "$m=7,\\ n=3$"
+    ],
+    "corect": 1,
+    "explicatie": "În total sunt $3+7=10$ bile."
+  },
+  {
+    "id": "probabilitati-m11",
+    "tip": "simplu",
+    "intrebare": "Într-o cutie sunt $3$ bile roșii și $7$ albe. Probabilitatea ca bila să fie albă este:",
+    "variante": [
+      "$\\dfrac3{10}$",
+      "$\\dfrac37$",
+      "$\\dfrac7{10}$",
+      "$\\dfrac17$"
+    ],
+    "corect": 2,
+    "explicatie": "$m=7,\\ n=10$."
+  },
+  {
+    "id": "probabilitati-m12",
+    "tip": "simplu",
+    "intrebare": "Din $20$ de bilete, $5$ sunt câștigătoare. Probabilitatea de câștig este:",
+    "variante": [
+      "$\\dfrac14$",
+      "$\\dfrac15$",
+      "$\\dfrac13$",
+      "$4$"
+    ],
+    "corect": 0,
+    "explicatie": "$\\dfrac5{20}=\\dfrac14$."
+  },
+  {
+    "id": "probabilitati-m13",
+    "tip": "simplu",
+    "intrebare": "Alegem o literă din cuvântul MATE. Probabilitatea să fie vocală este:",
+    "variante": [
+      "$\\dfrac14$",
+      "$\\dfrac13$",
+      "$\\dfrac12$",
+      "$\\dfrac34$"
+    ],
+    "corect": 2,
+    "explicatie": "Vocalele sunt A și E: $\\dfrac24=\\dfrac12$."
+  },
+  {
+    "id": "probabilitati-m14",
+    "tip": "simplu",
+    "intrebare": "Dacă $P(A)=0{,}3$, probabilitatea evenimentului contrar este:",
+    "variante": [
+      "$0{,}3$",
+      "$1{,}3$",
+      "$-0{,}3$",
+      "$0{,}7$"
+    ],
+    "corect": 3,
+    "explicatie": "$1-0{,}3=0{,}7$."
+  }
+]

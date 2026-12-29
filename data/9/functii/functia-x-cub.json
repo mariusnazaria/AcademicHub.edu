@@ -1,0 +1,159 @@
+[
+  {
+    "id": "functia-x-cub-m01",
+    "tip": "simplu",
+    "intrebare": "$(-2)^3=$",
+    "variante": [
+      "$-6$",
+      "$6$",
+      "$8$",
+      "$-8$"
+    ],
+    "corect": 3,
+    "explicatie": "$(-2)\\cdot(-2)\\cdot(-2)=-8$."
+  },
+  {
+    "id": "functia-x-cub-m02",
+    "tip": "simplu",
+    "intrebare": "Funcția din figură este:",
+    "variante": [
+      "$f(x)=3x$",
+      "$f(x)=x^3$",
+      "$f(x)=-x^3$",
+      "$f(x)=x^2$"
+    ],
+    "corect": 1,
+    "imagine": "data/imagini/g9-c.svg",
+    "explicatie": "Trece prin $(0;0)$, $(1;1)$ și $(-1;-1)$."
+  },
+  {
+    "id": "functia-x-cub-m03",
+    "tip": "simplu",
+    "intrebare": "Dacă $f(x)=x^3$, atunci $f(3)=$",
+    "variante": [
+      "$9$",
+      "$27$",
+      "$6$",
+      "$81$"
+    ],
+    "corect": 1,
+    "explicatie": "$3\\cdot3\\cdot3=27$."
+  },
+  {
+    "id": "functia-x-cub-m04",
+    "tip": "simplu",
+    "intrebare": "Dacă $f(x)=x^3$, atunci $f(4)=$",
+    "variante": [
+      "$16$",
+      "$12$",
+      "$64$",
+      "$81$"
+    ],
+    "corect": 2,
+    "explicatie": "$4\\cdot4\\cdot4=64$."
+  },
+  {
+    "id": "functia-x-cub-m05",
+    "tip": "simplu",
+    "intrebare": "Dacă $f(x)=x^3$, atunci $f(-1)=$",
+    "variante": [
+      "$-1$",
+      "$-3$",
+      "$3$",
+      "$1$"
+    ],
+    "corect": 0,
+    "explicatie": "La putere impară minusul rămâne."
+  },
+  {
+    "id": "functia-x-cub-m06",
+    "tip": "simplu",
+    "intrebare": "Dacă $f(x)=x^3$, atunci $f(-3)=$",
+    "variante": [
+      "$27$",
+      "$-27$",
+      "$-9$",
+      "$9$"
+    ],
+    "corect": 1,
+    "explicatie": "La putere impară minusul rămâne."
+  },
+  {
+    "id": "functia-x-cub-m07",
+    "tip": "simplu",
+    "intrebare": "Dacă $f(x)=x^3$, atunci $f(5)=$",
+    "variante": [
+      "$75$",
+      "$15$",
+      "$25$",
+      "$125$"
+    ],
+    "corect": 3,
+    "explicatie": "$5\\cdot5\\cdot5=125$."
+  },
+  {
+    "id": "functia-x-cub-m08",
+    "tip": "simplu",
+    "intrebare": "Dacă $f(x)=x^3$, atunci $f(10)=$",
+    "variante": [
+      "$1000$",
+      "$10000$",
+      "$30$",
+      "$100$"
+    ],
+    "corect": 0,
+    "explicatie": "$10^3=1000$."
+  },
+  {
+    "id": "functia-x-cub-m09",
+    "tip": "simplu",
+    "intrebare": "Zeroul funcției $f(x)=x^3$ este:",
+    "variante": [
+      "$1$",
+      "$0$",
+      "$-1$",
+      "$3$"
+    ],
+    "corect": 1,
+    "explicatie": "$x^3=0$ doar pentru $x=0$."
+  },
+  {
+    "id": "functia-x-cub-m10",
+    "tip": "simplu",
+    "intrebare": "Rezolvă: $x^3=8$.",
+    "variante": [
+      "$x=4$",
+      "$x=2$",
+      "$x=\\dfrac83$",
+      "$x=\\pm2$"
+    ],
+    "corect": 1,
+    "explicatie": "$2^3=8$, iar $(-2)^3=-8$."
+  },
+  {
+    "id": "functia-x-cub-m11",
+    "tip": "simplu",
+    "intrebare": "Rezolvă: $x^3=-27$.",
+    "variante": [
+      "$x=-9$",
+      "$x=-3$",
+      "$x=3$",
+      "nu are soluții"
+    ],
+    "corect": 1,
+    "explicatie": "$(-3)^3=-27$."
+  },
+  {
+    "id": "functia-x-cub-m12",
+    "tip": "simplu",
+    "intrebare": "$\\sqrt[3]{64}=$",
+    "variante": [
+      "$6$",
+      "$16$",
+      "$4$",
+      "$8$"
+    ],
+    "corect": 2,
+    "explicatie": "$4^3=64$."
+  }
+]
