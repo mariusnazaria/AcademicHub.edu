@@ -16,7 +16,7 @@
   {
     "id": "asimptote-m02",
     "tip": "simplu",
-    "intrebare": "Ecuația asimptotei verticale:",
+    "intrebare": "În figură: ecuația asimptotei verticale:",
     "variante": [
       "$y=1$",
       "$x=0$",
@@ -30,7 +30,7 @@
   {
     "id": "asimptote-m03",
     "tip": "simplu",
-    "intrebare": "Ecuația asimptotei orizontale:",
+    "intrebare": "În figură: ecuația asimptotei orizontale:",
     "variante": [
       "$x=1$",
       "$y=1$",
@@ -58,7 +58,7 @@
   {
     "id": "asimptote-m05",
     "tip": "simplu",
-    "intrebare": "Citește asimptota orizontală:",
+    "intrebare": "În figură: citește asimptota orizontală:",
     "variante": [
       "$y=-2$",
       "$y=2$",
@@ -72,7 +72,7 @@
   {
     "id": "asimptote-m06",
     "tip": "simplu",
-    "intrebare": "Asimptota verticală este:",
+    "intrebare": "În figură: asimptota verticală este:",
     "variante": [
       "$x=-2$",
       "$x=2$",
@@ -86,7 +86,7 @@
   {
     "id": "asimptote-m07",
     "tip": "simplu",
-    "intrebare": "Asimptota orizontală este:",
+    "intrebare": "În figură: asimptota orizontală este:",
     "variante": [
       "$y=2$",
       "$y=0$",

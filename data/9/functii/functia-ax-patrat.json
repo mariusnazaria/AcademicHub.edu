@@ -44,7 +44,7 @@
   {
     "id": "functia-ax-patrat-m04",
     "tip": "simplu",
-    "intrebare": "Coeficientul $a$ este:",
+    "intrebare": "În figură este o parabolă. Coeficientul $a$ este:",
     "variante": [
       "nu se poate ști",
       "negativ",
@@ -58,7 +58,7 @@
   {
     "id": "functia-ax-patrat-m05",
     "tip": "simplu",
-    "intrebare": "Care este cea mai mare valoare a funcției?",
+    "intrebare": "Din grafic: care este cea mai mare valoare a funcției?",
     "variante": [
       "nu există",
       "$1$",
@@ -72,7 +72,7 @@
   {
     "id": "functia-ax-patrat-m06",
     "tip": "simplu",
-    "intrebare": "Pe ce interval funcția crește?",
+    "intrebare": "Din grafic: pe ce interval funcția crește?",
     "variante": [
       "$[0;+\\infty)$",
       "$(-\\infty;0]$",
@@ -100,7 +100,7 @@
   {
     "id": "functia-ax-patrat-m08",
     "tip": "simplu",
-    "intrebare": "Cât este $f(1)$?",
+    "intrebare": "Din grafic: cât este $f(1)$?",
     "variante": [
       "$3$",
       "$-3$",
@@ -128,7 +128,7 @@
   {
     "id": "functia-ax-patrat-m10",
     "tip": "simplu",
-    "intrebare": "Ce semn are $a$?",
+    "intrebare": "În figură este o parabolă. Ce semn are $a$?",
     "variante": [
       "zero",
       "plus",
@@ -156,7 +156,7 @@
   {
     "id": "functia-ax-patrat-m12",
     "tip": "simplu",
-    "intrebare": "Care este axa de simetrie?",
+    "intrebare": "Din grafic: care este axa de simetrie?",
     "variante": [
       "dreapta $x=2$",
       "axa $Ox$",

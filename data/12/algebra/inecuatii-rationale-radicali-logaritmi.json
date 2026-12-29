@@ -16,7 +16,7 @@
   {
     "id": "inecuatii-rationale-radicali-logaritmi-m02",
     "tip": "simplu",
-    "intrebare": "Rezolvă $\\log_2x<3$.",
+    "intrebare": "Folosind graficul, rezolvă $\\log_2x<3$.",
     "variante": [
       "$(8;+\\infty)$",
       "$(3;+\\infty)$",
@@ -44,7 +44,7 @@
   {
     "id": "inecuatii-rationale-radicali-logaritmi-m04",
     "tip": "simplu",
-    "intrebare": "Rezolvă $\\log_2x<1$.",
+    "intrebare": "Folosind graficul, rezolvă $\\log_2x<1$.",
     "variante": [
       "$(0;2)$",
       "$(1;+\\infty)$",
@@ -72,7 +72,7 @@
   {
     "id": "inecuatii-rationale-radicali-logaritmi-m06",
     "tip": "simplu",
-    "intrebare": "Rezolvă $\\log_2x<0$.",
+    "intrebare": "Folosind graficul, rezolvă $\\log_2x<0$.",
     "variante": [
       "$(1;+\\infty)$",
       "$(0;1)$",
@@ -100,7 +100,7 @@
   {
     "id": "inecuatii-rationale-radicali-logaritmi-m08",
     "tip": "simplu",
-    "intrebare": "Rezolvă $\\sqrt{x}>2$.",
+    "intrebare": "Folosind graficul, rezolvă $\\sqrt{x}>2$.",
     "variante": [
       "$[0;2)$",
       "$[0;4)$",
@@ -142,7 +142,7 @@
   {
     "id": "inecuatii-rationale-radicali-logaritmi-m11",
     "tip": "simplu",
-    "intrebare": "Rezolvă $\\frac1x<0$.",
+    "intrebare": "Folosind graficul, rezolvă $\\frac1x<0$.",
     "variante": [
       "$(0;+\\infty)$",
       "$(-\\infty;0)$",

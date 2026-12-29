@@ -50,7 +50,7 @@
 <circle cx="265.5" cy="196.6" r="4.5" fill="#dc2626" stroke="#dc2626" stroke-width="2"/>
 <text x="272.5" y="189.6" font-weight="bold" fill="#dc2626" font-size="13">B</text>
 <circle cx="69.2" cy="16.0" r="4.5" fill="#ea580c" stroke="#ea580c" stroke-width="2"/>
-<text x="76.2" y="9.0" font-weight="bold" fill="#ea580c" font-size="13">C</text>
+<text x="48" y="32" font-weight="bold" fill="#ea580c" font-size="13">C</text>
 <circle cx="304.8" cy="93.4" r="4.5" fill="#dc2626" stroke="#dc2626" stroke-width="2"/>
 <text x="311.8" y="86.4" font-weight="bold" fill="#dc2626" font-size="13">D</text>
 </svg>

@@ -16,7 +16,7 @@
   {
     "id": "inecuatii-rationale-10-02",
     "tip": "simplu",
-    "intrebare": "Rezolvă $\\frac1x<0$.",
+    "intrebare": "Folosind graficul, rezolvă $\\frac1x<0$.",
     "variante": [
       "$(0;+\\infty)$",
       "$(-\\infty;0)$",

@@ -16,7 +16,7 @@
   {
     "id": "inecuatii-de-gradul-1-m02",
     "tip": "simplu",
-    "intrebare": "Rezolvă $f(x)<0$.",
+    "intrebare": "Folosind graficul, rezolvă $f(x)<0$.",
     "variante": [
       "$x>2$",
       "$x<2$",
@@ -44,7 +44,7 @@
   {
     "id": "inecuatii-de-gradul-1-m04",
     "tip": "simplu",
-    "intrebare": "Rezolvă $f(x)<0$.",
+    "intrebare": "Folosind graficul, rezolvă $f(x)<0$.",
     "variante": [
       "$x>-3$",
       "$x>3$",
@@ -72,7 +72,7 @@
   {
     "id": "inecuatii-de-gradul-1-m06",
     "tip": "simplu",
-    "intrebare": "Rezolvă $f(x)<0$.",
+    "intrebare": "Folosind graficul, rezolvă $f(x)<0$.",
     "variante": [
       "$x<2$",
       "$x<-2$",

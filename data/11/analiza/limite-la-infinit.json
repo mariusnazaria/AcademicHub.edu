@@ -16,7 +16,7 @@
   {
     "id": "limite-la-infinit-11-02",
     "tip": "simplu",
-    "intrebare": "Cât este $\\lim_{x\\to-\\infty}f(x)$?",
+    "intrebare": "Din grafic: cât este $\\lim_{x\\to-\\infty}f(x)$?",
     "variante": [
       "$-\\infty$",
       "$+\\infty$",
@@ -30,7 +30,7 @@
   {
     "id": "limite-la-infinit-11-03",
     "tip": "simplu",
-    "intrebare": "Cât este $\\lim_{x\\to0^+}f(x)$?",
+    "intrebare": "Din grafic: cât este $\\lim_{x\\to0^+}f(x)$?",
     "variante": [
       "$+\\infty$",
       "$0$",
@@ -44,7 +44,7 @@
   {
     "id": "limite-la-infinit-11-04",
     "tip": "simplu",
-    "intrebare": "Cât este $\\lim_{x\\to0^-}f(x)$?",
+    "intrebare": "Din grafic: cât este $\\lim_{x\\to0^-}f(x)$?",
     "variante": [
       "$+\\infty$",
       "$0$",
@@ -58,7 +58,7 @@
   {
     "id": "limite-la-infinit-11-05",
     "tip": "simplu",
-    "intrebare": "Pentru $f(x)=x^2$: $\\lim_{x\\to+\\infty}f(x)=$",
+    "intrebare": "În figură este graficul lui $f(x)=x^2$. Atunci $\\lim_{x\\to+\\infty}f(x)=$",
     "variante": [
       "$0$",
       "$-\\infty$",
@@ -72,7 +72,7 @@
   {
     "id": "limite-la-infinit-11-06",
     "tip": "simplu",
-    "intrebare": "$\\lim_{x\\to-\\infty}f(x)=$",
+    "intrebare": "Din grafic: $\\lim_{x\\to-\\infty}f(x)=$",
     "variante": [
       "$1$",
       "$+\\infty$",
@@ -86,7 +86,7 @@
   {
     "id": "limite-la-infinit-11-07",
     "tip": "simplu",
-    "intrebare": "Pentru $f(x)=x^3$: $\\lim_{x\\to+\\infty}f(x)=$",
+    "intrebare": "În figură este graficul lui $f(x)=x^3$. Atunci $\\lim_{x\\to+\\infty}f(x)=$",
     "variante": [
       "$-\\infty$",
       "$+\\infty$",
@@ -100,7 +100,7 @@
   {
     "id": "limite-la-infinit-11-08",
     "tip": "simplu",
-    "intrebare": "$\\lim_{x\\to-\\infty}f(x)=$",
+    "intrebare": "Din grafic: $\\lim_{x\\to-\\infty}f(x)=$",
     "variante": [
       "$1$",
       "$-\\infty$",
@@ -114,7 +114,7 @@
   {
     "id": "limite-la-infinit-11-09",
     "tip": "simplu",
-    "intrebare": "Pentru $f(x)=e^x$: $\\lim_{x\\to+\\infty}f(x)=$",
+    "intrebare": "În figură este graficul lui $f(x)=e^x$. Atunci $\\lim_{x\\to+\\infty}f(x)=$",
     "variante": [
       "$1$",
       "$0$",
@@ -128,7 +128,7 @@
   {
     "id": "limite-la-infinit-11-10",
     "tip": "simplu",
-    "intrebare": "$\\lim_{x\\to-\\infty}f(x)=$",
+    "intrebare": "Din grafic: $\\lim_{x\\to-\\infty}f(x)=$",
     "variante": [
       "$1$",
       "$0$",
@@ -142,7 +142,7 @@
   {
     "id": "limite-la-infinit-11-11",
     "tip": "simplu",
-    "intrebare": "Pentru $f(x)=\\left(\\frac12\\right)^x$: $\\lim_{x\\to+\\infty}f(x)=$",
+    "intrebare": "În figură este graficul lui $f(x)=\\left(\\frac12\\right)^x$. Atunci $\\lim_{x\\to+\\infty}f(x)=$",
     "variante": [
       "$+\\infty$",
       "$0$",
@@ -156,7 +156,7 @@
   {
     "id": "limite-la-infinit-11-12",
     "tip": "simplu",
-    "intrebare": "$\\lim_{x\\to-\\infty}f(x)=$",
+    "intrebare": "Din grafic: $\\lim_{x\\to-\\infty}f(x)=$",
     "variante": [
       "$-\\infty$",
       "$0$",
@@ -170,7 +170,7 @@
   {
     "id": "limite-la-infinit-11-13",
     "tip": "simplu",
-    "intrebare": "Pentru $f(x)=\\ln x$: $\\lim_{x\\to+\\infty}f(x)=$",
+    "intrebare": "În figură este graficul lui $f(x)=\\ln x$. Atunci $\\lim_{x\\to+\\infty}f(x)=$",
     "variante": [
       "$-\\infty$",
       "$+\\infty$",
@@ -184,7 +184,7 @@
   {
     "id": "limite-la-infinit-11-14",
     "tip": "simplu",
-    "intrebare": "$\\lim_{x\\to0^+}f(x)=$",
+    "intrebare": "Din grafic: $\\lim_{x\\to0^+}f(x)=$",
     "variante": [
       "$1$",
       "$-\\infty$",

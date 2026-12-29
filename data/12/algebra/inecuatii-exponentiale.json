@@ -16,7 +16,7 @@
   {
     "id": "inecuatii-exponentiale-m02",
     "tip": "simplu",
-    "intrebare": "Rezolvă $2^x<4$.",
+    "intrebare": "Folosind graficul, rezolvă $2^x<4$.",
     "variante": [
       "$x>4$",
       "$x<2$",
@@ -30,7 +30,7 @@
   {
     "id": "inecuatii-exponentiale-m03",
     "tip": "simplu",
-    "intrebare": "Rezolvă $2^x\\geq4$.",
+    "intrebare": "Folosind graficul, rezolvă $2^x\\geq4$.",
     "variante": [
       "$x\\geq4$",
       "$x\\leq2$",
@@ -58,7 +58,7 @@
   {
     "id": "inecuatii-exponentiale-m05",
     "tip": "simplu",
-    "intrebare": "Rezolvă $2^x<2$.",
+    "intrebare": "Folosind graficul, rezolvă $2^x<2$.",
     "variante": [
       "$x<2$",
       "$x>2$",
@@ -86,7 +86,7 @@
   {
     "id": "inecuatii-exponentiale-m07",
     "tip": "simplu",
-    "intrebare": "Rezolvă $2^x\\leq8$.",
+    "intrebare": "Folosind graficul, rezolvă $2^x\\leq8$.",
     "variante": [
       "$x\\geq3$",
       "$x\\leq3$",
@@ -114,7 +114,7 @@
   {
     "id": "inecuatii-exponentiale-m09",
     "tip": "simplu",
-    "intrebare": "Rezolvă $2^x<1$.",
+    "intrebare": "Folosind graficul, rezolvă $2^x<1$.",
     "variante": [
       "$x<0$",
       "$x<1$",
@@ -142,7 +142,7 @@
   {
     "id": "inecuatii-exponentiale-m11",
     "tip": "simplu",
-    "intrebare": "Rezolvă $\\left(\\frac12\\right)^x<4$.",
+    "intrebare": "Folosind graficul, rezolvă $\\left(\\frac12\\right)^x<4$.",
     "variante": [
       "$x<2$",
       "$x>2$",
@@ -170,7 +170,7 @@
   {
     "id": "inecuatii-exponentiale-m13",
     "tip": "simplu",
-    "intrebare": "Rezolvă $\\left(\\frac12\\right)^x<2$.",
+    "intrebare": "Folosind graficul, rezolvă $\\left(\\frac12\\right)^x<2$.",
     "variante": [
       "$x>1$",
       "$x<1$",
@@ -198,7 +198,7 @@
   {
     "id": "inecuatii-exponentiale-m15",
     "tip": "simplu",
-    "intrebare": "Rezolvă $3^x\\leq9$.",
+    "intrebare": "Folosind graficul, rezolvă $3^x\\leq9$.",
     "variante": [
       "$x\\geq9$",
       "$x\\leq2$",

@@ -16,10 +16,10 @@
   {
     "id": "limite-in-punct-si-lhospital-m02",
     "tip": "simplu",
-    "intrebare": "Citind graficul lui $\\frac1x$: $\\lim_{x\\to0}\\frac1x$",
+    "intrebare": "Citind graficul lui $\\frac1x$: $\\lim_{x\\to0}\\frac1x=$",
     "variante": [
       "$-\\infty$",
-      "nu există (limitele laterale diferă)",
+      "nu există",
       "$+\\infty$",
       "$0$"
     ],

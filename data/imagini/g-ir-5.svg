@@ -15,7 +15,7 @@
 <line x1="30" y1="102.0" x2="344" y2="102.0" stroke="#e5e7eb" stroke-width="1"/>
 <line x1="30" y1="59.0" x2="344" y2="59.0" stroke="#e5e7eb" stroke-width="1"/>
 <line x1="30" y1="16.0" x2="344" y2="16.0" stroke="#e5e7eb" stroke-width="1"/>
-<line x1="30" y1="102.0" x2="344" y2="102.0" stroke="#dc2626" stroke-width="1.4" stroke-dasharray="6 4"/>
+<line x1="30" y1="102.0" x2="344" y2="102.0" stroke="#dc2626" stroke-width="2.4" stroke-dasharray="6 4"/>
 <line x1="30" y1="231.0" x2="350" y2="231.0" stroke="#111" stroke-width="1.6"/>
 <line x1="54.2" y1="274" x2="54.2" y2="10" stroke="#111" stroke-width="1.6"/>
 <path d="M352,231.0 l-7,-3.5 v7 z" fill="#111"/><path d="M54.2,8 l-3.5,7 h7 z" fill="#111"/>

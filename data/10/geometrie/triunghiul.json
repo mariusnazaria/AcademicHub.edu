@@ -134,10 +134,10 @@
     "tip": "simplu",
     "intrebare": "Care este unul dintre cazurile de congruență a triunghiurilor?",
     "variante": [
-      "UUU (trei unghiuri)",
-      "LLL (trei laturi)",
-      "LLU oricare",
-      "UL oricare"
+      "UUU",
+      "LLL",
+      "LLU",
+      "UL"
     ],
     "corect": 1,
     "explicatie": "LLL (latură-latură-latură) este un caz de congruență: trei laturi respectiv egale determină triunghiul. Trei unghiuri egale (UUU) nu ajung."

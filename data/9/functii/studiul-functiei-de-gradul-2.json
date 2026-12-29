@@ -2,7 +2,7 @@
   {
     "id": "studiul-functiei-de-gradul-2-m01",
     "tip": "simplu",
-    "intrebare": "Care sunt zerourile funcției (unde taie axa $Ox$)?",
+    "intrebare": "Din grafic: care sunt zerourile funcției (unde taie axa $Ox$)?",
     "variante": [
       "$1$ și $3$",
       "$0$ și $3$",
@@ -30,7 +30,7 @@
   {
     "id": "studiul-functiei-de-gradul-2-m03",
     "tip": "simplu",
-    "intrebare": "Pe ce mulțime este $f(x)<0$?",
+    "intrebare": "Din grafic: pe ce mulțime este $f(x)<0$?",
     "variante": [
       "$(1;3)$",
       "$(-1;2)$",
@@ -58,12 +58,12 @@
   {
     "id": "studiul-functiei-de-gradul-2-m05",
     "tip": "simplu",
-    "intrebare": "Ce semn are discriminantul $\\Delta$?",
+    "intrebare": "În figură este o parabolă. Ce semn are discriminantul $\\Delta$?",
     "variante": [
       "nu se poate ști",
       "$\\Delta=0$",
       "$\\Delta<0$",
-      "$\\Delta>0$ (două zerouri)"
+      "$\\Delta>0$"
     ],
     "corect": 3,
     "imagine": "data/imagini/g-s1.svg",
@@ -72,10 +72,10 @@
   {
     "id": "studiul-functiei-de-gradul-2-m06",
     "tip": "simplu",
-    "intrebare": "Ce semn are coeficientul $a$?",
+    "intrebare": "În figură este o parabolă. Ce semn are coeficientul $a$?",
     "variante": [
       "nu se poate ști",
-      "minus (ramuri în jos)",
+      "minus",
       "plus",
       "zero"
     ],
@@ -86,7 +86,7 @@
   {
     "id": "studiul-functiei-de-gradul-2-m07",
     "tip": "simplu",
-    "intrebare": "Care este cea mai mare valoare a funcției?",
+    "intrebare": "Din grafic: care este cea mai mare valoare a funcției?",
     "variante": [
       "$2$",
       "$4$",
@@ -100,7 +100,7 @@
   {
     "id": "studiul-functiei-de-gradul-2-m08",
     "tip": "simplu",
-    "intrebare": "Pe ce mulțime este $f(x)>0$?",
+    "intrebare": "Din grafic: pe ce mulțime este $f(x)>0$?",
     "variante": [
       "$(-2;2)$",
       "$(0;4)$",
@@ -114,7 +114,7 @@
   {
     "id": "studiul-functiei-de-gradul-2-m09",
     "tip": "simplu",
-    "intrebare": "Care sunt zerourile funcției?",
+    "intrebare": "Din grafic: care sunt zerourile funcției?",
     "variante": [
       "$4$",
       "$-4$ și $4$",
@@ -128,7 +128,7 @@
   {
     "id": "studiul-functiei-de-gradul-2-m10",
     "tip": "simplu",
-    "intrebare": "Câte zerouri are funcția?",
+    "intrebare": "Din grafic: câte zerouri are funcția?",
     "variante": [
       "niciunul",
       "trei",
@@ -142,7 +142,7 @@
   {
     "id": "studiul-functiei-de-gradul-2-m11",
     "tip": "simplu",
-    "intrebare": "Ce semn are $\\Delta$?",
+    "intrebare": "În figură este o parabolă. Ce semn are $\\Delta$?",
     "variante": [
       "$\\Delta>0$",
       "$\\Delta=0$",
@@ -156,7 +156,7 @@
   {
     "id": "studiul-functiei-de-gradul-2-m12",
     "tip": "simplu",
-    "intrebare": "Câte zerouri are funcția?",
+    "intrebare": "Din grafic: câte zerouri are funcția?",
     "variante": [
       "niciunul",
       "trei",
@@ -170,7 +170,7 @@
   {
     "id": "studiul-functiei-de-gradul-2-m13",
     "tip": "simplu",
-    "intrebare": "Ce semn are $\\Delta$?",
+    "intrebare": "În figură este o parabolă. Ce semn are $\\Delta$?",
     "variante": [
       "$\\Delta<0$",
       "nu se poate ști",
@@ -184,7 +184,7 @@
   {
     "id": "studiul-functiei-de-gradul-2-m14",
     "tip": "simplu",
-    "intrebare": "Pe ce interval funcția crește?",
+    "intrebare": "Din grafic: pe ce interval funcția crește?",
     "variante": [
       "$(-\\infty;4]$",
       "$(-\\infty;1]$",
@@ -198,7 +198,7 @@
   {
     "id": "studiul-functiei-de-gradul-2-m15",
     "tip": "simplu",
-    "intrebare": "Care este valoarea maximă a funcției?",
+    "intrebare": "Din grafic: care este valoarea maximă a funcției?",
     "variante": [
       "$3$",
       "$1$",
@@ -212,7 +212,7 @@
   {
     "id": "studiul-functiei-de-gradul-2-m16",
     "tip": "simplu",
-    "intrebare": "Care sunt zerourile funcției?",
+    "intrebare": "Din grafic: care sunt zerourile funcției?",
     "variante": [
       "$1$ și $4$",
       "$0$ și $3$",

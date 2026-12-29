@@ -2,7 +2,7 @@
   {
     "id": "monotonie-si-extreme-11-01",
     "tip": "simplu",
-    "intrebare": "Pe ce mulțime este funcția crescătoare?",
+    "intrebare": "Din grafic: pe ce mulțime este funcția crescătoare?",
     "variante": [
       "$(-\\infty;-1]\\cup[1;+\\infty)$",
       "$[-1;1]$",
@@ -16,7 +16,7 @@
   {
     "id": "monotonie-si-extreme-11-02",
     "tip": "simplu",
-    "intrebare": "Pe ce interval este funcția descrescătoare?",
+    "intrebare": "Din grafic: pe ce interval este funcția descrescătoare?",
     "variante": [
       "$(-\\infty;-1]\\cup[1;+\\infty)$",
       "$[-1;1]$",
@@ -30,7 +30,7 @@
   {
     "id": "monotonie-si-extreme-11-03",
     "tip": "simplu",
-    "intrebare": "În ce punct are funcția maxim local?",
+    "intrebare": "Din grafic: în ce punct are funcția maxim local?",
     "variante": [
       "$x=1$",
       "$x=0$",
@@ -44,7 +44,7 @@
   {
     "id": "monotonie-si-extreme-11-04",
     "tip": "simplu",
-    "intrebare": "În ce punct are funcția minim local?",
+    "intrebare": "Din grafic: în ce punct are funcția minim local?",
     "variante": [
       "$x=1$",
       "$x=-1$",
@@ -58,7 +58,7 @@
   {
     "id": "monotonie-si-extreme-11-05",
     "tip": "simplu",
-    "intrebare": "Cât este valoarea maximului local?",
+    "intrebare": "Cât este valoarea maximului local al funcției din figură?",
     "variante": [
       "$1$",
       "$-2$",
@@ -72,7 +72,7 @@
   {
     "id": "monotonie-si-extreme-11-06",
     "tip": "simplu",
-    "intrebare": "În ce punct are funcția punct de extrem?",
+    "intrebare": "Din grafic: în ce punct are funcția punct de extrem?",
     "variante": [
       "$x=0$",
       "$x=2$",
@@ -86,7 +86,7 @@
   {
     "id": "monotonie-si-extreme-11-07",
     "tip": "simplu",
-    "intrebare": "Ce fel de extrem este?",
+    "intrebare": "Punctul de extrem al funcției din figură este:",
     "variante": [
       "inflexiune",
       "nu are extrem",
@@ -100,7 +100,7 @@
   {
     "id": "monotonie-si-extreme-11-08",
     "tip": "simplu",
-    "intrebare": "Pe ce interval funcția crește?",
+    "intrebare": "Din grafic: pe ce interval funcția crește?",
     "variante": [
       "$(-\\infty;2]$",
       "$[2;+\\infty)$",
@@ -114,7 +114,7 @@
   {
     "id": "monotonie-si-extreme-11-09",
     "tip": "simplu",
-    "intrebare": "Câte puncte de extrem local are funcția?",
+    "intrebare": "Din grafic: câte puncte de extrem local are funcția?",
     "variante": [
       "$1$",
       "$3$",
@@ -128,7 +128,7 @@
   {
     "id": "monotonie-si-extreme-11-10",
     "tip": "simplu",
-    "intrebare": "În ce puncte are funcția minim local?",
+    "intrebare": "Din grafic: în ce puncte are funcția minim local?",
     "variante": [
       "$x=0$",
       "$x=1$",
@@ -142,7 +142,7 @@
   {
     "id": "monotonie-si-extreme-11-11",
     "tip": "simplu",
-    "intrebare": "În ce punct are funcția maxim local?",
+    "intrebare": "Din grafic: în ce punct are funcția maxim local?",
     "variante": [
       "$x=0$",
       "$x=1$",
@@ -156,7 +156,7 @@
   {
     "id": "monotonie-si-extreme-11-12",
     "tip": "simplu",
-    "intrebare": "Pe ce mulțime este funcția crescătoare?",
+    "intrebare": "Din grafic: pe ce mulțime este funcția crescătoare?",
     "variante": [
       "$(-\\infty;0]$",
       "$\\varnothing$",

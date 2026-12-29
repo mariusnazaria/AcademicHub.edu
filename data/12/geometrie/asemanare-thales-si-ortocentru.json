@@ -80,11 +80,11 @@
   {
     "id": "asemanare-thales-si-ortocentru-m07",
     "tip": "simplu",
-    "intrebare": "Triunghi dreptunghic: $h^2=$",
+    "intrebare": "Triunghi dreptunghic: $p$ și $q$ sunt proiecțiile catetelor pe ipotenuză. Atunci $h^2=$",
     "variante": [
       "$\\frac{p}{q}$",
       "$p-q$",
-      "$p\\cdot q$ (proiecțiile catetelor)",
+      "$p\\cdot q$",
       "$p+q$"
     ],
     "corect": 2,

@@ -30,7 +30,7 @@
   {
     "id": "tangenta-11-03",
     "tip": "simplu",
-    "intrebare": "Panta tangentei este:",
+    "intrebare": "Din grafic: panta tangentei este:",
     "variante": [
       "negativă",
       "nu există",
@@ -58,7 +58,7 @@
   {
     "id": "tangenta-11-05",
     "tip": "simplu",
-    "intrebare": "Cât este $f^{\\prime}(-1)$?",
+    "intrebare": "Din grafic: cât este $f^{\\prime}(-1)$?",
     "variante": [
       "$0$",
       "$1$",

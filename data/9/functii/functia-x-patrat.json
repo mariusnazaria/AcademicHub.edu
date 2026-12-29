@@ -30,7 +30,7 @@
   {
     "id": "functia-x-patrat-m03",
     "tip": "simplu",
-    "intrebare": "Care este axa de simetrie?",
+    "intrebare": "Din grafic: care este axa de simetrie?",
     "variante": [
       "axa $Oy$",
       "dreapta $y=4$",
@@ -44,7 +44,7 @@
   {
     "id": "functia-x-patrat-m04",
     "tip": "simplu",
-    "intrebare": "Care este cea mai mică valoare a funcției?",
+    "intrebare": "Din grafic: care este cea mai mică valoare a funcției?",
     "variante": [
       "$-1$",
       "$1$",
@@ -58,7 +58,7 @@
   {
     "id": "functia-x-patrat-m05",
     "tip": "simplu",
-    "intrebare": "Câte zerouri are funcția?",
+    "intrebare": "Din grafic: câte zerouri are funcția?",
     "variante": [
       "o infinitate",
       "două",
@@ -72,7 +72,7 @@
   {
     "id": "functia-x-patrat-m06",
     "tip": "simplu",
-    "intrebare": "Pe ce interval funcția scade?",
+    "intrebare": "Din grafic: pe ce interval funcția scade?",
     "variante": [
       "$(-\\infty;0]$",
       "$(-\\infty;4]$",
@@ -86,7 +86,7 @@
   {
     "id": "functia-x-patrat-m07",
     "tip": "simplu",
-    "intrebare": "Pe ce interval funcția crește?",
+    "intrebare": "Din grafic: pe ce interval funcția crește?",
     "variante": [
       "$[0;+\\infty)$",
       "$(-\\infty;0]$",

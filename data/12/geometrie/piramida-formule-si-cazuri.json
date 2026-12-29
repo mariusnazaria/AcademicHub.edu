@@ -41,7 +41,7 @@
   {
     "id": "piramida-formule-si-cazuri-m04",
     "tip": "simplu",
-    "intrebare": "Piramidă pătrulateră regulată: $a=8$, $h=3$. Cât este volumul?",
+    "intrebare": "Piramidă patrulateră regulată: $a=8$, $h=3$. Cât este volumul?",
     "variante": [
       "$64$",
       "$96$",
@@ -54,7 +54,7 @@
   {
     "id": "piramida-formule-si-cazuri-m05",
     "tip": "simplu",
-    "intrebare": "Piramidă pătrulateră regulată: $a=8$, $a_p=5$. Cât este aria laterală?",
+    "intrebare": "Piramidă patrulateră regulată: $a=8$, $a_p=5$. Cât este aria laterală?",
     "variante": [
       "$160$",
       "$40$",

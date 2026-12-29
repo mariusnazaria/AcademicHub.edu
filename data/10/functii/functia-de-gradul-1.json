@@ -30,7 +30,7 @@
   {
     "id": "functia-de-gradul-1-10-03",
     "tip": "simplu",
-    "intrebare": "Cât este $f(1)$?",
+    "intrebare": "Din grafic: cât este $f(1)$?",
     "variante": [
       "$3$",
       "$-1$",
@@ -72,7 +72,7 @@
   {
     "id": "functia-de-gradul-1-10-06",
     "tip": "simplu",
-    "intrebare": "Cât este $f(1)$?",
+    "intrebare": "Din grafic: cât este $f(1)$?",
     "variante": [
       "$2$",
       "$1$",
@@ -128,7 +128,7 @@
   {
     "id": "functia-de-gradul-1-10-10",
     "tip": "simplu",
-    "intrebare": "Care este zeroul funcției?",
+    "intrebare": "Din grafic: care este zeroul funcției?",
     "variante": [
       "$x=-2$",
       "$x=1$",

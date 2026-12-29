@@ -41,7 +41,7 @@
   {
     "id": "trunchiul-de-piramida-m04",
     "tip": "simplu",
-    "intrebare": "Trunchi pătrulater regulat cu bazele $6$ și $4$. Cât este $A_B$?",
+    "intrebare": "Trunchi patrulater regulat cu bazele $6$ și $4$. Cât este $A_B$?",
     "variante": [
       "$36$",
       "$12$",
@@ -54,7 +54,7 @@
   {
     "id": "trunchiul-de-piramida-m05",
     "tip": "simplu",
-    "intrebare": "Trunchi pătrulater regulat cu bazele $6$ și $4$. Cât este $\\sqrt{A_B\\cdot A_b}$?",
+    "intrebare": "Trunchi patrulater regulat cu bazele $6$ și $4$. Cât este $\\sqrt{A_B\\cdot A_b}$?",
     "variante": [
       "$10$",
       "$24$",
@@ -67,7 +67,7 @@
   {
     "id": "trunchiul-de-piramida-m06",
     "tip": "simplu",
-    "intrebare": "Trunchi pătrulater regulat: bazele $6$ și $4$, $h=3$. Cât este volumul?",
+    "intrebare": "Trunchi patrulater regulat: bazele $6$ și $4$, $h=3$. Cât este volumul?",
     "variante": [
       "$228$",
       "$52$",

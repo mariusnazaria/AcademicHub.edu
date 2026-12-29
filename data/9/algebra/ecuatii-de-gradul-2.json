@@ -97,7 +97,7 @@
     "variante": [
       "două soluții diferite",
       "nicio soluție reală",
-      "o soluție (dublă)",
+      "o singură soluție",
       "trei soluții"
     ],
     "corect": 2,
@@ -198,7 +198,7 @@
   {
     "id": "ecuatii-de-gradul-2-m16",
     "tip": "simplu",
-    "intrebare": "Ce semn are $\\Delta$ pentru această ecuație?",
+    "intrebare": "În figură este graficul lui $f(x)=x^2-2x+1$. Ce semn are $\\Delta$?",
     "variante": [
       "nu se poate ști",
       "$\\Delta<0$",
@@ -212,7 +212,7 @@
   {
     "id": "ecuatii-de-gradul-2-m17",
     "tip": "simplu",
-    "intrebare": "Ce semn are $\\Delta$ pentru $x^2+1=0$?",
+    "intrebare": "În figură este graficul lui $f(x)=x^2+1$. Ce semn are $\\Delta$?",
     "variante": [
       "$\\Delta<0$",
       "$\\Delta=0$",

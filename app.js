@@ -41,7 +41,7 @@ function randMatematic(text) {
     const formula = parte.slice(1, -1);
     if (window.katex) {
       try {
-        return window.katex.renderToString(formula, { throwOnError: false, output: 'html' });
+        return window.katex.renderToString('\\displaystyle ' + formula, { throwOnError: false, output: 'html' });
       } catch (e) { /* cădem pe varianta simplă de mai jos */ }
     }
     return '<code>' + scapaHtml(formula) + '</code>';

@@ -16,7 +16,7 @@
   {
     "id": "convexitate-si-puncte-de-inflexiune-m02",
     "tip": "simplu",
-    "intrebare": "Pe ce interval este funcția concavă?",
+    "intrebare": "Din grafic: pe ce interval este funcția concavă?",
     "variante": [
       "$[-1;1]$",
       "$\\mathbb{R}$",
@@ -30,7 +30,7 @@
   {
     "id": "convexitate-si-puncte-de-inflexiune-m03",
     "tip": "simplu",
-    "intrebare": "Care este punctul de inflexiune?",
+    "intrebare": "Care este punctul de inflexiune al funcției din figură?",
     "variante": [
       "nu are",
       "$x=-1$",
@@ -44,7 +44,7 @@
   {
     "id": "convexitate-si-puncte-de-inflexiune-m04",
     "tip": "simplu",
-    "intrebare": "Funcția este:",
+    "intrebare": "Din grafic: funcția este:",
     "variante": [
       "convexă doar pe $[0;+\\infty)$",
       "convexă pe $\\mathbb{R}$",
@@ -58,7 +58,7 @@
   {
     "id": "convexitate-si-puncte-de-inflexiune-m05",
     "tip": "simplu",
-    "intrebare": "Are funcția puncte de inflexiune?",
+    "intrebare": "Din grafic: are funcția puncte de inflexiune?",
     "variante": [
       "da, în $x=0$",
       "nu",
@@ -128,7 +128,7 @@
   {
     "id": "convexitate-si-puncte-de-inflexiune-m10",
     "tip": "simplu",
-    "intrebare": "Pe ce interval este funcția convexă?",
+    "intrebare": "Din grafic: pe ce interval este funcția convexă?",
     "variante": [
       "$[1;+\\infty)$",
       "$(-\\infty;1]$",
@@ -142,7 +142,7 @@
   {
     "id": "convexitate-si-puncte-de-inflexiune-m11",
     "tip": "simplu",
-    "intrebare": "Pe $[0;2\\pi]$, unde este $\\sin x$ concavă?",
+    "intrebare": "Din grafic: pe $[0;2\\pi]$, unde este $\\sin x$ concavă?",
     "variante": [
       "$[0;\\pi]$",
       "$[0;2\\pi]$",
@@ -156,7 +156,7 @@
   {
     "id": "convexitate-si-puncte-de-inflexiune-m12",
     "tip": "simplu",
-    "intrebare": "Pe $[0;2\\pi]$, unde este $\\sin x$ convexă?",
+    "intrebare": "Din grafic: pe $[0;2\\pi]$, unde este $\\sin x$ convexă?",
     "variante": [
       "$\\left[0;\\frac{\\pi}{2}\\right]$",
       "$[0;\\pi]$",
@@ -170,7 +170,7 @@
   {
     "id": "convexitate-si-puncte-de-inflexiune-m13",
     "tip": "simplu",
-    "intrebare": "Care este punctul de inflexiune al lui $\\sin x$ pe $(0;2\\pi)$?",
+    "intrebare": "Din grafic: care este punctul de inflexiune al lui $\\sin x$ pe $(0;2\\pi)$?",
     "variante": [
       "$x=2\\pi$",
       "$x=\\pi$",

@@ -2,10 +2,10 @@
   {
     "id": "probabilitate-formule-si-algoritm-m01",
     "tip": "simplu",
-    "intrebare": "Care este formula clasică a probabilității?",
+    "intrebare": "Care este formula probabilității ($m$ cazuri favorabile, $n$ cazuri posibile)?",
     "variante": [
       "$P=m\\cdot n$",
-      "$P=\\frac{m}{n}$, $m$ = cazuri favorabile, $n$ = cazuri posibile",
+      "$P=\\frac{m}{n}$",
       "$P=\\frac{n}{m}$",
       "$P=m-n$"
     ],

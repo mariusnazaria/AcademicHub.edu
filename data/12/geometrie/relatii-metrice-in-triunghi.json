@@ -80,10 +80,10 @@
   {
     "id": "relatii-metrice-in-triunghi-m07",
     "tip": "simplu",
-    "intrebare": "Teorema catetei: $c^2=$",
+    "intrebare": "$p_c$ este proiecția catetei $c$ pe ipotenuza $ip$. Teorema catetei: $c^2=$",
     "variante": [
       "$ip+p_c$",
-      "$ip\\cdot p_c$ (proiecția catetei pe ipotenuză)",
+      "$ip\\cdot p_c$",
       "$\\frac{ip}{p_c}$",
       "$p_c^2$"
     ],

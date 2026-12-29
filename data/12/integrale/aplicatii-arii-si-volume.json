@@ -145,11 +145,11 @@
   {
     "id": "aplicatii-arii-si-volume-m12",
     "tip": "multiplu",
-    "intrebare": "Care formule sunt corecte?",
+    "intrebare": "Pentru $f\\geq0$, care formule sunt corecte?",
     "variante": [
       "$V=\\pi\\int_a^bf^2\\,dx$",
       "$S=\\pi\\int_a^bf\\,dx$",
-      "$S=\\int_a^bf\\,dx$ (pentru $f\\geq0$)",
+      "$S=\\int_a^bf\\,dx$",
       "$V=\\int_a^bf^2\\,dx$"
     ],
     "corect": [

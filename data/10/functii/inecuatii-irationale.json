@@ -16,7 +16,7 @@
   {
     "id": "inecuatii-irationale-10-02",
     "tip": "simplu",
-    "intrebare": "Rezolvă $\\sqrt{x}>2$.",
+    "intrebare": "Folosind graficul, rezolvă $\\sqrt{x}>2$.",
     "variante": [
       "$[0;2)$",
       "$[0;4)$",

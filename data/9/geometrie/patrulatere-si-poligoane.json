@@ -43,7 +43,7 @@
     "tip": "simplu",
     "intrebare": "Ce are un romb în plus față de paralelogram?",
     "variante": [
-      "toate laturile egale (diagonale perpendiculare)",
+      "toate laturile egale",
       "trei laturi egale",
       "unghiuri drepte",
       "diagonale egale"
@@ -57,7 +57,7 @@
     "intrebare": "Ce are un trapez?",
     "variante": [
       "toate laturile egale",
-      "două laturi paralele (bazele)",
+      "doar două laturi paralele",
       "unghiuri drepte",
       "toate laturile paralele"
     ],

@@ -67,7 +67,7 @@
   {
     "id": "piramida-m06",
     "tip": "simplu",
-    "intrebare": "Piramidă pătrulateră regulată: $a=6$, $h=4$. Cât este volumul?",
+    "intrebare": "Piramidă patrulateră regulată: $a=6$, $h=4$. Cât este volumul?",
     "variante": [
       "$144$",
       "$48$",
@@ -80,7 +80,7 @@
   {
     "id": "piramida-m07",
     "tip": "simplu",
-    "intrebare": "Piramidă pătrulateră regulată: $a=4$, $a_p=3$. Cât este aria laterală?",
+    "intrebare": "Piramidă patrulateră regulată: $a=4$, $a_p=3$. Cât este aria laterală?",
     "variante": [
       "$24$",
       "$16$",
@@ -93,7 +93,7 @@
   {
     "id": "piramida-m08",
     "tip": "simplu",
-    "intrebare": "Piramidă pătrulateră regulată: $a=4$, $a_p=3$. Cât este aria totală?",
+    "intrebare": "Piramidă patrulateră regulată: $a=4$, $a_p=3$. Cât este aria totală?",
     "variante": [
       "$24$",
       "$64$",
