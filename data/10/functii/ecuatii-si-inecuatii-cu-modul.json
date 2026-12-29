@@ -1,0 +1,184 @@
+[
+  {
+    "id": "ecuatii-si-inecuatii-cu-modul-10-01",
+    "tip": "simplu",
+    "intrebare": "Rezolvă: $|x|=4$.",
+    "variante": [
+      "$x=-4$",
+      "$x=16$",
+      "$x=4$",
+      "$x=\\pm4$"
+    ],
+    "corect": 3,
+    "explicatie": "Două numere au modulul $4$."
+  },
+  {
+    "id": "ecuatii-si-inecuatii-cu-modul-10-02",
+    "tip": "simplu",
+    "intrebare": "Rezolvă: $|x|=0$.",
+    "variante": [
+      "$\\varnothing$",
+      "$\\mathbb R$",
+      "$x=0$",
+      "$x=\\pm1$"
+    ],
+    "corect": 2,
+    "explicatie": "Doar $0$ are modulul $0$."
+  },
+  {
+    "id": "ecuatii-si-inecuatii-cu-modul-10-03",
+    "tip": "simplu",
+    "intrebare": "Rezolvă: $|x-3|=2$.",
+    "variante": [
+      "$x=5$ și $x=1$",
+      "doar $x=5$",
+      "$x=-1$ și $x=-5$",
+      "$x=5$ și $x=-5$"
+    ],
+    "corect": 0,
+    "explicatie": "$x-3=2$ sau $x-3=-2$."
+  },
+  {
+    "id": "ecuatii-si-inecuatii-cu-modul-10-04",
+    "tip": "simplu",
+    "intrebare": "Rezolvă: $|x+1|=4$.",
+    "variante": [
+      "$x=3$ și $x=-3$",
+      "doar $x=3$",
+      "$x=5$ și $x=-3$",
+      "$x=3$ și $x=-5$"
+    ],
+    "corect": 3,
+    "explicatie": "$x+1=4$ sau $x+1=-4$."
+  },
+  {
+    "id": "ecuatii-si-inecuatii-cu-modul-10-05",
+    "tip": "simplu",
+    "intrebare": "Rezolvă: $|2x|=6$.",
+    "variante": [
+      "$x=\\pm3$",
+      "$x=\\pm12$",
+      "$x=3$",
+      "$x=\\pm6$"
+    ],
+    "corect": 0,
+    "explicatie": "$2x=6$ sau $2x=-6$."
+  },
+  {
+    "id": "ecuatii-si-inecuatii-cu-modul-10-06",
+    "tip": "simplu",
+    "intrebare": "$|x|<3$ înseamnă:",
+    "variante": [
+      "$x<3$",
+      "$x>-3$",
+      "$x<-3$ sau $x>3$",
+      "$-3<x<3$"
+    ],
+    "corect": 3,
+    "explicatie": "„Mai mic” înseamnă între $-3$ și $3$."
+  },
+  {
+    "id": "ecuatii-si-inecuatii-cu-modul-10-07",
+    "tip": "simplu",
+    "intrebare": "$|x|>3$ înseamnă:",
+    "variante": [
+      "$-3<x<3$",
+      "$x<-3$ sau $x>3$",
+      "$x>3$",
+      "$x>-3$"
+    ],
+    "corect": 1,
+    "explicatie": "„Mai mare” înseamnă în afara intervalului."
+  },
+  {
+    "id": "ecuatii-si-inecuatii-cu-modul-10-08",
+    "tip": "simplu",
+    "intrebare": "$|x|\\leq5$ scris ca interval este:",
+    "variante": [
+      "$(-\\infty;-5]\\cup[5;+\\infty)$",
+      "$(-5;5)$",
+      "$(-\\infty;5]$",
+      "$[-5;5]$"
+    ],
+    "corect": 3,
+    "explicatie": "Capetele fac parte din soluție."
+  },
+  {
+    "id": "ecuatii-si-inecuatii-cu-modul-10-09",
+    "tip": "simplu",
+    "intrebare": "$|x|\\geq2$ scris ca interval este:",
+    "variante": [
+      "$(-\\infty;-2)\\cup(2;+\\infty)$",
+      "$[-2;2]$",
+      "$[2;+\\infty)$",
+      "$(-\\infty;-2]\\cup[2;+\\infty)$"
+    ],
+    "corect": 3,
+    "explicatie": "Capetele fac parte din soluție."
+  },
+  {
+    "id": "ecuatii-si-inecuatii-cu-modul-10-10",
+    "tip": "simplu",
+    "intrebare": "$|x-1|<2$ înseamnă:",
+    "variante": [
+      "$-1<x<3$",
+      "$x<3$",
+      "$-3<x<1$",
+      "$-2<x<2$"
+    ],
+    "corect": 0,
+    "explicatie": "$-2<x-1<2$, apoi adunăm $1$."
+  },
+  {
+    "id": "ecuatii-si-inecuatii-cu-modul-10-11",
+    "tip": "simplu",
+    "intrebare": "$|x-4|>1$ înseamnă:",
+    "variante": [
+      "$3<x<5$",
+      "$x>5$",
+      "$x<-5$ sau $x>-3$",
+      "$x<3$ sau $x>5$"
+    ],
+    "corect": 3,
+    "explicatie": "$x-4<-1$ sau $x-4>1$."
+  },
+  {
+    "id": "ecuatii-si-inecuatii-cu-modul-10-12",
+    "tip": "simplu",
+    "intrebare": "$|f(x)|=a$, cu $a>0$, înseamnă:",
+    "variante": [
+      "$f(x)=a$",
+      "$f(x)=a^2$",
+      "$f(x)=a$ și $f(x)=-a$",
+      "$f(x)=a$ sau $f(x)=-a$"
+    ],
+    "corect": 3,
+    "explicatie": "Modulul are două cazuri."
+  },
+  {
+    "id": "ecuatii-si-inecuatii-cu-modul-10-13",
+    "tip": "simplu",
+    "intrebare": "La $x^2-3|x|+2=0$ notăm:",
+    "variante": [
+      "$t=-x$",
+      "$t=x^2$",
+      "$t=3x$",
+      "$t=|x|$"
+    ],
+    "corect": 3,
+    "explicatie": "$x^2=|x|^2$, deci obținem $t^2-3t+2=0$."
+  },
+  {
+    "id": "ecuatii-si-inecuatii-cu-modul-10-14",
+    "tip": "simplu",
+    "intrebare": "$\\sqrt{(x-5)^2}=$",
+    "variante": [
+      "$x-5$",
+      "$x+5$",
+      "$|x-5|$",
+      "$5-x$"
+    ],
+    "corect": 2,
+    "explicatie": "$\\sqrt{a^2}=|a|$."
+  }
+]

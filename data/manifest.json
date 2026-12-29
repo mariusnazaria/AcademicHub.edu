@@ -422,12 +422,424 @@
         {
           "id": "algebra",
           "nume": "Algebră",
-          "colectii": []
+          "colectii": [
+            {
+              "id": "numere-reale-10",
+              "nume": "Numere reale. Modulul",
+              "fisier": "data/10/algebra/numere-reale.json",
+              "nr": 19,
+              "culoare": "verde"
+            },
+            {
+              "id": "multimi-10",
+              "nume": "Mulțimi și operații cu mulțimi",
+              "fisier": "data/10/algebra/multimi.json",
+              "nr": 16,
+              "culoare": "verde"
+            },
+            {
+              "id": "logica-10",
+              "nume": "Elemente de logică",
+              "fisier": "data/10/algebra/logica.json",
+              "nr": 12,
+              "culoare": "verde"
+            },
+            {
+              "id": "puteri-exponent-real-10",
+              "nume": "Puteri cu exponent real",
+              "fisier": "data/10/algebra/puteri-exponent-real.json",
+              "nr": 20,
+              "culoare": "verde"
+            },
+            {
+              "id": "radicali-10",
+              "nume": "Radicali",
+              "fisier": "data/10/algebra/radicali.json",
+              "nr": 20,
+              "culoare": "verde"
+            },
+            {
+              "id": "logaritmi-calcul-10",
+              "nume": "Logaritmi: calcul",
+              "fisier": "data/10/algebra/logaritmi-calcul.json",
+              "nr": 20,
+              "culoare": "verde"
+            },
+            {
+              "id": "logaritmi-proprietati-10",
+              "nume": "Logaritmi: proprietăți",
+              "fisier": "data/10/algebra/logaritmi-proprietati.json",
+              "nr": 14,
+              "culoare": "verde"
+            },
+            {
+              "id": "ecuatii-rationale-10",
+              "nume": "Ecuații raționale",
+              "fisier": "data/10/algebra/ecuatii-rationale.json",
+              "nr": 18,
+              "culoare": "verde"
+            },
+            {
+              "id": "inecuatii-rationale-10",
+              "nume": "Inecuații raționale",
+              "fisier": "data/10/algebra/inecuatii-rationale.json",
+              "nr": 10,
+              "culoare": "verde"
+            },
+            {
+              "id": "sisteme-de-ecuatii-10",
+              "nume": "Sisteme de ecuații",
+              "fisier": "data/10/algebra/sisteme-de-ecuatii.json",
+              "nr": 20,
+              "culoare": "verde"
+            }
+          ]
+        },
+        {
+          "id": "combinatorica",
+          "nume": "Combinatorică",
+          "colectii": [
+            {
+              "id": "factorial-10",
+              "nume": "Factorial, permutări, aranjamente, combinări",
+              "fisier": "data/10/combinatorica/factorial.json",
+              "nr": 20,
+              "culoare": "verde"
+            },
+            {
+              "id": "permutari-aranjamente-combinari-10",
+              "nume": "Permutări, aranjamente sau combinări",
+              "fisier": "data/10/combinatorica/permutari-aranjamente-combinari.json",
+              "nr": 17,
+              "culoare": "verde"
+            },
+            {
+              "id": "regula-produsului-10",
+              "nume": "Regula produsului și a sumei",
+              "fisier": "data/10/combinatorica/regula-produsului.json",
+              "nr": 18,
+              "culoare": "verde"
+            },
+            {
+              "id": "binomul-lui-newton-10",
+              "nume": "Binomul lui Newton",
+              "fisier": "data/10/combinatorica/binomul-lui-newton.json",
+              "nr": 18,
+              "culoare": "verde"
+            }
+          ]
+        },
+        {
+          "id": "functii",
+          "nume": "Funcții",
+          "colectii": [
+            {
+              "id": "notiunea-de-functie-10",
+              "nume": "Noțiunea de funcție",
+              "fisier": "data/10/functii/notiunea-de-functie.json",
+              "nr": 15,
+              "culoare": "verde"
+            },
+            {
+              "id": "proprietati-din-grafic-10",
+              "nume": "Proprietăți ale funcțiilor citite din grafic",
+              "fisier": "data/10/functii/proprietati-din-grafic.json",
+              "nr": 20,
+              "culoare": "verde"
+            },
+            {
+              "id": "monotonie-si-extreme-10",
+              "nume": "Monotonie și puncte de extrem",
+              "fisier": "data/10/functii/monotonie-si-extreme.json",
+              "nr": 17,
+              "culoare": "verde"
+            },
+            {
+              "id": "paritate-si-periodicitate-10",
+              "nume": "Paritate și periodicitate",
+              "fisier": "data/10/functii/paritate-si-periodicitate.json",
+              "nr": 20,
+              "culoare": "verde"
+            },
+            {
+              "id": "functia-inversa-10",
+              "nume": "Funcția inversă",
+              "fisier": "data/10/functii/functia-inversa.json",
+              "nr": 10,
+              "culoare": "verde"
+            },
+            {
+              "id": "functia-de-gradul-1-10",
+              "nume": "Funcția de gradul I",
+              "fisier": "data/10/functii/functia-de-gradul-1.json",
+              "nr": 19,
+              "culoare": "verde"
+            },
+            {
+              "id": "ecuatii-si-inecuatii-de-gradul-1-10",
+              "nume": "Ecuații și inecuații de gradul I",
+              "fisier": "data/10/functii/ecuatii-si-inecuatii-de-gradul-1.json",
+              "nr": 20,
+              "culoare": "verde"
+            },
+            {
+              "id": "functia-de-gradul-2-10",
+              "nume": "Funcția de gradul II",
+              "fisier": "data/10/functii/functia-de-gradul-2.json",
+              "nr": 20,
+              "culoare": "verde"
+            },
+            {
+              "id": "ecuatii-de-gradul-2-10",
+              "nume": "Ecuații de gradul II. Viète",
+              "fisier": "data/10/functii/ecuatii-de-gradul-2.json",
+              "nr": 20,
+              "culoare": "verde"
+            },
+            {
+              "id": "inecuatii-de-gradul-2-10",
+              "nume": "Inecuații de gradul II",
+              "fisier": "data/10/functii/inecuatii-de-gradul-2.json",
+              "nr": 18,
+              "culoare": "verde"
+            },
+            {
+              "id": "ecuatii-si-inecuatii-cu-modul-10",
+              "nume": "Ecuații și inecuații cu modul",
+              "fisier": "data/10/functii/ecuatii-si-inecuatii-cu-modul.json",
+              "nr": 14,
+              "culoare": "verde"
+            },
+            {
+              "id": "functia-radical-si-putere-10",
+              "nume": "Funcția radical și funcția putere",
+              "fisier": "data/10/functii/functia-radical-si-putere.json",
+              "nr": 13,
+              "culoare": "verde"
+            },
+            {
+              "id": "ecuatii-irationale-10",
+              "nume": "Ecuații iraționale",
+              "fisier": "data/10/functii/ecuatii-irationale.json",
+              "nr": 18,
+              "culoare": "verde"
+            },
+            {
+              "id": "inecuatii-irationale-10",
+              "nume": "Inecuații iraționale",
+              "fisier": "data/10/functii/inecuatii-irationale.json",
+              "nr": 12,
+              "culoare": "verde"
+            },
+            {
+              "id": "functia-exponentiala-10",
+              "nume": "Funcția exponențială",
+              "fisier": "data/10/functii/functia-exponentiala.json",
+              "nr": 12,
+              "culoare": "verde"
+            },
+            {
+              "id": "ecuatii-exponentiale-10",
+              "nume": "Ecuații exponențiale",
+              "fisier": "data/10/functii/ecuatii-exponentiale.json",
+              "nr": 18,
+              "culoare": "verde"
+            },
+            {
+              "id": "inecuatii-exponentiale-10",
+              "nume": "Inecuații exponențiale",
+              "fisier": "data/10/functii/inecuatii-exponentiale.json",
+              "nr": 19,
+              "culoare": "verde"
+            },
+            {
+              "id": "functia-logaritmica-10",
+              "nume": "Funcția logaritmică",
+              "fisier": "data/10/functii/functia-logaritmica.json",
+              "nr": 12,
+              "culoare": "verde"
+            },
+            {
+              "id": "ecuatii-logaritmice-10",
+              "nume": "Ecuații logaritmice",
+              "fisier": "data/10/functii/ecuatii-logaritmice.json",
+              "nr": 15,
+              "culoare": "verde"
+            },
+            {
+              "id": "inecuatii-logaritmice-10",
+              "nume": "Inecuații logaritmice",
+              "fisier": "data/10/functii/inecuatii-logaritmice.json",
+              "nr": 16,
+              "culoare": "verde"
+            }
+          ]
+        },
+        {
+          "id": "trigonometrie",
+          "nume": "Trigonometrie",
+          "colectii": [
+            {
+              "id": "cercul-trigonometric-10",
+              "nume": "Radiani și cercul trigonometric",
+              "fisier": "data/10/trigonometrie/cercul-trigonometric.json",
+              "nr": 20,
+              "culoare": "verde"
+            },
+            {
+              "id": "tabelul-de-valori-10",
+              "nume": "Tabelul de valori trigonometrice",
+              "fisier": "data/10/trigonometrie/tabelul-de-valori.json",
+              "nr": 20,
+              "culoare": "verde"
+            },
+            {
+              "id": "identitati-trigonometrice-10",
+              "nume": "Identități trigonometrice",
+              "fisier": "data/10/trigonometrie/identitati-trigonometrice.json",
+              "nr": 14,
+              "culoare": "verde"
+            },
+            {
+              "id": "formule-de-adunare-10",
+              "nume": "Formule de adunare și scădere",
+              "fisier": "data/10/trigonometrie/formule-de-adunare.json",
+              "nr": 14,
+              "culoare": "verde"
+            },
+            {
+              "id": "unghi-dublu-10",
+              "nume": "Unghi dublu și micșorarea puterii",
+              "fisier": "data/10/trigonometrie/unghi-dublu.json",
+              "nr": 18,
+              "culoare": "verde"
+            },
+            {
+              "id": "sume-in-produse-10",
+              "nume": "Transformarea sumelor în produse",
+              "fisier": "data/10/trigonometrie/sume-in-produse.json",
+              "nr": 10,
+              "culoare": "verde"
+            },
+            {
+              "id": "functii-trigonometrice-inverse-10",
+              "nume": "Arcsin, arccos, arctg",
+              "fisier": "data/10/trigonometrie/functii-trigonometrice-inverse.json",
+              "nr": 16,
+              "culoare": "verde"
+            },
+            {
+              "id": "ecuatii-trigonometrice-formule-10",
+              "nume": "Ecuații trigonometrice: formulele soluțiilor",
+              "fisier": "data/10/trigonometrie/ecuatii-trigonometrice-formule.json",
+              "nr": 16,
+              "culoare": "verde"
+            },
+            {
+              "id": "ecuatii-trigonometrice-primul-pas-10",
+              "nume": "Ecuații trigonometrice: primul pas",
+              "fisier": "data/10/trigonometrie/ecuatii-trigonometrice-primul-pas.json",
+              "nr": 16,
+              "culoare": "verde"
+            }
+          ]
         },
         {
           "id": "geometrie",
           "nume": "Geometrie",
-          "colectii": []
+          "colectii": [
+            {
+              "id": "drepte-si-unghiuri-10",
+              "nume": "Drepte și unghiuri",
+              "fisier": "data/10/geometrie/drepte-si-unghiuri.json",
+              "nr": 17,
+              "culoare": "verde"
+            },
+            {
+              "id": "triunghiul-10",
+              "nume": "Triunghiul. Congruență",
+              "fisier": "data/10/geometrie/triunghiul.json",
+              "nr": 20,
+              "culoare": "verde"
+            },
+            {
+              "id": "paralelogramul-si-trapezul-10",
+              "nume": "Paralelogramul și trapezul",
+              "fisier": "data/10/geometrie/paralelogramul-si-trapezul.json",
+              "nr": 18,
+              "culoare": "verde"
+            },
+            {
+              "id": "asemanare-si-thales-10",
+              "nume": "Asemănarea și teorema lui Thales",
+              "fisier": "data/10/geometrie/asemanare-si-thales.json",
+              "nr": 14,
+              "culoare": "verde"
+            },
+            {
+              "id": "linii-importante-in-triunghi-10",
+              "nume": "Linii importante în triunghi",
+              "fisier": "data/10/geometrie/linii-importante-in-triunghi.json",
+              "nr": 13,
+              "culoare": "verde"
+            },
+            {
+              "id": "triunghiul-dreptunghic-10",
+              "nume": "Relații metrice în triunghiul dreptunghic",
+              "fisier": "data/10/geometrie/triunghiul-dreptunghic.json",
+              "nr": 19,
+              "culoare": "verde"
+            },
+            {
+              "id": "teorema-sinusurilor-si-cosinusurilor-10",
+              "nume": "Teorema sinusurilor și teorema cosinusurilor",
+              "fisier": "data/10/geometrie/teorema-sinusurilor-si-cosinusurilor.json",
+              "nr": 17,
+              "culoare": "verde"
+            },
+            {
+              "id": "cercul-10",
+              "nume": "Cercul: elemente și tangentă",
+              "fisier": "data/10/geometrie/cercul.json",
+              "nr": 15,
+              "culoare": "verde"
+            },
+            {
+              "id": "unghiuri-in-cerc-10",
+              "nume": "Unghiuri în cerc",
+              "fisier": "data/10/geometrie/unghiuri-in-cerc.json",
+              "nr": 15,
+              "culoare": "verde"
+            },
+            {
+              "id": "cercul-inscris-si-circumscris-10",
+              "nume": "Raza cercului înscris și circumscris",
+              "fisier": "data/10/geometrie/cercul-inscris-si-circumscris.json",
+              "nr": 18,
+              "culoare": "verde"
+            },
+            {
+              "id": "poligoane-regulate-10",
+              "nume": "Poligoane regulate",
+              "fisier": "data/10/geometrie/poligoane-regulate.json",
+              "nr": 12,
+              "culoare": "verde"
+            },
+            {
+              "id": "ariile-figurilor-plane-10",
+              "nume": "Ariile figurilor plane",
+              "fisier": "data/10/geometrie/ariile-figurilor-plane.json",
+              "nr": 20,
+              "culoare": "verde"
+            },
+            {
+              "id": "lungimea-cercului-aria-discului-10",
+              "nume": "Lungimea cercului. Aria discului",
+              "fisier": "data/10/geometrie/lungimea-cercului-aria-discului.json",
+              "nr": 16,
+              "culoare": "verde"
+            }
+          ]
         }
       ]
     },

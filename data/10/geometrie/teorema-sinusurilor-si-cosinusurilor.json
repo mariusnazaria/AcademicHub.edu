@@ -1,0 +1,223 @@
+[
+  {
+    "id": "teorema-sinusurilor-si-cosinusurilor-10-01",
+    "tip": "simplu",
+    "intrebare": "Cum se scrie teorema sinusurilor?",
+    "variante": [
+      "$\\frac{a}{\\cos A}=2R$",
+      "$\\frac{a}{\\sin A}=2R$",
+      "$a\\sin A=2R$",
+      "$\\frac{a}{\\sin A}=R$"
+    ],
+    "corect": 1,
+    "explicatie": "Teorema sinusurilor: raportul dintre o latură și sinusul unghiului opus este egal cu diametrul cercului circumscris, $2R$."
+  },
+  {
+    "id": "teorema-sinusurilor-si-cosinusurilor-10-02",
+    "tip": "simplu",
+    "intrebare": "Cum se scrie teorema cosinusului?",
+    "variante": [
+      "$a^2=b^2+c^2-2bc\\sin A$",
+      "$a^2=b^2+c^2-2bc\\cos A$",
+      "$a=b+c-2\\cos A$",
+      "$a^2=b^2+c^2+2bc\\cos A$"
+    ],
+    "corect": 1,
+    "explicatie": "Teorema cosinusului este Pitagora generalizată: $a^2=b^2+c^2-2bc\\cos A$."
+  },
+  {
+    "id": "teorema-sinusurilor-si-cosinusurilor-10-03",
+    "tip": "simplu",
+    "intrebare": "Triunghi cu $A=60^\\circ$ și $b=c=2$. Cât este $a$?",
+    "variante": [
+      "$\\sqrt{12}$",
+      "$4$",
+      "$\\sqrt{2}$",
+      "$2$"
+    ],
+    "corect": 3,
+    "explicatie": "$a^2=4+4-2\\cdot2\\cdot2\\cdot\\cos60^\\circ=8-4=4$, deci $a=2$ (triunghi echilateral)."
+  },
+  {
+    "id": "teorema-sinusurilor-si-cosinusurilor-10-04",
+    "tip": "simplu",
+    "intrebare": "Triunghi cu $a=5$ și $\\sin A=\\frac12$. Cât este $R$?",
+    "variante": [
+      "$\\frac{5}{4}$",
+      "$2{,}5$",
+      "$5$",
+      "$10$"
+    ],
+    "corect": 2,
+    "explicatie": "$2R=\\frac{a}{\\sin A}=\\frac{5}{\\frac12}=10$, deci $R=5$."
+  },
+  {
+    "id": "teorema-sinusurilor-si-cosinusurilor-10-05",
+    "tip": "simplu",
+    "intrebare": "Cât este $\\cos90^\\circ$?",
+    "variante": [
+      "$0$",
+      "$-1$",
+      "$\\frac12$",
+      "$1$"
+    ],
+    "corect": 0,
+    "explicatie": "Din cercul trigonometric, $\\cos90^\\circ=0$."
+  },
+  {
+    "id": "teorema-sinusurilor-si-cosinusurilor-10-06",
+    "tip": "simplu",
+    "intrebare": "Cât este mediana spre ipotenuză în triunghiul dreptunghic?",
+    "variante": [
+      "dublul ipotenuzei",
+      "o treime din ipotenuză",
+      "ipotenuza",
+      "jumătate din ipotenuză"
+    ],
+    "corect": 3,
+    "explicatie": "Mijlocul ipotenuzei este centrul cercului circumscris, deci mediana este o rază, adică jumătate din ipotenuză."
+  },
+  {
+    "id": "teorema-sinusurilor-si-cosinusurilor-10-07",
+    "tip": "simplu",
+    "intrebare": "Cât este $\\sin30^\\circ$?",
+    "variante": [
+      "$\\frac12$",
+      "$\\frac{\\sqrt3}{2}$",
+      "$1$",
+      "$\\frac{\\sqrt2}{2}$"
+    ],
+    "corect": 0,
+    "explicatie": "Valoare de memorat: $\\sin30^\\circ=\\frac12$ (cateta opusă este jumătate din ipotenuză)."
+  },
+  {
+    "id": "teorema-sinusurilor-si-cosinusurilor-10-08",
+    "tip": "simplu",
+    "intrebare": "Cât este $\\cos60^\\circ$?",
+    "variante": [
+      "$\\frac{\\sqrt3}{2}$",
+      "$\\frac{\\sqrt2}{2}$",
+      "$0$",
+      "$\\frac12$"
+    ],
+    "corect": 3,
+    "explicatie": "Valoare de memorat: $\\cos60^\\circ=\\frac12$, adică $\\sin30^\\circ$ pentru unghiuri complementare."
+  },
+  {
+    "id": "teorema-sinusurilor-si-cosinusurilor-10-09",
+    "tip": "simplu",
+    "intrebare": "Cât este lungimea medianei $m_a$ în funcție de laturi?",
+    "variante": [
+      "$m_a=\\frac{\\sqrt{2b^2+2c^2-a^2}}{2}$",
+      "$m_a=\\sqrt{b^2+c^2}$",
+      "$m_a=\\frac{a}{2}$",
+      "$m_a=\\frac{b+c}{2}$"
+    ],
+    "corect": 0,
+    "explicatie": "Formula medianei (teorema medianei): $m_a=\\frac{\\sqrt{2b^2+2c^2-a^2}}{2}$."
+  },
+  {
+    "id": "teorema-sinusurilor-si-cosinusurilor-10-10",
+    "tip": "simplu",
+    "intrebare": "$\\cos A=$",
+    "variante": [
+      "$\\dfrac{b^2+c^2-a^2}{bc}$",
+      "$\\dfrac{b^2+c^2+a^2}{2bc}$",
+      "$\\dfrac{b^2+c^2-a^2}{2bc}$",
+      "$\\dfrac{a^2+b^2-c^2}{2bc}$"
+    ],
+    "corect": 2,
+    "explicatie": "Se scoate din teorema cosinusurilor."
+  },
+  {
+    "id": "teorema-sinusurilor-si-cosinusurilor-10-11",
+    "tip": "simplu",
+    "intrebare": "Triunghi cu $a=8$ și $\\sin A=\\dfrac12$. Atunci $R=$",
+    "variante": [
+      "$2$",
+      "$8$",
+      "$16$",
+      "$4$"
+    ],
+    "corect": 1,
+    "explicatie": "$2R=8:\\dfrac12=16$."
+  },
+  {
+    "id": "teorema-sinusurilor-si-cosinusurilor-10-12",
+    "tip": "simplu",
+    "intrebare": "$\\cos45^\\circ=$",
+    "variante": [
+      "$\\dfrac12$",
+      "$\\dfrac{\\sqrt3}2$",
+      "$1$",
+      "$\\dfrac{\\sqrt2}2$"
+    ],
+    "corect": 3,
+    "explicatie": "La $45^\\circ$ sinusul și cosinusul sunt egale."
+  },
+  {
+    "id": "teorema-sinusurilor-si-cosinusurilor-10-13",
+    "tip": "simplu",
+    "intrebare": "Știm două laturi și unghiul dintre ele. A treia latură se află cu:",
+    "variante": [
+      "teorema cosinusurilor",
+      "teorema lui Thales",
+      "formula lui Heron",
+      "teorema sinusurilor"
+    ],
+    "corect": 0,
+    "explicatie": "$a^2=b^2+c^2-2bc\\cos A$."
+  },
+  {
+    "id": "teorema-sinusurilor-si-cosinusurilor-10-14",
+    "tip": "simplu",
+    "intrebare": "Știm o latură și două unghiuri. Altă latură se află cu:",
+    "variante": [
+      "teorema sinusurilor",
+      "formula lui Heron",
+      "teorema lui Pitagora",
+      "teorema cosinusurilor"
+    ],
+    "corect": 0,
+    "explicatie": "$\\dfrac a{\\sin A}=\\dfrac b{\\sin B}$."
+  },
+  {
+    "id": "teorema-sinusurilor-si-cosinusurilor-10-15",
+    "tip": "simplu",
+    "intrebare": "$\\dfrac a{\\sin A}=$",
+    "variante": [
+      "$\\dfrac b{\\sin B}$",
+      "$\\dfrac{\\sin B}b$",
+      "$\\dfrac b{\\cos B}$",
+      "$\\dfrac b{\\sin A}$"
+    ],
+    "corect": 0,
+    "explicatie": "Toate rapoartele sunt egale cu $2R$."
+  },
+  {
+    "id": "teorema-sinusurilor-si-cosinusurilor-10-16",
+    "tip": "simplu",
+    "intrebare": "Triunghi cu $R=5$ și $A=30^\\circ$. Atunci $a=$",
+    "variante": [
+      "$2{,}5$",
+      "$5\\sqrt3$",
+      "$5$",
+      "$10$"
+    ],
+    "corect": 2,
+    "explicatie": "$a=2R\\sin A=10\\cdot\\dfrac12$."
+  },
+  {
+    "id": "teorema-sinusurilor-si-cosinusurilor-10-17",
+    "tip": "simplu",
+    "intrebare": "Triunghi cu $R=6$ și $A=90^\\circ$. Atunci $a=$",
+    "variante": [
+      "$6$",
+      "$12$",
+      "$3$",
+      "$36$"
+    ],
+    "corect": 1,
+    "explicatie": "$a=2R\\sin90^\\circ$."
+  }
+]

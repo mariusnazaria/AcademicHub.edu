@@ -1,0 +1,184 @@
+[
+  {
+    "id": "asemanare-si-thales-10-01",
+    "tip": "simplu",
+    "intrebare": "Dacă $MN\\parallel BC$ ($M\\in AB$, $N\\in AC$), ce proporție are loc?",
+    "variante": [
+      "$\\frac{AM}{MB}=\\frac{AN}{NC}$",
+      "$\\frac{AM}{MB}=\\frac{NC}{AN}$",
+      "$AM\\cdot AN=MB\\cdot NC$",
+      "$AM=AN$"
+    ],
+    "corect": 0,
+    "explicatie": "Teorema lui Thales: o paralelă la o latură taie celelalte două laturi în segmente proporționale, $\\frac{AM}{MB}=\\frac{AN}{NC}$."
+  },
+  {
+    "id": "asemanare-si-thales-10-02",
+    "tip": "simplu",
+    "intrebare": "Dacă $MN\\parallel BC$, atunci $\\frac{AM}{AB}=$",
+    "variante": [
+      "$\\frac{MB}{AB}$",
+      "$\\frac{BC}{MN}$",
+      "$\\frac{MN}{BC}$",
+      "$\\frac{AN}{NC}$"
+    ],
+    "corect": 2,
+    "explicatie": "Din $MN\\parallel BC$ rezultă $\\triangle AMN\\sim\\triangle ABC$, deci $\\frac{AM}{AB}=\\frac{MN}{BC}$."
+  },
+  {
+    "id": "asemanare-si-thales-10-03",
+    "tip": "simplu",
+    "intrebare": "$MN\\parallel BC$, $AM=3$, $MB=6$, $AN=2$. Cât este $NC$?",
+    "variante": [
+      "$6$",
+      "$4$",
+      "$1$",
+      "$9$"
+    ],
+    "corect": 1,
+    "explicatie": "Thales: $\\frac{AM}{MB}=\\frac{AN}{NC}$, adică $\\frac36=\\frac2{NC}$, deci $NC=4$."
+  },
+  {
+    "id": "asemanare-si-thales-10-04",
+    "tip": "simplu",
+    "intrebare": "Triunghiuri asemenea cu raportul $k$. Cum sunt perimetrele?",
+    "variante": [
+      "egale",
+      "în raportul $k^2$",
+      "în raportul $k^3$",
+      "în raportul $k$"
+    ],
+    "corect": 3,
+    "explicatie": "Perimetrul este o sumă de lungimi, iar fiecare lungime se înmulțește cu $k$, deci raportul este $k$."
+  },
+  {
+    "id": "asemanare-si-thales-10-05",
+    "tip": "simplu",
+    "intrebare": "Care este cazul de asemănare UU?",
+    "variante": [
+      "trei laturi egale",
+      "două unghiuri egale",
+      "un unghi egal",
+      "două laturi egale"
+    ],
+    "corect": 1,
+    "explicatie": "Cazul UU: dacă două unghiuri ale unui triunghi sunt egale cu două unghiuri ale altuia, și al treilea e egal (suma $180^\\circ$), triunghiurile sunt asemenea."
+  },
+  {
+    "id": "asemanare-si-thales-10-06",
+    "tip": "simplu",
+    "intrebare": "Linia mijlocie a triunghiului cu baza $14$ este:",
+    "variante": [
+      "$3{,}5$",
+      "$28$",
+      "$14$",
+      "$7$"
+    ],
+    "corect": 3,
+    "explicatie": "Linia mijlocie este jumătate din bază."
+  },
+  {
+    "id": "asemanare-si-thales-10-07",
+    "tip": "simplu",
+    "intrebare": "Linia mijlocie a triunghiului este $5$. Latura paralelă cu ea este:",
+    "variante": [
+      "$2{,}5$",
+      "$15$",
+      "$5$",
+      "$10$"
+    ],
+    "corect": 3,
+    "explicatie": "Latura este dublul liniei mijlocii."
+  },
+  {
+    "id": "asemanare-si-thales-10-08",
+    "tip": "simplu",
+    "intrebare": "$MN\\parallel BC$, $AM=4$, $MB=8$, $AN=3$. Atunci $NC=$",
+    "variante": [
+      "$6$",
+      "$7$",
+      "$4$",
+      "$1{,}5$"
+    ],
+    "corect": 0,
+    "explicatie": "$\\dfrac48=\\dfrac3{NC}$."
+  },
+  {
+    "id": "asemanare-si-thales-10-09",
+    "tip": "simplu",
+    "intrebare": "$MN\\parallel BC$, $AM=2$, $AB=6$, $BC=9$. Atunci $MN=$",
+    "variante": [
+      "$5$",
+      "$27$",
+      "$3$",
+      "$4{,}5$"
+    ],
+    "corect": 2,
+    "explicatie": "$\\dfrac26=\\dfrac{MN}9$."
+  },
+  {
+    "id": "asemanare-si-thales-10-10",
+    "tip": "simplu",
+    "intrebare": "Raportul de asemănare este $3$. Latura de $5$ din triunghiul mic devine:",
+    "variante": [
+      "$8$",
+      "$45$",
+      "$\\dfrac53$",
+      "$15$"
+    ],
+    "corect": 3,
+    "explicatie": "$5\\cdot3=15$."
+  },
+  {
+    "id": "asemanare-si-thales-10-11",
+    "tip": "simplu",
+    "intrebare": "Triunghiurile cu laturile $3,4,5$ și $9,12,15$ au raportul de asemănare:",
+    "variante": [
+      "$9$",
+      "$3$",
+      "$6$",
+      "$2$"
+    ],
+    "corect": 1,
+    "explicatie": "$\\dfrac93=\\dfrac{12}4=\\dfrac{15}5=3$."
+  },
+  {
+    "id": "asemanare-si-thales-10-12",
+    "tip": "simplu",
+    "intrebare": "Care este cazul de asemănare LLL?",
+    "variante": [
+      "perimetrele sunt egale",
+      "laturile sunt proporționale",
+      "unghiurile sunt $90^\\circ$",
+      "laturile sunt egale"
+    ],
+    "corect": 1,
+    "explicatie": "Cazul LLL de asemănare: dacă cele trei perechi de laturi corespunzătoare au același raport, triunghiurile sunt asemenea."
+  },
+  {
+    "id": "asemanare-si-thales-10-13",
+    "tip": "simplu",
+    "intrebare": "Ce este raportul de asemănare $k$?",
+    "variante": [
+      "suma laturilor",
+      "diferența unghiurilor",
+      "raportul laturilor corespunzătoare",
+      "raportul ariilor"
+    ],
+    "corect": 2,
+    "explicatie": "Raportul de asemănare $k$ este raportul dintre două laturi corespunzătoare ale triunghiurilor asemenea."
+  },
+  {
+    "id": "asemanare-si-thales-10-14",
+    "tip": "simplu",
+    "intrebare": "Raportul de asemănare este $3$. Latura de $4$ din triunghiul mic devine:",
+    "variante": [
+      "$7$",
+      "$36$",
+      "$\\dfrac43$",
+      "$12$"
+    ],
+    "corect": 3,
+    "explicatie": "$4\\cdot3=12$."
+  }
+]

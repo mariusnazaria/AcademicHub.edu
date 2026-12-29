@@ -1,0 +1,210 @@
+[
+  {
+    "id": "multimi-10-01",
+    "tip": "simplu",
+    "intrebare": "$A=\\{1,2,3\\}$, $B=\\{2,3,4\\}$. Atunci $A\\cap B=$",
+    "variante": [
+      "$\\{1,2,3,4\\}$",
+      "$\\{4\\}$",
+      "$\\{2,3\\}$",
+      "$\\{1\\}$"
+    ],
+    "corect": 2,
+    "explicatie": "Luăm elementele comune."
+  },
+  {
+    "id": "multimi-10-02",
+    "tip": "simplu",
+    "intrebare": "$A=\\{1,2,3\\}$, $B=\\{2,3,4\\}$. Atunci $A\\cup B=$",
+    "variante": [
+      "$\\{1\\}$",
+      "$\\{2,3\\}$",
+      "$\\{1,2,3,4\\}$",
+      "$\\{1,4\\}$"
+    ],
+    "corect": 2,
+    "explicatie": "Luăm toate elementele, o singură dată."
+  },
+  {
+    "id": "multimi-10-03",
+    "tip": "simplu",
+    "intrebare": "$A=\\{1,2,3\\}$, $B=\\{2,3,4\\}$. Atunci $A\\setminus B=$",
+    "variante": [
+      "$\\{1\\}$",
+      "$\\{1,4\\}$",
+      "$\\{2,3\\}$",
+      "$\\{4\\}$"
+    ],
+    "corect": 0,
+    "explicatie": "Luăm elementele din $A$ care nu sunt în $B$."
+  },
+  {
+    "id": "multimi-10-04",
+    "tip": "simplu",
+    "intrebare": "$A=\\{1,2,3\\}$, $B=\\{2,3,4\\}$. Atunci $B\\setminus A=$",
+    "variante": [
+      "$\\{4\\}$",
+      "$\\{2,3\\}$",
+      "$\\{1\\}$",
+      "$\\{1,4\\}$"
+    ],
+    "corect": 0,
+    "explicatie": "Luăm elementele din $B$ care nu sunt în $A$."
+  },
+  {
+    "id": "multimi-10-05",
+    "tip": "simplu",
+    "intrebare": "Elementele comune ale mulțimilor $A$ și $B$ formează:",
+    "variante": [
+      "$A\\times B$",
+      "$A\\cap B$",
+      "$A\\cup B$",
+      "$A\\setminus B$"
+    ],
+    "corect": 1,
+    "explicatie": "Semnul $\\cap$ înseamnă intersecție."
+  },
+  {
+    "id": "multimi-10-06",
+    "tip": "simplu",
+    "intrebare": "$x\\in A\\cup B$ înseamnă:",
+    "variante": [
+      "$x\\in A$ sau $x\\in B$",
+      "$x\\in A$ și $x\\in B$",
+      "$x\\notin A$ și $x\\notin B$",
+      "$x\\in A$ și $x\\notin B$"
+    ],
+    "corect": 0,
+    "explicatie": "Reuniunea înseamnă „sau”."
+  },
+  {
+    "id": "multimi-10-07",
+    "tip": "simplu",
+    "intrebare": "$x\\in A\\cap B$ înseamnă:",
+    "variante": [
+      "$x\\in A$ și $x\\notin B$",
+      "$x\\in A$ și $x\\in B$",
+      "$x\\notin A$ și $x\\in B$",
+      "$x\\in A$ sau $x\\in B$"
+    ],
+    "corect": 1,
+    "explicatie": "Intersecția înseamnă „și”."
+  },
+  {
+    "id": "multimi-10-08",
+    "tip": "simplu",
+    "intrebare": "$A\\cap\\varnothing=$",
+    "variante": [
+      "$\\varnothing$",
+      "$A$",
+      "$\\{0\\}$",
+      "$\\{A\\}$"
+    ],
+    "corect": 0,
+    "explicatie": "Mulțimea vidă nu are elemente."
+  },
+  {
+    "id": "multimi-10-09",
+    "tip": "simplu",
+    "intrebare": "$A\\cup\\varnothing=$",
+    "variante": [
+      "$\\varnothing$",
+      "$\\{\\varnothing\\}$",
+      "$\\{0\\}$",
+      "$A$"
+    ],
+    "corect": 3,
+    "explicatie": "Nu adăugăm niciun element."
+  },
+  {
+    "id": "multimi-10-10",
+    "tip": "simplu",
+    "intrebare": "O mulțime cu $n$ elemente are numărul de submulțimi egal cu:",
+    "variante": [
+      "$n!$",
+      "$2n$",
+      "$2^n$",
+      "$n^2$"
+    ],
+    "corect": 2,
+    "explicatie": "Fiecare element este ales sau nu."
+  },
+  {
+    "id": "multimi-10-11",
+    "tip": "simplu",
+    "intrebare": "Câte submulțimi are mulțimea $\\{a,b,c\\}$?",
+    "variante": [
+      "$8$",
+      "$3$",
+      "$9$",
+      "$6$"
+    ],
+    "corect": 0,
+    "explicatie": "$2^3=8$."
+  },
+  {
+    "id": "multimi-10-12",
+    "tip": "simplu",
+    "intrebare": "$\\operatorname{card}\\{2,4,6,8\\}=$",
+    "variante": [
+      "$4$",
+      "$20$",
+      "$2$",
+      "$8$"
+    ],
+    "corect": 0,
+    "explicatie": "Cardinalul este numărul de elemente."
+  },
+  {
+    "id": "multimi-10-13",
+    "tip": "simplu",
+    "intrebare": "$\\operatorname{card}A=3$, $\\operatorname{card}B=5$. Atunci $\\operatorname{card}(A\\times B)=$",
+    "variante": [
+      "$2$",
+      "$15$",
+      "$8$",
+      "$125$"
+    ],
+    "corect": 1,
+    "explicatie": "$3\\cdot5=15$."
+  },
+  {
+    "id": "multimi-10-14",
+    "tip": "simplu",
+    "intrebare": "Care mulțime este submulțime a lui $\\{1,2,3\\}$?",
+    "variante": [
+      "$\\{1,4\\}$",
+      "$\\{1,3\\}$",
+      "$\\{1,2,3,4\\}$",
+      "$\\{0\\}$"
+    ],
+    "corect": 1,
+    "explicatie": "Toate elementele ei sunt în $\\{1,2,3\\}$."
+  },
+  {
+    "id": "multimi-10-15",
+    "tip": "simplu",
+    "intrebare": "$(1;5)\\cap(3;8)=$",
+    "variante": [
+      "$(1;3)$",
+      "$(3;5)$",
+      "$(5;8)$",
+      "$(1;8)$"
+    ],
+    "corect": 1,
+    "explicatie": "Luăm partea comună."
+  },
+  {
+    "id": "multimi-10-16",
+    "tip": "simplu",
+    "intrebare": "$(1;5)\\cup(3;8)=$",
+    "variante": [
+      "$(1;3)$",
+      "$(3;5)$",
+      "$(5;8)$",
+      "$(1;8)$"
+    ],
+    "corect": 3,
+    "explicatie": "Luăm tot ce acoperă cele două intervale."
+  }
+]

@@ -1,0 +1,259 @@
+[
+  {
+    "id": "paritate-si-periodicitate-10-01",
+    "tip": "simplu",
+    "intrebare": "Funcția $f$ este pară dacă:",
+    "variante": [
+      "$f(-x)=f(x)$",
+      "$f(-x)=-f(x)$",
+      "$f(x)=0$",
+      "$f(x)=x$"
+    ],
+    "corect": 0,
+    "explicatie": "Definiția funcției pare: $f(-x)=f(x)$ pentru orice $x$ din domeniu (graficul e simetric față de $Oy$)."
+  },
+  {
+    "id": "paritate-si-periodicitate-10-02",
+    "tip": "simplu",
+    "intrebare": "Funcția $f$ este impară dacă:",
+    "variante": [
+      "$f(-x)=f(x)$",
+      "$f(x)=0$",
+      "$f(-x)=-f(x)$",
+      "$f(x)=-x$"
+    ],
+    "corect": 2,
+    "explicatie": "Definiția funcției impare: $f(-x)=-f(x)$ pentru orice $x$ din domeniu."
+  },
+  {
+    "id": "paritate-si-periodicitate-10-03",
+    "tip": "simplu",
+    "intrebare": "Funcția $f(x)=x^2$ este:",
+    "variante": [
+      "nici pară, nici impară",
+      "impară",
+      "pară",
+      "constantă"
+    ],
+    "corect": 2,
+    "explicatie": "$f(-x)=(-x)^2=x^2=f(x)$, deci funcția este pară."
+  },
+  {
+    "id": "paritate-si-periodicitate-10-04",
+    "tip": "simplu",
+    "intrebare": "Funcția $f(x)=x^3$ este:",
+    "variante": [
+      "pară",
+      "impară",
+      "constantă",
+      "nici pară, nici impară"
+    ],
+    "corect": 1,
+    "explicatie": "$f(-x)=(-x)^3=-x^3=-f(x)$, deci funcția este impară."
+  },
+  {
+    "id": "paritate-si-periodicitate-10-05",
+    "tip": "simplu",
+    "intrebare": "Funcția $f(x)=x^4+1$ este:",
+    "variante": [
+      "constantă",
+      "nici pară, nici impară",
+      "impară",
+      "pară"
+    ],
+    "corect": 3,
+    "explicatie": "$f(-x)=(-x)^4+1=x^4+1=f(x)$, deci funcția este pară."
+  },
+  {
+    "id": "paritate-si-periodicitate-10-06",
+    "tip": "simplu",
+    "intrebare": "Funcția $f(x)=x+1$ este:",
+    "variante": [
+      "nici pară, nici impară",
+      "constantă",
+      "impară",
+      "pară"
+    ],
+    "corect": 0,
+    "explicatie": "$f(-x)=-x+1$ nu este nici $f(x)=x+1$, nici $-f(x)=-x-1$, deci nu e nici pară, nici impară."
+  },
+  {
+    "id": "paritate-si-periodicitate-10-07",
+    "tip": "simplu",
+    "intrebare": "Funcția $f(x)=x^3+x$ este:",
+    "variante": [
+      "impară",
+      "pară",
+      "constantă",
+      "nici pară, nici impară"
+    ],
+    "corect": 0,
+    "explicatie": "$f(-x)=-x^3-x=-(x^3+x)=-f(x)$, deci funcția este impară."
+  },
+  {
+    "id": "paritate-si-periodicitate-10-08",
+    "tip": "simplu",
+    "intrebare": "Funcția $f(x)=x^2+x$ este:",
+    "variante": [
+      "constantă",
+      "nici pară, nici impară",
+      "pară",
+      "impară"
+    ],
+    "corect": 1,
+    "explicatie": "$f(-x)=x^2-x$ nu este nici $x^2+x$, nici $-x^2-x$, deci nu e nici pară, nici impară."
+  },
+  {
+    "id": "paritate-si-periodicitate-10-09",
+    "tip": "simplu",
+    "intrebare": "Funcția $\\sin x$ este:",
+    "variante": [
+      "impară",
+      "pară",
+      "nici pară, nici impară",
+      "constantă"
+    ],
+    "corect": 0,
+    "explicatie": "Sinusul este impar: $\\sin(-x)=-\\sin x$."
+  },
+  {
+    "id": "paritate-si-periodicitate-10-10",
+    "tip": "simplu",
+    "intrebare": "Funcția $\\cos x$ este:",
+    "variante": [
+      "pară",
+      "nici pară, nici impară",
+      "constantă",
+      "impară"
+    ],
+    "corect": 0,
+    "explicatie": "Cosinusul este par: $\\cos(-x)=\\cos x$."
+  },
+  {
+    "id": "paritate-si-periodicitate-10-11",
+    "tip": "simplu",
+    "intrebare": "Funcția $|x|$ este:",
+    "variante": [
+      "constantă",
+      "nici pară, nici impară",
+      "pară",
+      "impară"
+    ],
+    "corect": 2,
+    "explicatie": "$|-x|=|x|$, deci funcția modul este pară."
+  },
+  {
+    "id": "paritate-si-periodicitate-10-12",
+    "tip": "simplu",
+    "intrebare": "Graficul unei funcții pare este simetric față de:",
+    "variante": [
+      "origine",
+      "dreapta $y=x$",
+      "axa $Oy$",
+      "axa $Ox$"
+    ],
+    "corect": 2,
+    "explicatie": "Funcțiile pare au graficul simetric față de axa $Oy$, pentru că $f(-x)=f(x)$."
+  },
+  {
+    "id": "paritate-si-periodicitate-10-13",
+    "tip": "simplu",
+    "intrebare": "Graficul unei funcții impare este simetric față de:",
+    "variante": [
+      "origine",
+      "axa $Oy$",
+      "dreapta $y=x$",
+      "axa $Ox$"
+    ],
+    "corect": 0,
+    "explicatie": "Funcțiile impare au graficul simetric față de origine, pentru că $f(-x)=-f(x)$."
+  },
+  {
+    "id": "paritate-si-periodicitate-10-14",
+    "tip": "simplu",
+    "intrebare": "Funcția $f(x)=x^2+3$ este:",
+    "variante": [
+      "pară",
+      "impară",
+      "nici pară, nici impară"
+    ],
+    "corect": 0,
+    "explicatie": "$(-x)^2+3=x^2+3$."
+  },
+  {
+    "id": "paritate-si-periodicitate-10-15",
+    "tip": "simplu",
+    "intrebare": "Funcția $f(x)=x^5$ este:",
+    "variante": [
+      "impară",
+      "pară",
+      "nici pară, nici impară"
+    ],
+    "corect": 0,
+    "explicatie": "$(-x)^5=-x^5$."
+  },
+  {
+    "id": "paritate-si-periodicitate-10-16",
+    "tip": "simplu",
+    "intrebare": "Funcția $f(x)=x^4-x^2$ este:",
+    "variante": [
+      "impară",
+      "nici pară, nici impară",
+      "pară"
+    ],
+    "corect": 2,
+    "explicatie": "Are doar puteri pare ale lui $x$."
+  },
+  {
+    "id": "paritate-si-periodicitate-10-17",
+    "tip": "simplu",
+    "intrebare": "$f$ este pară și $f(3)=7$. Atunci $f(-3)=$",
+    "variante": [
+      "$-7$",
+      "$7$",
+      "$3$",
+      "$-3$"
+    ],
+    "corect": 1,
+    "explicatie": "$f(-x)=f(x)$."
+  },
+  {
+    "id": "paritate-si-periodicitate-10-18",
+    "tip": "simplu",
+    "intrebare": "$f$ este impară și $f(2)=5$. Atunci $f(-2)=$",
+    "variante": [
+      "$5$",
+      "$2$",
+      "$-2$",
+      "$-5$"
+    ],
+    "corect": 3,
+    "explicatie": "$f(-x)=-f(x)$."
+  },
+  {
+    "id": "paritate-si-periodicitate-10-19",
+    "tip": "simplu",
+    "intrebare": "$T\\neq0$ este perioadă a funcției $f$ dacă:",
+    "variante": [
+      "$f(x+T)=f(x)$",
+      "$f(Tx)=f(x)$",
+      "$f(x+T)=f(x)+T$",
+      "$f(x+T)=T$"
+    ],
+    "corect": 0,
+    "explicatie": "Valorile se repetă după $T$."
+  },
+  {
+    "id": "paritate-si-periodicitate-10-20",
+    "tip": "simplu",
+    "intrebare": "$f$ are perioada $4$ și $f(1)=6$. Atunci $f(5)=$",
+    "variante": [
+      "$10$",
+      "$5$",
+      "$30$",
+      "$6$"
+    ],
+    "corect": 3,
+    "explicatie": "$f(1+4)=f(1)$."
+  }
+]

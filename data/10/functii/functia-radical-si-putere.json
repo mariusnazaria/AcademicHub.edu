@@ -1,0 +1,172 @@
+[
+  {
+    "id": "functia-radical-si-putere-10-01",
+    "tip": "simplu",
+    "intrebare": "Funcția din figură este:",
+    "variante": [
+      "$f(x)=\\sqrt x$",
+      "$f(x)=\\dfrac1x$",
+      "$f(x)=x^2$",
+      "$f(x)=x$"
+    ],
+    "corect": 0,
+    "imagine": "data/imagini/g10-r.svg",
+    "explicatie": "Trece prin $(0;0)$, $(1;1)$ și $(4;2)$."
+  },
+  {
+    "id": "functia-radical-si-putere-10-02",
+    "tip": "simplu",
+    "intrebare": "Domeniul funcției din figură este:",
+    "variante": [
+      "$(-\\infty;0]$",
+      "$\\mathbb R$",
+      "$[0;+\\infty)$",
+      "$(0;+\\infty)$"
+    ],
+    "corect": 2,
+    "imagine": "data/imagini/g10-r.svg",
+    "explicatie": "Graficul începe din $x=0$."
+  },
+  {
+    "id": "functia-radical-si-putere-10-03",
+    "tip": "simplu",
+    "intrebare": "Funcția din figură este:",
+    "variante": [
+      "constantă",
+      "descrescătoare",
+      "crescătoare"
+    ],
+    "corect": 2,
+    "imagine": "data/imagini/g10-r.svg",
+    "explicatie": "Graficul urcă."
+  },
+  {
+    "id": "functia-radical-si-putere-10-04",
+    "tip": "simplu",
+    "intrebare": "Funcția din figură este:",
+    "variante": [
+      "$f(x)=-x^3$",
+      "$f(x)=\\sqrt x$",
+      "$f(x)=x^3$",
+      "$f(x)=x^2$"
+    ],
+    "corect": 2,
+    "imagine": "data/imagini/g10-c.svg",
+    "explicatie": "Trece prin $(-1;-1)$, $(0;0)$ și $(1;1)$."
+  },
+  {
+    "id": "functia-radical-si-putere-10-05",
+    "tip": "simplu",
+    "intrebare": "Dacă $f(x)=\\sqrt x$, atunci $f(25)=$",
+    "variante": [
+      "$5$",
+      "$12{,}5$",
+      "$625$",
+      "$\\pm5$"
+    ],
+    "corect": 0,
+    "explicatie": "$5^2=25$."
+  },
+  {
+    "id": "functia-radical-si-putere-10-06",
+    "tip": "simplu",
+    "intrebare": "Dacă $f(x)=\\sqrt[3]x$, atunci $f(-27)=$",
+    "variante": [
+      "$3$",
+      "$-9$",
+      "nu există",
+      "$-3$"
+    ],
+    "corect": 3,
+    "explicatie": "$(-3)^3=-27$."
+  },
+  {
+    "id": "functia-radical-si-putere-10-07",
+    "tip": "simplu",
+    "intrebare": "Dacă $f(x)=x^4$, atunci $f(-2)=$",
+    "variante": [
+      "$-16$",
+      "$-8$",
+      "$8$",
+      "$16$"
+    ],
+    "corect": 3,
+    "explicatie": "La putere pară minusul dispare."
+  },
+  {
+    "id": "functia-radical-si-putere-10-08",
+    "tip": "simplu",
+    "intrebare": "Dacă $f(x)=x^5$, atunci $f(-1)=$",
+    "variante": [
+      "$-5$",
+      "$5$",
+      "$-1$",
+      "$1$"
+    ],
+    "corect": 2,
+    "explicatie": "La putere impară minusul rămâne."
+  },
+  {
+    "id": "functia-radical-si-putere-10-09",
+    "tip": "simplu",
+    "intrebare": "Dacă $f(x)=x^{-1}$, atunci $f(4)=$",
+    "variante": [
+      "$4$",
+      "$-4$",
+      "$-\\dfrac14$",
+      "$\\dfrac14$"
+    ],
+    "corect": 3,
+    "explicatie": "$x^{-1}=\\dfrac1x$."
+  },
+  {
+    "id": "functia-radical-si-putere-10-10",
+    "tip": "simplu",
+    "intrebare": "Domeniul funcției $f(x)=\\sqrt[4]x$ este:",
+    "variante": [
+      "$[0;+\\infty)$",
+      "$[4;+\\infty)$",
+      "$(0;+\\infty)$",
+      "$\\mathbb R$"
+    ],
+    "corect": 0,
+    "explicatie": "Radical de ordin par."
+  },
+  {
+    "id": "functia-radical-si-putere-10-11",
+    "tip": "simplu",
+    "intrebare": "Domeniul funcției $f(x)=\\sqrt[5]x$ este:",
+    "variante": [
+      "$[0;+\\infty)$",
+      "$[5;+\\infty)$",
+      "$(0;+\\infty)$",
+      "$\\mathbb R$"
+    ],
+    "corect": 3,
+    "explicatie": "Radical de ordin impar."
+  },
+  {
+    "id": "functia-radical-si-putere-10-12",
+    "tip": "simplu",
+    "intrebare": "Funcția $f(x)=x^6$ este:",
+    "variante": [
+      "nici pară, nici impară",
+      "impară",
+      "pară"
+    ],
+    "corect": 2,
+    "explicatie": "$(-x)^6=x^6$."
+  },
+  {
+    "id": "functia-radical-si-putere-10-13",
+    "tip": "simplu",
+    "intrebare": "Funcția $f(x)=x^7$ este:",
+    "variante": [
+      "impară",
+      "pară",
+      "nici pară, nici impară"
+    ],
+    "corect": 0,
+    "explicatie": "$(-x)^7=-x^7$."
+  }
+]

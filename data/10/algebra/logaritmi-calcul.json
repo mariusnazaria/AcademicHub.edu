@@ -1,0 +1,262 @@
+[
+  {
+    "id": "logaritmi-calcul-10-01",
+    "tip": "simplu",
+    "intrebare": "Ce înseamnă $\\log_ab=x$?",
+    "variante": [
+      "$a^x=b$",
+      "$b^x=a$",
+      "$a\\cdot x=b$",
+      "$x^a=b$"
+    ],
+    "corect": 0,
+    "explicatie": "Definiția logaritmului: $\\log_ab=x$ înseamnă că $a^x=b$."
+  },
+  {
+    "id": "logaritmi-calcul-10-02",
+    "tip": "simplu",
+    "intrebare": "Cât este $\\log_28$?",
+    "variante": [
+      "$3$",
+      "$4$",
+      "$2$",
+      "$16$"
+    ],
+    "corect": 0,
+    "explicatie": "$2^3=8$, deci $\\log_28=3$."
+  },
+  {
+    "id": "logaritmi-calcul-10-03",
+    "tip": "simplu",
+    "intrebare": "Cât este $\\log_39$?",
+    "variante": [
+      "$2$",
+      "$27$",
+      "$3$",
+      "$6$"
+    ],
+    "corect": 0,
+    "explicatie": "$3^2=9$, deci $\\log_39=2$."
+  },
+  {
+    "id": "logaritmi-calcul-10-04",
+    "tip": "simplu",
+    "intrebare": "Cât este $\\log_51$?",
+    "variante": [
+      "$5$",
+      "$-1$",
+      "$0$",
+      "$1$"
+    ],
+    "corect": 2,
+    "explicatie": "$5^0=1$, deci $\\log_51=0$."
+  },
+  {
+    "id": "logaritmi-calcul-10-05",
+    "tip": "simplu",
+    "intrebare": "Cât este $\\log_aa$?",
+    "variante": [
+      "$a$",
+      "$1$",
+      "$0$",
+      "$a^2$"
+    ],
+    "corect": 1,
+    "explicatie": "$a^1=a$, deci $\\log_aa=1$."
+  },
+  {
+    "id": "logaritmi-calcul-10-06",
+    "tip": "simplu",
+    "intrebare": "Cât este $\\lg1000$?",
+    "variante": [
+      "$2$",
+      "$3$",
+      "$1000$",
+      "$10$"
+    ],
+    "corect": 1,
+    "explicatie": "$\\lg$ are baza 10 și $10^3=1000$, deci $\\lg1000=3$."
+  },
+  {
+    "id": "logaritmi-calcul-10-07",
+    "tip": "simplu",
+    "intrebare": "Cât este $\\log_2\\frac12$?",
+    "variante": [
+      "$-2$",
+      "$-1$",
+      "$\\frac12$",
+      "$1$"
+    ],
+    "corect": 1,
+    "explicatie": "$\\frac12=2^{-1}$, deci $\\log_2\\frac12=-1$."
+  },
+  {
+    "id": "logaritmi-calcul-10-08",
+    "tip": "simplu",
+    "intrebare": "Cât este $\\log_2\\frac18$?",
+    "variante": [
+      "$3$",
+      "$-8$",
+      "$\\frac18$",
+      "$-3$"
+    ],
+    "corect": 3,
+    "explicatie": "$\\frac18=2^{-3}$, deci $\\log_2\\frac18=-3$."
+  },
+  {
+    "id": "logaritmi-calcul-10-09",
+    "tip": "simplu",
+    "intrebare": "Cât este $\\log_42$?",
+    "variante": [
+      "$8$",
+      "$2$",
+      "$\\frac12$",
+      "$-\\frac12$"
+    ],
+    "corect": 2,
+    "explicatie": "$4^{\\frac12}=2$ (radicalul lui $4$), deci $\\log_42=\\frac12$."
+  },
+  {
+    "id": "logaritmi-calcul-10-10",
+    "tip": "simplu",
+    "intrebare": "Cât este $\\log_93$?",
+    "variante": [
+      "$3$",
+      "$2$",
+      "$\\frac12$",
+      "$27$"
+    ],
+    "corect": 2,
+    "explicatie": "$9^{\\frac12}=3$, deci $\\log_93=\\frac12$."
+  },
+  {
+    "id": "logaritmi-calcul-10-11",
+    "tip": "simplu",
+    "intrebare": "Cât este $\\log_24+\\log_28$?",
+    "variante": [
+      "$12$",
+      "$32$",
+      "$5$",
+      "$6$"
+    ],
+    "corect": 2,
+    "explicatie": "Suma devine logaritm de produs: $\\log_2(4\\cdot8)=\\log_232=5$."
+  },
+  {
+    "id": "logaritmi-calcul-10-12",
+    "tip": "simplu",
+    "intrebare": "Cât este $\\log_318-\\log_32$?",
+    "variante": [
+      "$16$",
+      "$9$",
+      "$2$",
+      "$3$"
+    ],
+    "corect": 2,
+    "explicatie": "Diferența devine logaritm de cât: $\\log_3\\frac{18}{2}=\\log_39=2$."
+  },
+  {
+    "id": "logaritmi-calcul-10-13",
+    "tip": "simplu",
+    "intrebare": "Cât este $2^{\\log_27}$?",
+    "variante": [
+      "$14$",
+      "$7$",
+      "$2$",
+      "$49$"
+    ],
+    "corect": 1,
+    "explicatie": "Identitatea $a^{\\log_ab}=b$ dă $2^{\\log_27}=7$."
+  },
+  {
+    "id": "logaritmi-calcul-10-14",
+    "tip": "simplu",
+    "intrebare": "Care este condiția de existență pentru $\\log_ab$?",
+    "variante": [
+      "$a\\neq0$, $b\\neq0$",
+      "$a>0$, $a\\neq1$, $b>0$",
+      "$a>1$, $b<0$",
+      "$a>0$, $b\\geq0$"
+    ],
+    "corect": 1,
+    "explicatie": "Baza trebuie să fie pozitivă și diferită de 1, iar argumentul strict pozitiv."
+  },
+  {
+    "id": "logaritmi-calcul-10-15",
+    "tip": "simplu",
+    "intrebare": "Pentru ce $x$ există $\\lg x$?",
+    "variante": [
+      "$x>0$",
+      "$x\\neq0$",
+      "$x<0$",
+      "$x\\geq0$"
+    ],
+    "corect": 0,
+    "explicatie": "Argumentul logaritmului trebuie să fie strict pozitiv, deci $x>0$."
+  },
+  {
+    "id": "logaritmi-calcul-10-16",
+    "tip": "simplu",
+    "intrebare": "$\\log_525=$",
+    "variante": [
+      "$20$",
+      "$5$",
+      "$2$",
+      "$\\dfrac12$"
+    ],
+    "corect": 2,
+    "explicatie": "$5^2=25$."
+  },
+  {
+    "id": "logaritmi-calcul-10-17",
+    "tip": "simplu",
+    "intrebare": "$\\log_381=$",
+    "variante": [
+      "$3$",
+      "$27$",
+      "$9$",
+      "$4$"
+    ],
+    "corect": 3,
+    "explicatie": "$3^4=81$."
+  },
+  {
+    "id": "logaritmi-calcul-10-18",
+    "tip": "simplu",
+    "intrebare": "$\\lg100=$",
+    "variante": [
+      "$50$",
+      "$10$",
+      "$1$",
+      "$2$"
+    ],
+    "corect": 3,
+    "explicatie": "$10^2=100$."
+  },
+  {
+    "id": "logaritmi-calcul-10-19",
+    "tip": "simplu",
+    "intrebare": "$\\lg0{,}1=$",
+    "variante": [
+      "$1$",
+      "$0$",
+      "$-10$",
+      "$-1$"
+    ],
+    "corect": 3,
+    "explicatie": "$10^{-1}=0{,}1$."
+  },
+  {
+    "id": "logaritmi-calcul-10-20",
+    "tip": "simplu",
+    "intrebare": "$5^{\\log_53}=$",
+    "variante": [
+      "$15$",
+      "$3$",
+      "$5$",
+      "$8$"
+    ],
+    "corect": 1,
+    "explicatie": "$a^{\\log_ab}=b$."
+  }
+]

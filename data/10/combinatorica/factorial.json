@@ -1,0 +1,262 @@
+[
+  {
+    "id": "factorial-10-01",
+    "tip": "simplu",
+    "intrebare": "Cât este $n!$?",
+    "variante": [
+      "$n\\cdot2$",
+      "$n+(n-1)$",
+      "$n\\cdot n$",
+      "$1\\cdot2\\cdot3\\cdots n$"
+    ],
+    "corect": 3,
+    "explicatie": "Prin definiție, $n!=1\\cdot2\\cdot3\\cdots n$, produsul numerelor naturale de la $1$ la $n$."
+  },
+  {
+    "id": "factorial-10-02",
+    "tip": "simplu",
+    "intrebare": "Cât este $0!$?",
+    "variante": [
+      "nu există",
+      "$-1$",
+      "$1$",
+      "$0$"
+    ],
+    "corect": 2,
+    "explicatie": "Prin convenție $0!=1$. Astfel formulele cu factoriale funcționează și pentru $C_n^n$ sau $C_n^0$."
+  },
+  {
+    "id": "factorial-10-03",
+    "tip": "simplu",
+    "intrebare": "Cât este $3!$?",
+    "variante": [
+      "$6$",
+      "$12$",
+      "$9$",
+      "$3$"
+    ],
+    "corect": 0,
+    "explicatie": "$3!=1\\cdot2\\cdot3=6$."
+  },
+  {
+    "id": "factorial-10-04",
+    "tip": "simplu",
+    "intrebare": "Cât este $4!$?",
+    "variante": [
+      "$24$",
+      "$12$",
+      "$16$",
+      "$10$"
+    ],
+    "corect": 0,
+    "explicatie": "$4!=1\\cdot2\\cdot3\\cdot4=24$."
+  },
+  {
+    "id": "factorial-10-05",
+    "tip": "simplu",
+    "intrebare": "Cât este $5!$?",
+    "variante": [
+      "$120$",
+      "$60$",
+      "$25$",
+      "$100$"
+    ],
+    "corect": 0,
+    "explicatie": "$5!=1\\cdot2\\cdot3\\cdot4\\cdot5=120$."
+  },
+  {
+    "id": "factorial-10-06",
+    "tip": "simplu",
+    "intrebare": "Cât este $6!$?",
+    "variante": [
+      "$120$",
+      "$720$",
+      "$36$",
+      "$360$"
+    ],
+    "corect": 1,
+    "explicatie": "$6!=5!\\cdot6=120\\cdot6=720$."
+  },
+  {
+    "id": "factorial-10-07",
+    "tip": "simplu",
+    "intrebare": "Cât este $\\frac{7!}{5!}$?",
+    "variante": [
+      "$2$",
+      "$42$",
+      "$14$",
+      "$7$"
+    ],
+    "corect": 1,
+    "explicatie": "$\\frac{7!}{5!}=\\frac{5!\\cdot6\\cdot7}{5!}=6\\cdot7=42$ (simplificăm $5!$)."
+  },
+  {
+    "id": "factorial-10-08",
+    "tip": "simplu",
+    "intrebare": "Cât este $\\frac{(n+1)!}{n!}$?",
+    "variante": [
+      "$(n+1)!$",
+      "$n+1$",
+      "$n$",
+      "$1$"
+    ],
+    "corect": 1,
+    "explicatie": "$(n+1)!=(n+1)\\cdot n!$, deci prin simplificare cu $n!$ rămâne $n+1$."
+  },
+  {
+    "id": "factorial-10-09",
+    "tip": "simplu",
+    "intrebare": "Cât este $(n+1)!$?",
+    "variante": [
+      "$n!+1$",
+      "$(n!)^2$",
+      "$n\\cdot(n+1)$",
+      "$(n+1)\\cdot n!$"
+    ],
+    "corect": 3,
+    "explicatie": "Factorialul lui $n+1$ are un factor în plus față de $n!$, anume $n+1$: $(n+1)!=(n+1)\\cdot n!$."
+  },
+  {
+    "id": "factorial-10-10",
+    "tip": "simplu",
+    "intrebare": "Câte permutări au $n$ elemente?",
+    "variante": [
+      "$2n$",
+      "$n$",
+      "$n^2$",
+      "$n!$"
+    ],
+    "corect": 3,
+    "explicatie": "Permutările a $n$ elemente sunt toate ordonările lor: $n$ alegeri pentru primul loc, $n-1$ pentru al doilea etc., deci $n!$."
+  },
+  {
+    "id": "factorial-10-11",
+    "tip": "simplu",
+    "intrebare": "Când folosim aranjamentele?",
+    "variante": [
+      "când ordinea elementelor contează",
+      "când ordinea nu contează",
+      "când alegem toate elementele",
+      "niciodată"
+    ],
+    "corect": 0,
+    "explicatie": "Aranjamentele $A_n^k$ numără submulțimile ordonate: $\\{a,b\\}$ și $\\{b,a\\}$ sunt diferite, deci ordinea contează."
+  },
+  {
+    "id": "factorial-10-12",
+    "tip": "simplu",
+    "intrebare": "Când folosim combinările?",
+    "variante": [
+      "niciodată",
+      "când repetăm elemente",
+      "când ordinea elementelor nu contează",
+      "când ordinea contează"
+    ],
+    "corect": 2,
+    "explicatie": "Combinările $C_n^k$ numără submulțimile fără ordine: $\\{a,b\\}$ și $\\{b,a\\}$ sunt aceeași alegere."
+  },
+  {
+    "id": "factorial-10-13",
+    "tip": "simplu",
+    "intrebare": "Cât este $A_n^k$?",
+    "variante": [
+      "$n^k$",
+      "$\\frac{n!}{(n-k)!}$",
+      "$\\frac{n!}{k!}$",
+      "$\\frac{n!}{k!(n-k)!}$"
+    ],
+    "corect": 1,
+    "explicatie": "Formula este $A_n^k=\\frac{n!}{(n-k)!}=n(n-1)\\cdots(n-k+1)$, produs de $k$ factori."
+  },
+  {
+    "id": "factorial-10-14",
+    "tip": "simplu",
+    "intrebare": "Cât este $C_n^k$?",
+    "variante": [
+      "$\\frac{n!}{(n-k)!}$",
+      "$\\frac{n!}{k!(n-k)!}$",
+      "$\\frac{k!}{n!}$",
+      "$\\frac{n!}{k!}$"
+    ],
+    "corect": 1,
+    "explicatie": "Formula este $C_n^k=\\frac{n!}{k!(n-k)!}$. Se împarte $A_n^k$ la $k!$, pentru că ordinea nu mai contează."
+  },
+  {
+    "id": "factorial-10-15",
+    "tip": "simplu",
+    "intrebare": "Cât este $C_n^k$ în funcție de $C_n^{n-k}$?",
+    "variante": [
+      "sunt egale",
+      "nu au legătură",
+      "$C_n^k=2C_n^{n-k}$",
+      "sunt opuse"
+    ],
+    "corect": 0,
+    "explicatie": "$C_n^k=C_n^{n-k}$: alegând $k$ elemente, le alegem de fapt și pe cele $n-k$ rămase."
+  },
+  {
+    "id": "factorial-10-16",
+    "tip": "simplu",
+    "intrebare": "Cât este $C_n^1$?",
+    "variante": [
+      "$1$",
+      "$n$",
+      "$0$",
+      "$n!$"
+    ],
+    "corect": 1,
+    "explicatie": "$C_n^1=\\frac{n!}{1!\\,(n-1)!}=n$: există $n$ moduri de a alege un element."
+  },
+  {
+    "id": "factorial-10-17",
+    "tip": "simplu",
+    "intrebare": "$C_n^0=$",
+    "variante": [
+      "$1$",
+      "$n!$",
+      "$n$",
+      "$0$"
+    ],
+    "corect": 0,
+    "explicatie": "Există un singur mod de a nu alege nimic."
+  },
+  {
+    "id": "factorial-10-18",
+    "tip": "simplu",
+    "intrebare": "$C_n^n=$",
+    "variante": [
+      "$0$",
+      "$1$",
+      "$n!$",
+      "$n$"
+    ],
+    "corect": 1,
+    "explicatie": "Există un singur mod de a le alege pe toate."
+  },
+  {
+    "id": "factorial-10-19",
+    "tip": "simplu",
+    "intrebare": "$\\dfrac{8!}{7!}=$",
+    "variante": [
+      "$8$",
+      "$56$",
+      "$7$",
+      "$1$"
+    ],
+    "corect": 0,
+    "explicatie": "$8!=8\\cdot7!$."
+  },
+  {
+    "id": "factorial-10-20",
+    "tip": "simplu",
+    "intrebare": "$\\dfrac{10!}{8!}=$",
+    "variante": [
+      "$90$",
+      "$10$",
+      "$2$",
+      "$80$"
+    ],
+    "corect": 0,
+    "explicatie": "$10!=10\\cdot9\\cdot8!$."
+  }
+]

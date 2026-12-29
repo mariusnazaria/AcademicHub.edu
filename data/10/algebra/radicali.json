@@ -1,0 +1,262 @@
+[
+  {
+    "id": "radicali-10-01",
+    "tip": "simplu",
+    "intrebare": "Cât este $\\sqrt{9}$?",
+    "variante": [
+      "$9$",
+      "$81$",
+      "$3$",
+      "$4{,}5$"
+    ],
+    "corect": 2,
+    "explicatie": "$3^2=9$, deci $\\sqrt{9}=3$."
+  },
+  {
+    "id": "radicali-10-02",
+    "tip": "simplu",
+    "intrebare": "Cât este $(\\sqrt{5})^2$?",
+    "variante": [
+      "$10$",
+      "$25$",
+      "$5$",
+      "$\\sqrt{10}$"
+    ],
+    "corect": 2,
+    "explicatie": "Radicalul și pătratul se anulează: $(\\sqrt{5})^2=5$."
+  },
+  {
+    "id": "radicali-10-03",
+    "tip": "simplu",
+    "intrebare": "Cât este $\\sqrt{50}$?",
+    "variante": [
+      "$2\\sqrt{5}$",
+      "$5\\sqrt{2}$",
+      "$25\\sqrt{2}$",
+      "$10\\sqrt{5}$"
+    ],
+    "corect": 1,
+    "explicatie": "$\\sqrt{50}=\\sqrt{25\\cdot2}=5\\sqrt2$."
+  },
+  {
+    "id": "radicali-10-04",
+    "tip": "simplu",
+    "intrebare": "Cât este $\\sqrt[3]{8}$?",
+    "variante": [
+      "$4$",
+      "$3$",
+      "$2$",
+      "$\\frac83$"
+    ],
+    "corect": 2,
+    "explicatie": "$2^3=8$, deci radicalul de ordinul $3$ din $8$ este $2$."
+  },
+  {
+    "id": "radicali-10-05",
+    "tip": "simplu",
+    "intrebare": "Cât este $\\sqrt{x^2}$?",
+    "variante": [
+      "$-x$",
+      "$x^2$",
+      "$x$",
+      "$|x|$"
+    ],
+    "corect": 3,
+    "explicatie": "Radicalul unui pătrat este modulul bazei, pentru că rezultatul nu poate fi negativ: $|x|$."
+  },
+  {
+    "id": "radicali-10-06",
+    "tip": "simplu",
+    "intrebare": "$\\sqrt{18}=$",
+    "variante": [
+      "$9\\sqrt2$",
+      "$6\\sqrt3$",
+      "$2\\sqrt3$",
+      "$3\\sqrt2$"
+    ],
+    "corect": 3,
+    "explicatie": "$\\sqrt{18}=\\sqrt{9\\cdot2}=3\\sqrt2$."
+  },
+  {
+    "id": "radicali-10-07",
+    "tip": "simplu",
+    "intrebare": "Cu ce amplificăm $\\dfrac1{\\sqrt5-2}$ ca să raționalizăm numitorul?",
+    "variante": [
+      "$\\sqrt5$",
+      "$\\sqrt5-2$",
+      "$2$",
+      "$\\sqrt5+2$"
+    ],
+    "corect": 3,
+    "explicatie": "Folosim conjugata: $(\\sqrt5-2)(\\sqrt5+2)=5-4=1$."
+  },
+  {
+    "id": "radicali-10-08",
+    "tip": "simplu",
+    "intrebare": "$\\sqrt{144}=$",
+    "variante": [
+      "$14$",
+      "$11$",
+      "$72$",
+      "$12$"
+    ],
+    "corect": 3,
+    "explicatie": "$12^2=144$."
+  },
+  {
+    "id": "radicali-10-09",
+    "tip": "simplu",
+    "intrebare": "$\\sqrt{75}=$",
+    "variante": [
+      "$25\\sqrt3$",
+      "$5\\sqrt3$",
+      "$15\\sqrt5$",
+      "$3\\sqrt5$"
+    ],
+    "corect": 1,
+    "explicatie": "$\\sqrt{75}=\\sqrt{25\\cdot3}=5\\sqrt3$."
+  },
+  {
+    "id": "radicali-10-10",
+    "tip": "simplu",
+    "intrebare": "$\\sqrt{\\dfrac ab}=$ ($a\\geq0,\\ b>0$)",
+    "variante": [
+      "$\\sqrt a-\\sqrt b$",
+      "$\\dfrac{\\sqrt a}b$",
+      "$\\dfrac a{\\sqrt b}$",
+      "$\\dfrac{\\sqrt a}{\\sqrt b}$"
+    ],
+    "corect": 3,
+    "explicatie": "Radicalul se aplică și numărătorului, și numitorului."
+  },
+  {
+    "id": "radicali-10-11",
+    "tip": "simplu",
+    "intrebare": "$2\\sqrt3+5\\sqrt3=$",
+    "variante": [
+      "$10\\sqrt3$",
+      "$7\\sqrt3$",
+      "$21$",
+      "$7\\sqrt6$"
+    ],
+    "corect": 1,
+    "explicatie": "Adunăm coeficienții: $2+5=7$."
+  },
+  {
+    "id": "radicali-10-12",
+    "tip": "simplu",
+    "intrebare": "Cu ce amplificăm $\\dfrac3{\\sqrt7+\\sqrt2}$ ca să raționalizăm numitorul?",
+    "variante": [
+      "$\\sqrt{14}$",
+      "$\\sqrt7$",
+      "$\\sqrt7-\\sqrt2$",
+      "$\\sqrt7+\\sqrt2$"
+    ],
+    "corect": 2,
+    "explicatie": "Folosim conjugata: $(\\sqrt7+\\sqrt2)(\\sqrt7-\\sqrt2)=7-2=5$."
+  },
+  {
+    "id": "radicali-10-13",
+    "tip": "simplu",
+    "intrebare": "$\\sqrt[3]{-8}=$",
+    "variante": [
+      "$2$",
+      "$-2$",
+      "nu există",
+      "$-4$"
+    ],
+    "corect": 1,
+    "explicatie": "$(-2)^3=-8$."
+  },
+  {
+    "id": "radicali-10-14",
+    "tip": "simplu",
+    "intrebare": "$\\sqrt[4]{16}=$",
+    "variante": [
+      "$8$",
+      "$2$",
+      "$4$",
+      "$\\pm2$"
+    ],
+    "corect": 1,
+    "explicatie": "$2^4=16$."
+  },
+  {
+    "id": "radicali-10-15",
+    "tip": "simplu",
+    "intrebare": "$\\sqrt[3]{27}=$",
+    "variante": [
+      "$3$",
+      "$9$",
+      "$6$",
+      "$-3$"
+    ],
+    "corect": 0,
+    "explicatie": "$3^3=27$."
+  },
+  {
+    "id": "radicali-10-16",
+    "tip": "simplu",
+    "intrebare": "$\\sqrt[n]{a}\\cdot\\sqrt[n]{b}=$ ($a,b\\geq0$)",
+    "variante": [
+      "$\\sqrt[2n]{ab}$",
+      "$\\sqrt[n]{a+b}$",
+      "$\\sqrt[n]{ab}$",
+      "$ab$"
+    ],
+    "corect": 2,
+    "explicatie": "La același ordin înmulțim numerele de sub radical."
+  },
+  {
+    "id": "radicali-10-17",
+    "tip": "simplu",
+    "intrebare": "$\\sqrt[3]{\\sqrt a}=$ ($a\\geq0$)",
+    "variante": [
+      "$\\sqrt[6]a$",
+      "$\\sqrt[5]a$",
+      "$\\sqrt[3]a$",
+      "$a$"
+    ],
+    "corect": 0,
+    "explicatie": "Înmulțim ordinele: $3\\cdot2=6$."
+  },
+  {
+    "id": "radicali-10-18",
+    "tip": "simplu",
+    "intrebare": "$\\sqrt[3]2\\cdot\\sqrt[3]4=$",
+    "variante": [
+      "$8$",
+      "$\\sqrt[3]6$",
+      "$2$",
+      "$\\sqrt[6]8$"
+    ],
+    "corect": 2,
+    "explicatie": "$\\sqrt[3]8=2$."
+  },
+  {
+    "id": "radicali-10-19",
+    "tip": "simplu",
+    "intrebare": "DVA pentru $\\sqrt[4]{x-1}$ este:",
+    "variante": [
+      "$[1;+\\infty)$",
+      "$(1;+\\infty)$",
+      "$[-1;+\\infty)$",
+      "$\\mathbb R$"
+    ],
+    "corect": 0,
+    "explicatie": "La ordin par cerem $x-1\\geq0$."
+  },
+  {
+    "id": "radicali-10-20",
+    "tip": "simplu",
+    "intrebare": "DVA pentru $\\sqrt[3]{x-1}$ este:",
+    "variante": [
+      "$[1;+\\infty)$",
+      "$\\mathbb R$",
+      "$(1;+\\infty)$",
+      "$\\mathbb R\\setminus\\{1\\}$"
+    ],
+    "corect": 1,
+    "explicatie": "La ordin impar nu avem condiții."
+  }
+]

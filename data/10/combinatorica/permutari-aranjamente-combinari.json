@@ -1,0 +1,223 @@
+[
+  {
+    "id": "permutari-aranjamente-combinari-10-01",
+    "tip": "simplu",
+    "intrebare": "În câte moduri se așază $5$ elevi în rând?",
+    "variante": [
+      "$5!$",
+      "$5$",
+      "$5^5$",
+      "$C_5^1$"
+    ],
+    "corect": 0,
+    "explicatie": "Toți elevii se așază, deci permutări: $P_5=5!$."
+  },
+  {
+    "id": "permutari-aranjamente-combinari-10-02",
+    "tip": "simplu",
+    "intrebare": "În câte moduri se așază $6$ cărți diferite pe un raft?",
+    "variante": [
+      "$6^6$",
+      "$36$",
+      "$6!$",
+      "$C_6^1$"
+    ],
+    "corect": 2,
+    "explicatie": "Le așezăm pe toate: permutări."
+  },
+  {
+    "id": "permutari-aranjamente-combinari-10-03",
+    "tip": "simplu",
+    "intrebare": "În câte moduri se așază $3$ copii în rând?",
+    "variante": [
+      "$3$",
+      "$6$",
+      "$9$",
+      "$27$"
+    ],
+    "corect": 1,
+    "explicatie": "$3!=6$."
+  },
+  {
+    "id": "permutari-aranjamente-combinari-10-04",
+    "tip": "simplu",
+    "intrebare": "În câte moduri se așază $4$ persoane în rând?",
+    "variante": [
+      "$24$",
+      "$4$",
+      "$16$",
+      "$256$"
+    ],
+    "corect": 0,
+    "explicatie": "$4!=24$."
+  },
+  {
+    "id": "permutari-aranjamente-combinari-10-05",
+    "tip": "simplu",
+    "intrebare": "$7$ sportivi aleargă. Câte clasamente complete sunt posibile?",
+    "variante": [
+      "$49$",
+      "$7!$",
+      "$7^7$",
+      "$C_7^1$"
+    ],
+    "corect": 1,
+    "explicatie": "Ordinea tuturor contează: permutări."
+  },
+  {
+    "id": "permutari-aranjamente-combinari-10-06",
+    "tip": "simplu",
+    "intrebare": "$8$ sportivi aleargă. În câte moduri se ocupă locurile I, II, III?",
+    "variante": [
+      "$3^8$",
+      "$8!$",
+      "$C_8^3$",
+      "$A_8^3$"
+    ],
+    "corect": 3,
+    "explicatie": "Alegem $3$ și contează ordinea: aranjamente."
+  },
+  {
+    "id": "permutari-aranjamente-combinari-10-07",
+    "tip": "simplu",
+    "intrebare": "Din $10$ elevi se aleg $3$ pentru o echipă. În câte moduri?",
+    "variante": [
+      "$C_{10}^3$",
+      "$3!$",
+      "$10^3$",
+      "$A_{10}^3$"
+    ],
+    "corect": 0,
+    "explicatie": "Ordinea nu contează: combinări."
+  },
+  {
+    "id": "permutari-aranjamente-combinari-10-08",
+    "tip": "simplu",
+    "intrebare": "Din $10$ elevi se aleg șeful clasei și adjunctul. În câte moduri?",
+    "variante": [
+      "$A_{10}^2$",
+      "$10!$",
+      "$C_{10}^2$",
+      "$2^{10}$"
+    ],
+    "corect": 0,
+    "explicatie": "Rolurile sunt diferite, deci contează ordinea."
+  },
+  {
+    "id": "permutari-aranjamente-combinari-10-09",
+    "tip": "simplu",
+    "intrebare": "Din $12$ jucători se aleg $5$ pentru teren. În câte moduri?",
+    "variante": [
+      "$A_{12}^5$",
+      "$5!$",
+      "$C_{12}^5$",
+      "$5^{12}$"
+    ],
+    "corect": 2,
+    "explicatie": "Ordinea nu contează: combinări."
+  },
+  {
+    "id": "permutari-aranjamente-combinari-10-10",
+    "tip": "simplu",
+    "intrebare": "$9$ persoane își strâng mâna, fiecare cu fiecare. Câte strângeri de mână sunt?",
+    "variante": [
+      "$9!$",
+      "$9^2$",
+      "$A_9^2$",
+      "$C_9^2$"
+    ],
+    "corect": 3,
+    "explicatie": "O pereche nu are ordine: combinări."
+  },
+  {
+    "id": "permutari-aranjamente-combinari-10-11",
+    "tip": "simplu",
+    "intrebare": "Câte cuvinte (și fără sens) se formează cu toate literele din SOARE?",
+    "variante": [
+      "$C_5^5$",
+      "$25$",
+      "$5!$",
+      "$5^5$"
+    ],
+    "corect": 2,
+    "explicatie": "Cinci litere diferite: permutări."
+  },
+  {
+    "id": "permutari-aranjamente-combinari-10-12",
+    "tip": "simplu",
+    "intrebare": "Din $6$ culori se aleg $3$ pentru un steag cu $3$ dungi diferite. În câte moduri?",
+    "variante": [
+      "$A_6^3$",
+      "$C_6^3$",
+      "$6^3$",
+      "$3!$"
+    ],
+    "corect": 0,
+    "explicatie": "Contează ordinea dungilor: aranjamente."
+  },
+  {
+    "id": "permutari-aranjamente-combinari-10-13",
+    "tip": "simplu",
+    "intrebare": "Din $6$ fructe diferite se aleg $3$ pentru o salată. În câte moduri?",
+    "variante": [
+      "$A_6^3$",
+      "$C_6^3$",
+      "$6^3$",
+      "$6!$"
+    ],
+    "corect": 1,
+    "explicatie": "Ordinea nu contează: combinări."
+  },
+  {
+    "id": "permutari-aranjamente-combinari-10-14",
+    "tip": "simplu",
+    "intrebare": "$C_n^k=C_n^{?}$",
+    "variante": [
+      "$n-k$",
+      "$k+1$",
+      "$k-1$",
+      "$n+k$"
+    ],
+    "corect": 0,
+    "explicatie": "$C_n^k=C_n^{n-k}$."
+  },
+  {
+    "id": "permutari-aranjamente-combinari-10-15",
+    "tip": "simplu",
+    "intrebare": "$C_{10}^8=$",
+    "variante": [
+      "$C_{10}^2$",
+      "$C_{10}^3$",
+      "$C_8^{10}$",
+      "$A_{10}^2$"
+    ],
+    "corect": 0,
+    "explicatie": "$C_n^k=C_n^{n-k}$."
+  },
+  {
+    "id": "permutari-aranjamente-combinari-10-16",
+    "tip": "simplu",
+    "intrebare": "$C_n^0+C_n^1+\\dots+C_n^n=$",
+    "variante": [
+      "$2^n$",
+      "$n!$",
+      "$n^2$",
+      "$2n$"
+    ],
+    "corect": 0,
+    "explicatie": "Este numărul tuturor submulțimilor."
+  },
+  {
+    "id": "permutari-aranjamente-combinari-10-17",
+    "tip": "simplu",
+    "intrebare": "$A_n^k=k!\\cdot{?}$",
+    "variante": [
+      "$C_n^k$",
+      "$n!$",
+      "$P_n$",
+      "$C_k^n$"
+    ],
+    "corect": 0,
+    "explicatie": "Alegem $k$ elemente, apoi le ordonăm."
+  }
+]

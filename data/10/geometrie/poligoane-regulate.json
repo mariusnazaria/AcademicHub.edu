@@ -1,0 +1,158 @@
+[
+  {
+    "id": "poligoane-regulate-10-01",
+    "tip": "simplu",
+    "intrebare": "Suma unghiurilor unui poligon convex cu $n$ laturi este:",
+    "variante": [
+      "$(n-2)\\cdot360^\\circ$",
+      "$(n-2)\\cdot180^\\circ$",
+      "$(n-1)\\cdot180^\\circ$",
+      "$n\\cdot180^\\circ$"
+    ],
+    "corect": 1,
+    "explicatie": "Se împarte în $n-2$ triunghiuri."
+  },
+  {
+    "id": "poligoane-regulate-10-02",
+    "tip": "simplu",
+    "intrebare": "Unghiul la centru al poligonului regulat cu $n$ laturi este:",
+    "variante": [
+      "$\\dfrac{(n-2)\\cdot180^\\circ}n$",
+      "$360^\\circ\\cdot n$",
+      "$\\dfrac{360^\\circ}n$",
+      "$\\dfrac{180^\\circ}n$"
+    ],
+    "corect": 2,
+    "explicatie": "Cercul are $360^\\circ$, împărțite în $n$ părți."
+  },
+  {
+    "id": "poligoane-regulate-10-03",
+    "tip": "simplu",
+    "intrebare": "Unghiul interior al triunghiului echilateral are:",
+    "variante": [
+      "$90^\\circ$",
+      "$60^\\circ$",
+      "$120^\\circ$",
+      "$45^\\circ$"
+    ],
+    "corect": 1,
+    "explicatie": "$180^\\circ:3$."
+  },
+  {
+    "id": "poligoane-regulate-10-04",
+    "tip": "simplu",
+    "intrebare": "Unghiul interior al hexagonului regulat are:",
+    "variante": [
+      "$120^\\circ$",
+      "$90^\\circ$",
+      "$108^\\circ$",
+      "$60^\\circ$"
+    ],
+    "corect": 0,
+    "explicatie": "$\\dfrac{4\\cdot180^\\circ}6$."
+  },
+  {
+    "id": "poligoane-regulate-10-05",
+    "tip": "simplu",
+    "intrebare": "Unghiul la centru al hexagonului regulat are:",
+    "variante": [
+      "$30^\\circ$",
+      "$60^\\circ$",
+      "$120^\\circ$",
+      "$90^\\circ$"
+    ],
+    "corect": 1,
+    "explicatie": "$360^\\circ:6$."
+  },
+  {
+    "id": "poligoane-regulate-10-06",
+    "tip": "simplu",
+    "intrebare": "Unghiul la centru al pătratului are:",
+    "variante": [
+      "$180^\\circ$",
+      "$45^\\circ$",
+      "$90^\\circ$",
+      "$60^\\circ$"
+    ],
+    "corect": 2,
+    "explicatie": "$360^\\circ:4$."
+  },
+  {
+    "id": "poligoane-regulate-10-07",
+    "tip": "simplu",
+    "intrebare": "Suma unghiurilor unui pentagon este:",
+    "variante": [
+      "$720^\\circ$",
+      "$540^\\circ$",
+      "$360^\\circ$",
+      "$900^\\circ$"
+    ],
+    "corect": 1,
+    "explicatie": "$3\\cdot180^\\circ$."
+  },
+  {
+    "id": "poligoane-regulate-10-08",
+    "tip": "simplu",
+    "intrebare": "Latura triunghiului echilateral înscris în cercul de rază $R$ este:",
+    "variante": [
+      "$R\\sqrt2$",
+      "$R\\sqrt3$",
+      "$R$",
+      "$2R$"
+    ],
+    "corect": 1,
+    "explicatie": "$a_3=R\\sqrt3$."
+  },
+  {
+    "id": "poligoane-regulate-10-09",
+    "tip": "simplu",
+    "intrebare": "Latura pătratului înscris în cercul de rază $R$ este:",
+    "variante": [
+      "$2R$",
+      "$R$",
+      "$R\\sqrt2$",
+      "$R\\sqrt3$"
+    ],
+    "corect": 2,
+    "explicatie": "$a_4=R\\sqrt2$."
+  },
+  {
+    "id": "poligoane-regulate-10-10",
+    "tip": "simplu",
+    "intrebare": "Latura hexagonului regulat înscris în cercul de rază $R$ este:",
+    "variante": [
+      "$R\\sqrt3$",
+      "$2R$",
+      "$R\\sqrt2$",
+      "$R$"
+    ],
+    "corect": 3,
+    "explicatie": "$a_6=R$."
+  },
+  {
+    "id": "poligoane-regulate-10-11",
+    "tip": "simplu",
+    "intrebare": "Perimetrul hexagonului regulat cu latura $5$ este:",
+    "variante": [
+      "$30$",
+      "$25$",
+      "$150$",
+      "$11$"
+    ],
+    "corect": 0,
+    "explicatie": "$6\\cdot5=30$."
+  },
+  {
+    "id": "poligoane-regulate-10-12",
+    "tip": "simplu",
+    "intrebare": "Un pătrat este înscris în cercul cu $R=3$. Latura lui este:",
+    "variante": [
+      "$3\\sqrt2$",
+      "$3\\sqrt3$",
+      "$3$",
+      "$6$"
+    ],
+    "corect": 0,
+    "explicatie": "$a_4=R\\sqrt2$."
+  }
+]

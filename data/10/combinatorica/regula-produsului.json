@@ -1,0 +1,236 @@
+[
+  {
+    "id": "regula-produsului-10-01",
+    "tip": "simplu",
+    "intrebare": "Câte coduri de $4$ cifre se formează cu cifrele $0$–$9$, dacă cifrele se pot repeta?",
+    "variante": [
+      "$A_{10}^4$",
+      "$4^{10}$",
+      "$10^4$",
+      "$C_{10}^4$"
+    ],
+    "corect": 2,
+    "explicatie": "Fiecare dintre cele $4$ poziții are $10$ variante."
+  },
+  {
+    "id": "regula-produsului-10-02",
+    "tip": "simplu",
+    "intrebare": "Câte coduri de $5$ cifre există, dacă cifrele se pot repeta?",
+    "variante": [
+      "$50$",
+      "$C_{10}^5$",
+      "$5^{10}$",
+      "$10^5$"
+    ],
+    "corect": 3,
+    "explicatie": "Fiecare poziție are $10$ variante."
+  },
+  {
+    "id": "regula-produsului-10-03",
+    "tip": "simplu",
+    "intrebare": "Câte numere de $3$ cifre se formează cu $1,2,3,4,5$, dacă cifrele se pot repeta?",
+    "variante": [
+      "$3^5$",
+      "$5^3$",
+      "$15$",
+      "$C_5^3$"
+    ],
+    "corect": 1,
+    "explicatie": "Fiecare poziție are $5$ variante."
+  },
+  {
+    "id": "regula-produsului-10-04",
+    "tip": "simplu",
+    "intrebare": "Câte numere de $2$ cifre se formează cu $1,2,3,4,5,6$, dacă cifrele se pot repeta?",
+    "variante": [
+      "$36$",
+      "$15$",
+      "$64$",
+      "$12$"
+    ],
+    "corect": 0,
+    "explicatie": "$6\\cdot6=36$."
+  },
+  {
+    "id": "regula-produsului-10-05",
+    "tip": "simplu",
+    "intrebare": "Câte coduri de $3$ litere se formează cu $26$ de litere, dacă literele se pot repeta?",
+    "variante": [
+      "$C_{26}^3$",
+      "$26^3$",
+      "$78$",
+      "$3^{26}$"
+    ],
+    "corect": 1,
+    "explicatie": "Fiecare poziție are $26$ de variante."
+  },
+  {
+    "id": "regula-produsului-10-06",
+    "tip": "simplu",
+    "intrebare": "Câte coduri de $4$ cifre încep cu $7$, dacă cifrele se pot repeta?",
+    "variante": [
+      "$10^4$",
+      "$7^3$",
+      "$4^{10}$",
+      "$10^3$"
+    ],
+    "corect": 3,
+    "explicatie": "Prima cifră este fixată, rămân $3$ poziții."
+  },
+  {
+    "id": "regula-produsului-10-07",
+    "tip": "simplu",
+    "intrebare": "Câte coduri de $4$ cifre se formează doar cu $0,2,4,6,8$, dacă cifrele se pot repeta?",
+    "variante": [
+      "$5^4$",
+      "$20$",
+      "$10^4$",
+      "$4^5$"
+    ],
+    "corect": 0,
+    "explicatie": "Fiecare poziție are $5$ variante."
+  },
+  {
+    "id": "regula-produsului-10-08",
+    "tip": "simplu",
+    "intrebare": "Câte șiruri de $8$ cifre se formează doar cu $0$ și $1$?",
+    "variante": [
+      "$16$",
+      "$C_8^2$",
+      "$2^8$",
+      "$8^2$"
+    ],
+    "corect": 2,
+    "explicatie": "Fiecare poziție are $2$ variante."
+  },
+  {
+    "id": "regula-produsului-10-09",
+    "tip": "simplu",
+    "intrebare": "Un număr de înmatriculare are $2$ litere (din $26$) și $3$ cifre. Câte există?",
+    "variante": [
+      "$26^2+10^3$",
+      "$52\\cdot30$",
+      "$2^{26}\\cdot3^{10}$",
+      "$26^2\\cdot10^3$"
+    ],
+    "corect": 3,
+    "explicatie": "Înmulțim variantele de pe fiecare poziție."
+  },
+  {
+    "id": "regula-produsului-10-10",
+    "tip": "simplu",
+    "intrebare": "Cu cifrele $1,2,3,4$ se formează numere de $3$ cifre, cu repetare. Câte sunt pare?",
+    "variante": [
+      "$4\\cdot4\\cdot4$",
+      "$4\\cdot2$",
+      "$4\\cdot4\\cdot2$",
+      "$2\\cdot2\\cdot2$"
+    ],
+    "corect": 2,
+    "explicatie": "Ultima cifră este $2$ sau $4$."
+  },
+  {
+    "id": "regula-produsului-10-11",
+    "tip": "simplu",
+    "intrebare": "Câte numere naturale de $2$ cifre există?",
+    "variante": [
+      "$99$",
+      "$100$",
+      "$90$",
+      "$81$"
+    ],
+    "corect": 2,
+    "explicatie": "$9\\cdot10$: prima cifră nu poate fi $0$."
+  },
+  {
+    "id": "regula-produsului-10-12",
+    "tip": "simplu",
+    "intrebare": "Câte numere naturale de $3$ cifre există?",
+    "variante": [
+      "$1000$",
+      "$999$",
+      "$729$",
+      "$900$"
+    ],
+    "corect": 3,
+    "explicatie": "$9\\cdot10\\cdot10$: prima cifră nu poate fi $0$."
+  },
+  {
+    "id": "regula-produsului-10-13",
+    "tip": "simplu",
+    "intrebare": "Ai $4$ tricouri și $3$ pantaloni. Câte ținute poți face?",
+    "variante": [
+      "$12$",
+      "$7$",
+      "$C_7^2$",
+      "$4^3$"
+    ],
+    "corect": 0,
+    "explicatie": "Un tricou și un pantalon: $4\\cdot3$."
+  },
+  {
+    "id": "regula-produsului-10-14",
+    "tip": "simplu",
+    "intrebare": "Ai $4$ cărți de matematică și $3$ de fizică. În câte moduri alegi o singură carte?",
+    "variante": [
+      "$7$",
+      "$1$",
+      "$12$",
+      "$4^3$"
+    ],
+    "corect": 0,
+    "explicatie": "Una sau alta: $4+3$."
+  },
+  {
+    "id": "regula-produsului-10-15",
+    "tip": "simplu",
+    "intrebare": "Din $5$ băieți și $6$ fete se alege o pereche băiat–fată. În câte moduri?",
+    "variante": [
+      "$C_{11}^2$",
+      "$11$",
+      "$30$",
+      "$5^6$"
+    ],
+    "corect": 2,
+    "explicatie": "$5\\cdot6=30$."
+  },
+  {
+    "id": "regula-produsului-10-16",
+    "tip": "simplu",
+    "intrebare": "De la A la B sunt $3$ drumuri, de la B la C sunt $2$. Câte drumuri sunt de la A la C prin B?",
+    "variante": [
+      "$8$",
+      "$5$",
+      "$6$",
+      "$9$"
+    ],
+    "corect": 2,
+    "explicatie": "$3\\cdot2=6$."
+  },
+  {
+    "id": "regula-produsului-10-17",
+    "tip": "simplu",
+    "intrebare": "„Și” între două alegeri înseamnă:",
+    "variante": [
+      "împărțim",
+      "adunăm",
+      "scădem",
+      "înmulțim"
+    ],
+    "corect": 3,
+    "explicatie": "Regula produsului."
+  },
+  {
+    "id": "regula-produsului-10-18",
+    "tip": "simplu",
+    "intrebare": "„Sau” între două alegeri diferite înseamnă:",
+    "variante": [
+      "împărțim",
+      "înmulțim",
+      "scădem",
+      "adunăm"
+    ],
+    "corect": 3,
+    "explicatie": "Regula sumei."
+  }
+]

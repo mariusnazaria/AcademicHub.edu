@@ -1,0 +1,262 @@
+[
+  {
+    "id": "ecuatii-si-inecuatii-de-gradul-1-10-01",
+    "tip": "simplu",
+    "intrebare": "Rezolvă: $3x=12$.",
+    "variante": [
+      "$x=-4$",
+      "$x=9$",
+      "$x=36$",
+      "$x=4$"
+    ],
+    "corect": 3,
+    "explicatie": "Împărțim ambii membri la $3$: $x=12:3=4$."
+  },
+  {
+    "id": "ecuatii-si-inecuatii-de-gradul-1-10-02",
+    "tip": "simplu",
+    "intrebare": "Rezolvă: $x+5=9$.",
+    "variante": [
+      "$x=4$",
+      "$x=45$",
+      "$x=-4$",
+      "$x=14$"
+    ],
+    "corect": 0,
+    "explicatie": "Scădem $5$ din ambii membri: $x=9-5=4$."
+  },
+  {
+    "id": "ecuatii-si-inecuatii-de-gradul-1-10-03",
+    "tip": "simplu",
+    "intrebare": "Rezolvă: $2x-6=0$.",
+    "variante": [
+      "$x=-3$",
+      "$x=6$",
+      "$x=-6$",
+      "$x=3$"
+    ],
+    "corect": 3,
+    "explicatie": "Mutăm $-6$ în dreapta: $2x=6$, deci $x=3$."
+  },
+  {
+    "id": "ecuatii-si-inecuatii-de-gradul-1-10-04",
+    "tip": "simplu",
+    "intrebare": "Rezolvă: $5x+3=18$.",
+    "variante": [
+      "$x=\\frac{21}{5}$",
+      "$x=15$",
+      "$x=-3$",
+      "$x=3$"
+    ],
+    "corect": 3,
+    "explicatie": "Scădem $3$: $5x=15$, apoi împărțim la $5$ și obținem $x=3$."
+  },
+  {
+    "id": "ecuatii-si-inecuatii-de-gradul-1-10-05",
+    "tip": "simplu",
+    "intrebare": "Rezolvă: $2x-1=7$.",
+    "variante": [
+      "$x=4$",
+      "$x=6$",
+      "$x=3$",
+      "$x=8$"
+    ],
+    "corect": 0,
+    "explicatie": "Adunăm $1$: $2x=8$, deci $x=4$."
+  },
+  {
+    "id": "ecuatii-si-inecuatii-de-gradul-1-10-06",
+    "tip": "simplu",
+    "intrebare": "Rezolvă: $-x=4$.",
+    "variante": [
+      "$x=\\frac14$",
+      "$x=4$",
+      "$x=-4$",
+      "$x=0$"
+    ],
+    "corect": 2,
+    "explicatie": "Înmulțim cu $-1$ ambii membri: din $-x=4$ rezultă $x=-4$."
+  },
+  {
+    "id": "ecuatii-si-inecuatii-de-gradul-1-10-07",
+    "tip": "simplu",
+    "intrebare": "Rezolvă: $4x=-8$.",
+    "variante": [
+      "$x=-2$",
+      "$x=-32$",
+      "$x=2$",
+      "$x=-12$"
+    ],
+    "corect": 0,
+    "explicatie": "Împărțim la $4$: $x=-8:4=-2$."
+  },
+  {
+    "id": "ecuatii-si-inecuatii-de-gradul-1-10-08",
+    "tip": "simplu",
+    "intrebare": "Rezolvă: $\\frac{x}{3}=-2$.",
+    "variante": [
+      "$x=-6$",
+      "$x=-\\frac16$",
+      "$x=6$",
+      "$x=-\\frac23$"
+    ],
+    "corect": 0,
+    "explicatie": "Înmulțim cu $3$: $x=-2\\cdot3=-6$."
+  },
+  {
+    "id": "ecuatii-si-inecuatii-de-gradul-1-10-09",
+    "tip": "simplu",
+    "intrebare": "Rezolvă: $2x+1=x+4$.",
+    "variante": [
+      "$x=5$",
+      "$x=3$",
+      "$x=-3$",
+      "$x=1$"
+    ],
+    "corect": 1,
+    "explicatie": "Adunăm termenii cu $x$ într-o parte: $2x-x=4-1$, deci $x=3$."
+  },
+  {
+    "id": "ecuatii-si-inecuatii-de-gradul-1-10-10",
+    "tip": "simplu",
+    "intrebare": "Dacă $a\\neq0$, soluția ecuației $ax+b=0$ este:",
+    "variante": [
+      "$x=\\dfrac ba$",
+      "$x=-\\dfrac ba$",
+      "$x=-\\dfrac ab$",
+      "$x=b-a$"
+    ],
+    "corect": 1,
+    "explicatie": "Mutăm $b$ cu semn schimbat și împărțim la $a$."
+  },
+  {
+    "id": "ecuatii-si-inecuatii-de-gradul-1-10-11",
+    "tip": "simplu",
+    "intrebare": "Rezolvă: $2x=x+5$.",
+    "variante": [
+      "$x=\\dfrac53$",
+      "$x=-5$",
+      "$x=5$",
+      "$x=2{,}5$"
+    ],
+    "corect": 2,
+    "explicatie": "$2x-x=5$."
+  },
+  {
+    "id": "ecuatii-si-inecuatii-de-gradul-1-10-12",
+    "tip": "simplu",
+    "intrebare": "Rezolvă: $-3x=12$.",
+    "variante": [
+      "$x=4$",
+      "$x=15$",
+      "$x=-4$",
+      "$x=-36$"
+    ],
+    "corect": 2,
+    "explicatie": "$12:(-3)=-4$."
+  },
+  {
+    "id": "ecuatii-si-inecuatii-de-gradul-1-10-13",
+    "tip": "simplu",
+    "intrebare": "Rezolvă: $0{,}5x=4$.",
+    "variante": [
+      "$x=2$",
+      "$x=20$",
+      "$x=3{,}5$",
+      "$x=8$"
+    ],
+    "corect": 3,
+    "explicatie": "$4:0{,}5=8$."
+  },
+  {
+    "id": "ecuatii-si-inecuatii-de-gradul-1-10-14",
+    "tip": "simplu",
+    "intrebare": "Ce facem cu semnul inegalității când împărțim la un număr negativ?",
+    "variante": [
+      "îl dublăm",
+      "îl anulăm",
+      "îl păstrăm",
+      "îl schimbăm"
+    ],
+    "corect": 3,
+    "explicatie": "Împărțirea cu un număr negativ schimbă sensul inegalității (de exemplu $>$ devine $<$)."
+  },
+  {
+    "id": "ecuatii-si-inecuatii-de-gradul-1-10-15",
+    "tip": "simplu",
+    "intrebare": "Rezolvă: $3x>9$.",
+    "variante": [
+      "$x>3$",
+      "$x>6$",
+      "$x<3$",
+      "$x>27$"
+    ],
+    "corect": 0,
+    "explicatie": "Împărțim la $3$ (număr pozitiv, semnul rămâne): $x>3$."
+  },
+  {
+    "id": "ecuatii-si-inecuatii-de-gradul-1-10-16",
+    "tip": "simplu",
+    "intrebare": "$x\\geq2$ scris ca interval este:",
+    "variante": [
+      "$(2;+\\infty)$",
+      "$[2;+\\infty)$",
+      "$[2;+\\infty]$",
+      "$(-\\infty;2]$"
+    ],
+    "corect": 1,
+    "explicatie": "$2$ face parte din soluție, iar la $+\\infty$ punem mereu paranteză rotundă."
+  },
+  {
+    "id": "ecuatii-si-inecuatii-de-gradul-1-10-17",
+    "tip": "simplu",
+    "intrebare": "Soluția sistemului $\\begin{cases}x>1\\\\x<5\\end{cases}$ este:",
+    "variante": [
+      "$[1;5]$",
+      "$(1;+\\infty)$",
+      "$(-\\infty;5)$",
+      "$(1;5)$"
+    ],
+    "corect": 3,
+    "explicatie": "Luăm numerele care verifică ambele inecuații."
+  },
+  {
+    "id": "ecuatii-si-inecuatii-de-gradul-1-10-18",
+    "tip": "simplu",
+    "intrebare": "Soluția sistemului $\\begin{cases}x>3\\\\x<1\\end{cases}$ este:",
+    "variante": [
+      "$(1;3)$",
+      "$(-\\infty;1)$",
+      "$\\varnothing$",
+      "$(3;+\\infty)$"
+    ],
+    "corect": 2,
+    "explicatie": "Niciun număr nu este și mai mare ca $3$, și mai mic ca $1$."
+  },
+  {
+    "id": "ecuatii-si-inecuatii-de-gradul-1-10-19",
+    "tip": "simplu",
+    "intrebare": "$-x\\geq5$ înseamnă:",
+    "variante": [
+      "$x\\leq5$",
+      "$x\\geq-5$",
+      "$x\\geq5$",
+      "$x\\leq-5$"
+    ],
+    "corect": 3,
+    "explicatie": "Înmulțim cu $-1$, deci semnul se schimbă."
+  },
+  {
+    "id": "ecuatii-si-inecuatii-de-gradul-1-10-20",
+    "tip": "simplu",
+    "intrebare": "Soluția sistemului $\\begin{cases}x\\geq-1\\\\x\\leq2\\end{cases}$ este:",
+    "variante": [
+      "$(-\\infty;2]$",
+      "$[-1;2]$",
+      "$(-1;2)$",
+      "$[-1;+\\infty)$"
+    ],
+    "corect": 1,
+    "explicatie": "Capetele fac parte din soluție."
+  }
+]

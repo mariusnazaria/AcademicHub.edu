@@ -1,0 +1,184 @@
+[
+  {
+    "id": "identitati-trigonometrice-10-01",
+    "tip": "simplu",
+    "intrebare": "Cât este $\\sin^2\\alpha+\\cos^2\\alpha$?",
+    "variante": [
+      "$2$",
+      "$0$",
+      "$1$",
+      "$\\sin2\\alpha$"
+    ],
+    "corect": 2,
+    "explicatie": "Este identitatea trigonometrică fundamentală: pe cerc, $\\sin^2\\alpha+\\cos^2\\alpha=1$ (teorema lui Pitagora cu raza $1$)."
+  },
+  {
+    "id": "identitati-trigonometrice-10-02",
+    "tip": "simplu",
+    "intrebare": "Cât este $\\operatorname{tg}\\alpha$?",
+    "variante": [
+      "$\\sin\\alpha\\cdot\\cos\\alpha$",
+      "$\\frac{\\sin\\alpha}{\\cos\\alpha}$",
+      "$\\frac{\\cos\\alpha}{\\sin\\alpha}$",
+      "$\\frac{1}{\\sin\\alpha}$"
+    ],
+    "corect": 1,
+    "explicatie": "Prin definiție, $\\operatorname{tg}\\alpha=\\frac{\\sin\\alpha}{\\cos\\alpha}$."
+  },
+  {
+    "id": "identitati-trigonometrice-10-03",
+    "tip": "simplu",
+    "intrebare": "Cât este $\\operatorname{ctg}\\alpha$?",
+    "variante": [
+      "$\\frac{\\sin\\alpha}{\\cos\\alpha}$",
+      "$\\cos\\alpha\\cdot\\sin\\alpha$",
+      "$\\frac{1}{\\cos\\alpha}$",
+      "$\\frac{\\cos\\alpha}{\\sin\\alpha}$"
+    ],
+    "corect": 3,
+    "explicatie": "Prin definiție, $\\operatorname{ctg}\\alpha=\\frac{\\cos\\alpha}{\\sin\\alpha}$, inversul tangentei."
+  },
+  {
+    "id": "identitati-trigonometrice-10-04",
+    "tip": "simplu",
+    "intrebare": "Cât este $\\operatorname{tg}\\alpha\\cdot\\operatorname{ctg}\\alpha$?",
+    "variante": [
+      "$1$",
+      "$0$",
+      "$-1$",
+      "$\\sin\\alpha$"
+    ],
+    "corect": 0,
+    "explicatie": "$\\operatorname{tg}\\alpha$ și $\\operatorname{ctg}\\alpha$ sunt inverse: $\\frac{\\sin\\alpha}{\\cos\\alpha}\\cdot\\frac{\\cos\\alpha}{\\sin\\alpha}=1$."
+  },
+  {
+    "id": "identitati-trigonometrice-10-05",
+    "tip": "simplu",
+    "intrebare": "Cât este $1-\\sin^2\\alpha$?",
+    "variante": [
+      "$\\sin^2\\alpha$",
+      "$\\cos\\alpha$",
+      "$\\cos^2\\alpha$",
+      "$1$"
+    ],
+    "corect": 2,
+    "explicatie": "Din $\\sin^2\\alpha+\\cos^2\\alpha=1$ rezultă $1-\\sin^2\\alpha=\\cos^2\\alpha$."
+  },
+  {
+    "id": "identitati-trigonometrice-10-06",
+    "tip": "simplu",
+    "intrebare": "Cât este $1-\\cos^2\\alpha$?",
+    "variante": [
+      "$1$",
+      "$\\cos^2\\alpha$",
+      "$\\sin\\alpha$",
+      "$\\sin^2\\alpha$"
+    ],
+    "corect": 3,
+    "explicatie": "Din $\\sin^2\\alpha+\\cos^2\\alpha=1$ rezultă $1-\\cos^2\\alpha=\\sin^2\\alpha$."
+  },
+  {
+    "id": "identitati-trigonometrice-10-07",
+    "tip": "simplu",
+    "intrebare": "Cât este $1+\\operatorname{tg}^2\\alpha$?",
+    "variante": [
+      "$\\frac{1}{\\cos^2\\alpha}$",
+      "$\\cos^2\\alpha$",
+      "$\\operatorname{tg}2\\alpha$",
+      "$\\frac{1}{\\sin^2\\alpha}$"
+    ],
+    "corect": 0,
+    "explicatie": "$1+\\frac{\\sin^2\\alpha}{\\cos^2\\alpha}=\\frac{\\cos^2\\alpha+\\sin^2\\alpha}{\\cos^2\\alpha}=\\frac{1}{\\cos^2\\alpha}$."
+  },
+  {
+    "id": "identitati-trigonometrice-10-08",
+    "tip": "simplu",
+    "intrebare": "Dacă $\\sin\\alpha=\\frac35$, cât este $\\cos^2\\alpha$?",
+    "variante": [
+      "$\\frac{4}{5}$",
+      "$\\frac{2}{5}$",
+      "$\\frac{16}{25}$",
+      "$\\frac{9}{25}$"
+    ],
+    "corect": 2,
+    "explicatie": "$\\cos^2\\alpha=1-\\sin^2\\alpha=1-\\frac{9}{25}=\\frac{16}{25}$."
+  },
+  {
+    "id": "identitati-trigonometrice-10-09",
+    "tip": "simplu",
+    "intrebare": "$\\sin^25x+\\cos^25x=$",
+    "variante": [
+      "$1$",
+      "$\\sin10x$",
+      "$5$",
+      "$25$"
+    ],
+    "corect": 0,
+    "explicatie": "Formula fundamentală merge pentru orice unghi."
+  },
+  {
+    "id": "identitati-trigonometrice-10-10",
+    "tip": "simplu",
+    "intrebare": "$1+\\operatorname{ctg}^2\\alpha=$",
+    "variante": [
+      "$\\sin^2\\alpha$",
+      "$\\dfrac1{\\cos^2\\alpha}$",
+      "$\\operatorname{tg}^2\\alpha$",
+      "$\\dfrac1{\\sin^2\\alpha}$"
+    ],
+    "corect": 3,
+    "explicatie": "Împărțim formula fundamentală la $\\sin^2\\alpha$."
+  },
+  {
+    "id": "identitati-trigonometrice-10-11",
+    "tip": "simplu",
+    "intrebare": "$\\operatorname{tg}\\alpha\\cdot\\cos\\alpha=$",
+    "variante": [
+      "$1$",
+      "$\\cos\\alpha$",
+      "$\\sin\\alpha$",
+      "$\\operatorname{ctg}\\alpha$"
+    ],
+    "corect": 2,
+    "explicatie": "$\\dfrac{\\sin\\alpha}{\\cos\\alpha}\\cdot\\cos\\alpha$."
+  },
+  {
+    "id": "identitati-trigonometrice-10-12",
+    "tip": "simplu",
+    "intrebare": "$\\operatorname{ctg}\\alpha\\cdot\\sin\\alpha=$",
+    "variante": [
+      "$\\operatorname{tg}\\alpha$",
+      "$1$",
+      "$\\sin\\alpha$",
+      "$\\cos\\alpha$"
+    ],
+    "corect": 3,
+    "explicatie": "$\\dfrac{\\cos\\alpha}{\\sin\\alpha}\\cdot\\sin\\alpha$."
+  },
+  {
+    "id": "identitati-trigonometrice-10-13",
+    "tip": "simplu",
+    "intrebare": "$(1-\\sin\\alpha)(1+\\sin\\alpha)=$",
+    "variante": [
+      "$1$",
+      "$\\cos^2\\alpha$",
+      "$1+\\sin^2\\alpha$",
+      "$\\sin^2\\alpha$"
+    ],
+    "corect": 1,
+    "explicatie": "$1-\\sin^2\\alpha$."
+  },
+  {
+    "id": "identitati-trigonometrice-10-14",
+    "tip": "simplu",
+    "intrebare": "Dacă $\\operatorname{tg}\\alpha=2$, atunci $\\operatorname{ctg}\\alpha=$",
+    "variante": [
+      "$\\dfrac12$",
+      "$-2$",
+      "$2$",
+      "$-\\dfrac12$"
+    ],
+    "corect": 0,
+    "explicatie": "$\\operatorname{tg}\\alpha\\cdot\\operatorname{ctg}\\alpha=1$."
+  }
+]

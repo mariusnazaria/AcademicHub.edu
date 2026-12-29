@@ -1,0 +1,264 @@
+[
+  {
+    "id": "functia-de-gradul-1-10-01",
+    "tip": "simplu",
+    "intrebare": "Funcția din grafic este:",
+    "variante": [
+      "nu se poate ști",
+      "constantă",
+      "crescătoare",
+      "descrescătoare"
+    ],
+    "corect": 2,
+    "imagine": "data/imagini/g-l1.svg",
+    "explicatie": "Dreapta urcă de la stânga la dreapta, deci funcția e crescătoare (panta e pozitivă)."
+  },
+  {
+    "id": "functia-de-gradul-1-10-02",
+    "tip": "simplu",
+    "intrebare": "În ce punct taie graficul axa $Oy$?",
+    "variante": [
+      "$(2;0)$",
+      "$(0;1)$",
+      "$(0;2)$",
+      "$(1;0)$"
+    ],
+    "corect": 1,
+    "imagine": "data/imagini/g-l1.svg",
+    "explicatie": "Graficul taie axa $Oy$ unde $x=0$. Din grafic acest punct este $(0;1)$."
+  },
+  {
+    "id": "functia-de-gradul-1-10-03",
+    "tip": "simplu",
+    "intrebare": "Cât este $f(1)$?",
+    "variante": [
+      "$3$",
+      "$-1$",
+      "$2$",
+      "$1$"
+    ],
+    "corect": 0,
+    "imagine": "data/imagini/g-l1.svg",
+    "explicatie": "Din formula $y=2x+1$ avem $f(1)=2\\cdot1+1=3$, ceea ce se vede și pe grafic la $x=1$."
+  },
+  {
+    "id": "functia-de-gradul-1-10-04",
+    "tip": "simplu",
+    "intrebare": "Funcția din grafic este:",
+    "variante": [
+      "nu se poate ști",
+      "crescătoare",
+      "constantă",
+      "descrescătoare"
+    ],
+    "corect": 3,
+    "imagine": "data/imagini/g-l2.svg",
+    "explicatie": "Dreapta coboară de la stânga la dreapta, deci funcția e descrescătoare (panta e negativă)."
+  },
+  {
+    "id": "functia-de-gradul-1-10-05",
+    "tip": "simplu",
+    "intrebare": "În ce punct taie graficul axa $Ox$ (zeroul funcției)?",
+    "variante": [
+      "$(1;0)$",
+      "$(3;0)$",
+      "$(0;3)$",
+      "$(-3;0)$"
+    ],
+    "corect": 1,
+    "imagine": "data/imagini/g-l2.svg",
+    "explicatie": "Zeroul funcției e abscisa punctului în care graficul taie axa $Ox$ (unde $y=0$). Din grafic este $x=3$."
+  },
+  {
+    "id": "functia-de-gradul-1-10-06",
+    "tip": "simplu",
+    "intrebare": "Cât este $f(1)$?",
+    "variante": [
+      "$2$",
+      "$1$",
+      "$4$",
+      "$3$"
+    ],
+    "corect": 0,
+    "imagine": "data/imagini/g-l2.svg",
+    "explicatie": "Din $y=-x+3$ obținem $f(1)=-1+3=2$."
+  },
+  {
+    "id": "functia-de-gradul-1-10-07",
+    "tip": "simplu",
+    "intrebare": "Ce semn are panta dreptei din grafic?",
+    "variante": [
+      "pozitiv",
+      "negativ",
+      "zero",
+      "nu are pantă"
+    ],
+    "corect": 1,
+    "imagine": "data/imagini/g-l3.svg",
+    "explicatie": "Dreapta coboară de la stânga la dreapta, deci panta este negativă."
+  },
+  {
+    "id": "functia-de-gradul-1-10-08",
+    "tip": "simplu",
+    "intrebare": "Prin ce punct special trece dreapta?",
+    "variante": [
+      "prin $(0;1)$",
+      "prin $(1;0)$",
+      "prin $(0;-2)$",
+      "prin origine $(0;0)$"
+    ],
+    "corect": 3,
+    "imagine": "data/imagini/g-l3.svg",
+    "explicatie": "Dreapta trece prin origine $(0;0)$, deci $b=0$ și funcția are forma $y=ax$."
+  },
+  {
+    "id": "functia-de-gradul-1-10-09",
+    "tip": "simplu",
+    "intrebare": "Funcția din grafic este:",
+    "variante": [
+      "crescătoare",
+      "nu se poate ști",
+      "descrescătoare",
+      "constantă"
+    ],
+    "corect": 0,
+    "imagine": "data/imagini/g-l5.svg",
+    "explicatie": "Dreapta urcă de la stânga la dreapta, deci funcția e crescătoare."
+  },
+  {
+    "id": "functia-de-gradul-1-10-10",
+    "tip": "simplu",
+    "intrebare": "Care este zeroul funcției?",
+    "variante": [
+      "$x=-2$",
+      "$x=1$",
+      "$x=0$",
+      "$x=2$"
+    ],
+    "corect": 3,
+    "imagine": "data/imagini/g-l5.svg",
+    "explicatie": "Zeroul se află unde graficul taie axa $Ox$. Din grafic acesta e în $x=2$."
+  },
+  {
+    "id": "functia-de-gradul-1-10-11",
+    "tip": "simplu",
+    "intrebare": "În ce punct taie graficul axa $Oy$?",
+    "variante": [
+      "$(-2;0)$",
+      "$(0;-2)$",
+      "$(2;0)$",
+      "$(0;2)$"
+    ],
+    "corect": 1,
+    "imagine": "data/imagini/g-l5.svg",
+    "explicatie": "Graficul taie axa $Oy$ (unde $x=0$) în punctul $(0;-2)$."
+  },
+  {
+    "id": "functia-de-gradul-1-10-12",
+    "tip": "simplu",
+    "intrebare": "Care dreaptă este crescătoare?",
+    "variante": [
+      "amândouă",
+      "niciuna",
+      "cea portocalie",
+      "cea albastră"
+    ],
+    "corect": 3,
+    "imagine": "data/imagini/g-l6.svg",
+    "explicatie": "Dreapta albastră urcă de la stânga la dreapta, deci ea e crescătoare. Cea portocalie coboară."
+  },
+  {
+    "id": "functia-de-gradul-1-10-13",
+    "tip": "simplu",
+    "intrebare": "Care dreaptă este descrescătoare?",
+    "variante": [
+      "cea portocalie",
+      "niciuna",
+      "cea albastră",
+      "amândouă"
+    ],
+    "corect": 0,
+    "imagine": "data/imagini/g-l6.svg",
+    "explicatie": "Dreapta portocalie coboară de la stânga la dreapta, deci ea e descrescătoare."
+  },
+  {
+    "id": "functia-de-gradul-1-10-14",
+    "tip": "simplu",
+    "intrebare": "În figură este graficul funcției $f(x)=ax+b$. Atunci:",
+    "variante": [
+      "$a>0,\\ b<0$",
+      "$a<0,\\ b>0$",
+      "$a>0,\\ b>0$",
+      "$a<0,\\ b<0$"
+    ],
+    "corect": 1,
+    "imagine": "data/imagini/g9-l_m1_2.svg",
+    "explicatie": "Dreapta coboară, deci $a<0$, și taie axa $Oy$ deasupra lui $0$, deci $b>0$."
+  },
+  {
+    "id": "functia-de-gradul-1-10-15",
+    "tip": "simplu",
+    "intrebare": "Zeroul funcției din figură este:",
+    "variante": [
+      "$0$",
+      "$1$",
+      "$2$",
+      "$-2$"
+    ],
+    "corect": 1,
+    "imagine": "data/imagini/g9-l_2_m2.svg",
+    "explicatie": "Dreapta taie axa $Ox$ în $x=1$."
+  },
+  {
+    "id": "functia-de-gradul-1-10-16",
+    "tip": "simplu",
+    "intrebare": "Panta funcției $f(x)=3x-6$ este:",
+    "variante": [
+      "$-3$",
+      "$-6$",
+      "$3$",
+      "$2$"
+    ],
+    "corect": 2,
+    "explicatie": "Panta este coeficientul lui $x$."
+  },
+  {
+    "id": "functia-de-gradul-1-10-17",
+    "tip": "simplu",
+    "intrebare": "Termenul liber al funcției $f(x)=4x-7$ este:",
+    "variante": [
+      "$-4$",
+      "$-7$",
+      "$4$",
+      "$7$"
+    ],
+    "corect": 1,
+    "explicatie": "Termenul liber se ia cu tot cu semn."
+  },
+  {
+    "id": "functia-de-gradul-1-10-18",
+    "tip": "simplu",
+    "intrebare": "Funcția $f(x)=-2x+5$ este:",
+    "variante": [
+      "constantă",
+      "descrescătoare",
+      "crescătoare"
+    ],
+    "corect": 1,
+    "explicatie": "Panta este $-2<0$."
+  },
+  {
+    "id": "functia-de-gradul-1-10-19",
+    "tip": "simplu",
+    "intrebare": "În figură este graficul funcției $f(x)=ax+b$. Atunci:",
+    "variante": [
+      "$a>0,\\ b<0$",
+      "$a<0,\\ b>0$",
+      "$a<0,\\ b<0$",
+      "$a>0,\\ b>0$"
+    ],
+    "corect": 0,
+    "imagine": "data/imagini/g9-l_1_m3.svg",
+    "explicatie": "Dreapta urcă, deci $a>0$, și taie axa $Oy$ sub $0$, deci $b<0$."
+  }
+]

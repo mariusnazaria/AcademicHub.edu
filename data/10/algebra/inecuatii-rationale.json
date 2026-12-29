@@ -1,0 +1,134 @@
+[
+  {
+    "id": "inecuatii-rationale-10-01",
+    "tip": "simplu",
+    "intrebare": "Graficul lui $y=\\frac1x$. Rezolvă $\\frac1x>0$.",
+    "variante": [
+      "$(-\\infty;0)$",
+      "$(0;+\\infty)$",
+      "$\\mathbb{R}\\setminus\\{0\\}$",
+      "$\\mathbb{R}$"
+    ],
+    "corect": 1,
+    "imagine": "data/imagini/g-ir-6.svg",
+    "explicatie": "Graficul hiperbolei e deasupra axei $Ox$ doar în dreapta axei $Oy$, adică pentru $x>0$."
+  },
+  {
+    "id": "inecuatii-rationale-10-02",
+    "tip": "simplu",
+    "intrebare": "Rezolvă $\\frac1x<0$.",
+    "variante": [
+      "$(0;+\\infty)$",
+      "$(-\\infty;0)$",
+      "$\\mathbb{R}$",
+      "$\\mathbb{R}\\setminus\\{0\\}$"
+    ],
+    "corect": 1,
+    "imagine": "data/imagini/g-ir-6.svg",
+    "explicatie": "Graficul hiperbolei e sub axa $Ox$ doar pentru $x<0$ (ramura din stânga)."
+  },
+  {
+    "id": "inecuatii-rationale-10-03",
+    "tip": "simplu",
+    "intrebare": "DVA pentru $\\dfrac{x-1}{x+4}>0$ este:",
+    "variante": [
+      "$\\mathbb R\\setminus\\{4\\}$",
+      "$\\mathbb R\\setminus\\{-4\\}$",
+      "$\\mathbb R\\setminus\\{-4;1\\}$",
+      "$\\mathbb R\\setminus\\{1\\}$"
+    ],
+    "corect": 1,
+    "explicatie": "Numitorul nu poate fi $0$."
+  },
+  {
+    "id": "inecuatii-rationale-10-04",
+    "tip": "simplu",
+    "intrebare": "DVA pentru $\\dfrac3{x^2-4}<1$ este:",
+    "variante": [
+      "$\\mathbb R\\setminus\\{2\\}$",
+      "$(2;+\\infty)$",
+      "$\\mathbb R\\setminus\\{4\\}$",
+      "$\\mathbb R\\setminus\\{-2;2\\}$"
+    ],
+    "corect": 3,
+    "explicatie": "$x^2\\neq4$."
+  },
+  {
+    "id": "inecuatii-rationale-10-05",
+    "tip": "simplu",
+    "intrebare": "$\\dfrac5{x-3}>0$ înseamnă:",
+    "variante": [
+      "$x<3$",
+      "$x\\geq3$",
+      "$x>3$",
+      "$x>5$"
+    ],
+    "corect": 2,
+    "explicatie": "Numărătorul este pozitiv, deci și numitorul trebuie să fie pozitiv."
+  },
+  {
+    "id": "inecuatii-rationale-10-06",
+    "tip": "simplu",
+    "intrebare": "$\\dfrac{-2}{x+1}>0$ înseamnă:",
+    "variante": [
+      "$x<-1$",
+      "$x>1$",
+      "$x>-1$",
+      "$x<1$"
+    ],
+    "corect": 0,
+    "explicatie": "Numărătorul este negativ, deci și numitorul trebuie să fie negativ."
+  },
+  {
+    "id": "inecuatii-rationale-10-07",
+    "tip": "simplu",
+    "intrebare": "$\\dfrac4{x-7}<0$ înseamnă:",
+    "variante": [
+      "$x>7$",
+      "$x<7$",
+      "$x\\leq7$",
+      "$x<4$"
+    ],
+    "corect": 1,
+    "explicatie": "Numitorul trebuie să fie negativ."
+  },
+  {
+    "id": "inecuatii-rationale-10-08",
+    "tip": "simplu",
+    "intrebare": "$\\dfrac{x-2}{x^2+1}>0$ înseamnă:",
+    "variante": [
+      "$x>2$",
+      "$x<2$",
+      "$x\\geq2$",
+      "$x>-1$"
+    ],
+    "corect": 0,
+    "explicatie": "Numitorul este mereu pozitiv."
+  },
+  {
+    "id": "inecuatii-rationale-10-09",
+    "tip": "simplu",
+    "intrebare": "$\\dfrac{x+5}{x^2+3}<0$ înseamnă:",
+    "variante": [
+      "$x>-5$",
+      "$x\\leq-5$",
+      "$x<5$",
+      "$x<-5$"
+    ],
+    "corect": 3,
+    "explicatie": "Numitorul este mereu pozitiv."
+  },
+  {
+    "id": "inecuatii-rationale-10-10",
+    "tip": "simplu",
+    "intrebare": "$\\dfrac{x-1}4\\geq0$ înseamnă:",
+    "variante": [
+      "$x\\geq1$",
+      "$x\\leq1$",
+      "$x\\geq4$",
+      "$x>1$"
+    ],
+    "corect": 0,
+    "explicatie": "Numitorul $4$ este pozitiv."
+  }
+]

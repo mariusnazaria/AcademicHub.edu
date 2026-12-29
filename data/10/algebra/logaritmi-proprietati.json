@@ -1,0 +1,184 @@
+[
+  {
+    "id": "logaritmi-proprietati-10-01",
+    "tip": "simplu",
+    "intrebare": "Cât este $\\log_a(bc)$?",
+    "variante": [
+      "$\\log_a(b+c)$",
+      "$\\log_ab-\\log_ac$",
+      "$\\log_ab\\cdot\\log_ac$",
+      "$\\log_ab+\\log_ac$"
+    ],
+    "corect": 3,
+    "explicatie": "Logaritmul unui produs este suma logaritmilor: $\\log_a(bc)=\\log_ab+\\log_ac$."
+  },
+  {
+    "id": "logaritmi-proprietati-10-02",
+    "tip": "simplu",
+    "intrebare": "Cât este $\\log_a\\frac bc$?",
+    "variante": [
+      "$\\log_ab+\\log_ac$",
+      "$\\log_ab-\\log_ac$",
+      "$\\log_ab:c$",
+      "$\\frac{\\log_ab}{\\log_ac}$"
+    ],
+    "corect": 1,
+    "explicatie": "Logaritmul unui cât este diferența logaritmilor: $\\log_a\\frac bc=\\log_ab-\\log_ac$."
+  },
+  {
+    "id": "logaritmi-proprietati-10-03",
+    "tip": "simplu",
+    "intrebare": "Cât este $\\log_ab^n$?",
+    "variante": [
+      "$b\\log_an$",
+      "$\\log_ab+n$",
+      "$(\\log_ab)^n$",
+      "$n\\log_ab$"
+    ],
+    "corect": 3,
+    "explicatie": "Exponentul argumentului iese în fața logaritmului: $\\log_ab^n=n\\log_ab$."
+  },
+  {
+    "id": "logaritmi-proprietati-10-04",
+    "tip": "simplu",
+    "intrebare": "$\\log_ab\\cdot\\log_ba=$",
+    "variante": [
+      "$1$",
+      "$ab$",
+      "$0$",
+      "$\\log_a1$"
+    ],
+    "corect": 0,
+    "explicatie": "$\\log_ba=\\dfrac1{\\log_ab}$."
+  },
+  {
+    "id": "logaritmi-proprietati-10-05",
+    "tip": "simplu",
+    "intrebare": "$\\log_{a^n}b=$",
+    "variante": [
+      "$\\dfrac1n\\log_ab$",
+      "$n\\log_ab$",
+      "$\\log_ab-n$",
+      "$\\log_ab^n$"
+    ],
+    "corect": 0,
+    "explicatie": "Exponentul bazei iese ca $\\dfrac1n$."
+  },
+  {
+    "id": "logaritmi-proprietati-10-06",
+    "tip": "simplu",
+    "intrebare": "$\\log_62+\\log_63=$",
+    "variante": [
+      "$1$",
+      "$6$",
+      "$\\log_65$",
+      "$0$"
+    ],
+    "corect": 0,
+    "explicatie": "$\\log_6(2\\cdot3)=\\log_66$."
+  },
+  {
+    "id": "logaritmi-proprietati-10-07",
+    "tip": "simplu",
+    "intrebare": "$\\lg4+\\lg25=$",
+    "variante": [
+      "$10$",
+      "$2$",
+      "$100$",
+      "$\\lg29$"
+    ],
+    "corect": 1,
+    "explicatie": "$\\lg(4\\cdot25)=\\lg100$."
+  },
+  {
+    "id": "logaritmi-proprietati-10-08",
+    "tip": "simplu",
+    "intrebare": "$\\log_520-\\log_54=$",
+    "variante": [
+      "$\\log_516$",
+      "$1$",
+      "$16$",
+      "$5$"
+    ],
+    "corect": 1,
+    "explicatie": "$\\log_5\\dfrac{20}4=\\log_55$."
+  },
+  {
+    "id": "logaritmi-proprietati-10-09",
+    "tip": "simplu",
+    "intrebare": "$\\log_240-\\log_25=$",
+    "variante": [
+      "$3$",
+      "$35$",
+      "$\\log_235$",
+      "$8$"
+    ],
+    "corect": 0,
+    "explicatie": "$\\log_28=3$."
+  },
+  {
+    "id": "logaritmi-proprietati-10-10",
+    "tip": "simplu",
+    "intrebare": "$\\log_32^5=$",
+    "variante": [
+      "$\\log_310$",
+      "$\\dfrac15\\log_32$",
+      "$2\\log_35$",
+      "$5\\log_32$"
+    ],
+    "corect": 3,
+    "explicatie": "Exponentul trece în fața logaritmului."
+  },
+  {
+    "id": "logaritmi-proprietati-10-11",
+    "tip": "simplu",
+    "intrebare": "$\\log_2\\sqrt2=$",
+    "variante": [
+      "$1$",
+      "$2$",
+      "$\\dfrac12$",
+      "$\\sqrt2$"
+    ],
+    "corect": 2,
+    "explicatie": "$\\sqrt2=2^{\\frac12}$."
+  },
+  {
+    "id": "logaritmi-proprietati-10-12",
+    "tip": "simplu",
+    "intrebare": "$3\\log_a2=$",
+    "variante": [
+      "$\\log_a6$",
+      "$\\log_a5$",
+      "$\\log_a9$",
+      "$\\log_a8$"
+    ],
+    "corect": 3,
+    "explicatie": "$3\\log_a2=\\log_a2^3$."
+  },
+  {
+    "id": "logaritmi-proprietati-10-13",
+    "tip": "simplu",
+    "intrebare": "$\\log_ax+\\log_ay-\\log_az=$",
+    "variante": [
+      "$\\log_axyz$",
+      "$\\log_a(x+y-z)$",
+      "$\\log_a\\dfrac{xy}z$",
+      "$\\log_a\\dfrac z{xy}$"
+    ],
+    "corect": 2,
+    "explicatie": "Plus înseamnă înmulțire, minus înseamnă împărțire."
+  },
+  {
+    "id": "logaritmi-proprietati-10-14",
+    "tip": "simplu",
+    "intrebare": "$\\log_85$ scris în baza $2$ este:",
+    "variante": [
+      "$\\dfrac{\\log_25}{\\log_28}$",
+      "$\\log_25\\cdot\\log_28$",
+      "$\\log_25-\\log_28$",
+      "$\\dfrac{\\log_28}{\\log_25}$"
+    ],
+    "corect": 0,
+    "explicatie": "$\\log_ab=\\dfrac{\\log_cb}{\\log_ca}$."
+  }
+]

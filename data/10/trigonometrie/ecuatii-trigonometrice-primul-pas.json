@@ -1,0 +1,210 @@
+[
+  {
+    "id": "ecuatii-trigonometrice-primul-pas-10-01",
+    "tip": "simplu",
+    "intrebare": "La $2\\sin^2x+5\\sin x+2=0$, ce substituție folosim?",
+    "variante": [
+      "$t=\\sin x$",
+      "$t=x^2$",
+      "$t=\\cos x$",
+      "$t=2x$"
+    ],
+    "corect": 0,
+    "explicatie": "Ecuația conține doar $\\sin x$ (și $\\sin^2x$), deci notăm $t=\\sin x$ și obținem $2t^2+5t+2=0$."
+  },
+  {
+    "id": "ecuatii-trigonometrice-primul-pas-10-02",
+    "tip": "simplu",
+    "intrebare": "La o ecuație omogenă de gradul $2$ împărțim la:",
+    "variante": [
+      "$x$",
+      "$\\sin x$",
+      "$1$",
+      "$\\cos^2x$"
+    ],
+    "corect": 3,
+    "explicatie": "Împărțim la $\\cos^2x$ și obținem o ecuație de gradul $2$ în $\\operatorname{tg}x$ (după verificarea cazului $\\cos x=0$)."
+  },
+  {
+    "id": "ecuatii-trigonometrice-primul-pas-10-03",
+    "tip": "simplu",
+    "intrebare": "Din $\\sin x+\\cos x=0$, împărțind la $\\cos x$, obținem:",
+    "variante": [
+      "$\\operatorname{ctg}x=1$",
+      "$\\operatorname{tg}x=-1$",
+      "$\\operatorname{tg}x=1$",
+      "$\\operatorname{tg}x=0$"
+    ],
+    "corect": 1,
+    "explicatie": "Din $\\sin x=-\\cos x$, împărțind la $\\cos x\\neq0$, obținem $\\operatorname{tg}x=-1$."
+  },
+  {
+    "id": "ecuatii-trigonometrice-primul-pas-10-04",
+    "tip": "simplu",
+    "intrebare": "La $\\sin^2x=\\cos x$, cum avem o singură funcție?",
+    "variante": [
+      "$\\sin^2x=2\\cos x$",
+      "$\\sin^2x=1-\\cos^2x$",
+      "$\\sin^2x=1+\\cos^2x$",
+      "$\\sin^2x=\\cos^2x-1$"
+    ],
+    "corect": 1,
+    "explicatie": "Din $\\sin^2x+\\cos^2x=1$ rezultă $\\sin^2x=1-\\cos^2x$, și ecuația rămâne doar cu $\\cos x$."
+  },
+  {
+    "id": "ecuatii-trigonometrice-primul-pas-10-05",
+    "tip": "simplu",
+    "intrebare": "Dacă ecuația conține $\\sin2x$, primul pas poate fi:",
+    "variante": [
+      "$\\sin2x=\\sin^2x$",
+      "$\\sin2x=\\cos^2x$",
+      "$\\sin2x=2\\sin x\\cos x$",
+      "$\\sin2x=2\\sin x$"
+    ],
+    "corect": 2,
+    "explicatie": "$\\sin2x=2\\sin x\\cos x$ aduce ecuația la $\\sin x$ și $\\cos x$ (unghi simplu $x$), ceea ce permite să o rezolvăm."
+  },
+  {
+    "id": "ecuatii-trigonometrice-primul-pas-10-06",
+    "tip": "simplu",
+    "intrebare": "Cum se rezolvă $A\\cdot B=0$?",
+    "variante": [
+      "$A+B=0$",
+      "$A=0$ și $B=0$",
+      "$A=0$ sau $B=0$",
+      "$A=B$"
+    ],
+    "corect": 2,
+    "explicatie": "Un produs este $0$ când cel puțin un factor este $0$: $A=0$ sau $B=0$."
+  },
+  {
+    "id": "ecuatii-trigonometrice-primul-pas-10-07",
+    "tip": "simplu",
+    "intrebare": "La $2\\cos^2x-3\\cos x+1=0$ notăm:",
+    "variante": [
+      "$t=2\\cos x$",
+      "$t=\\sin x$",
+      "$t=\\cos x$",
+      "$t=\\cos^2x$"
+    ],
+    "corect": 2,
+    "explicatie": "Obținem $2t^2-3t+1=0$."
+  },
+  {
+    "id": "ecuatii-trigonometrice-primul-pas-10-08",
+    "tip": "simplu",
+    "intrebare": "La $\\sin^2x+3\\cos x-3=0$ înlocuim:",
+    "variante": [
+      "$\\sin^2x=1-\\cos^2x$",
+      "$\\sin^2x=\\cos2x$",
+      "$\\sin^2x=1+\\cos^2x$",
+      "$\\cos x=1-\\sin x$"
+    ],
+    "corect": 0,
+    "explicatie": "Rămâne o singură funcție: $\\cos x$."
+  },
+  {
+    "id": "ecuatii-trigonometrice-primul-pas-10-09",
+    "tip": "simplu",
+    "intrebare": "La $\\operatorname{tg}^2x-4\\operatorname{tg}x+3=0$ notăm:",
+    "variante": [
+      "$t=\\operatorname{tg}^2x$",
+      "$t=\\cos x$",
+      "$t=\\operatorname{tg}x$",
+      "$t=4\\operatorname{tg}x$"
+    ],
+    "corect": 2,
+    "explicatie": "Obținem $t^2-4t+3=0$."
+  },
+  {
+    "id": "ecuatii-trigonometrice-primul-pas-10-10",
+    "tip": "simplu",
+    "intrebare": "La $2\\cos^2x+5\\sin x-4=0$ înlocuim:",
+    "variante": [
+      "$\\cos^2x=\\sin2x$",
+      "$\\cos^2x=1+\\sin^2x$",
+      "$\\sin x=1-\\cos x$",
+      "$\\cos^2x=1-\\sin^2x$"
+    ],
+    "corect": 3,
+    "explicatie": "Rămâne o singură funcție: $\\sin x$."
+  },
+  {
+    "id": "ecuatii-trigonometrice-primul-pas-10-11",
+    "tip": "simplu",
+    "intrebare": "La $\\cos2x+\\sin x=0$ înlocuim:",
+    "variante": [
+      "$\\cos2x=1-2\\sin^2x$",
+      "$\\cos2x=2\\cos^2x-1$",
+      "$\\cos2x=2\\cos x$",
+      "$\\cos2x=1+2\\sin^2x$"
+    ],
+    "corect": 0,
+    "explicatie": "Alegem forma cu $\\sin x$, ca să avem o singură funcție."
+  },
+  {
+    "id": "ecuatii-trigonometrice-primul-pas-10-12",
+    "tip": "simplu",
+    "intrebare": "La $\\cos2x+3\\cos x+2=0$ înlocuim:",
+    "variante": [
+      "$\\cos2x=2\\cos x$",
+      "$\\cos2x=1-2\\sin^2x$",
+      "$\\cos2x=2\\cos^2x-1$",
+      "$\\cos2x=2\\cos^2x+1$"
+    ],
+    "corect": 2,
+    "explicatie": "Alegem forma cu $\\cos x$, ca să avem o singură funcție."
+  },
+  {
+    "id": "ecuatii-trigonometrice-primul-pas-10-13",
+    "tip": "simplu",
+    "intrebare": "La $3\\sin^2x-\\sin x=0$ scoatem factorul comun:",
+    "variante": [
+      "$\\sin x(3-\\sin x)=0$",
+      "$\\sin x(3\\sin x+1)=0$",
+      "$\\sin x(3\\sin x-1)=0$",
+      "$3\\sin x(\\sin x-1)=0$"
+    ],
+    "corect": 2,
+    "explicatie": "$\\sin x$ apare în ambii termeni."
+  },
+  {
+    "id": "ecuatii-trigonometrice-primul-pas-10-14",
+    "tip": "simplu",
+    "intrebare": "La $\\sin2x-\\cos x=0$ obținem:",
+    "variante": [
+      "$\\sin x(2-\\cos x)=0$",
+      "$\\cos x(2\\sin x-1)=0$",
+      "$\\cos x(\\sin x-1)=0$",
+      "$\\cos x(2\\sin x+1)=0$"
+    ],
+    "corect": 1,
+    "explicatie": "$\\sin2x=2\\sin x\\cos x$, apoi scoatem $\\cos x$."
+  },
+  {
+    "id": "ecuatii-trigonometrice-primul-pas-10-15",
+    "tip": "simplu",
+    "intrebare": "Din $\\sin x=\\cos x$, împărțind la $\\cos x$, obținem:",
+    "variante": [
+      "$\\operatorname{tg}x=-1$",
+      "$\\operatorname{ctg}x=0$",
+      "$\\operatorname{tg}x=1$",
+      "$\\operatorname{tg}x=0$"
+    ],
+    "corect": 2,
+    "explicatie": "$\\dfrac{\\sin x}{\\cos x}=\\operatorname{tg}x$."
+  },
+  {
+    "id": "ecuatii-trigonometrice-primul-pas-10-16",
+    "tip": "simplu",
+    "intrebare": "Din $\\sin x=\\sqrt3\\cos x$, împărțind la $\\cos x$, obținem:",
+    "variante": [
+      "$\\operatorname{tg}x=-\\sqrt3$",
+      "$\\operatorname{tg}x=\\dfrac{\\sqrt3}3$",
+      "$\\operatorname{ctg}x=\\sqrt3$",
+      "$\\operatorname{tg}x=\\sqrt3$"
+    ],
+    "corect": 3,
+    "explicatie": "$\\dfrac{\\sin x}{\\cos x}=\\operatorname{tg}x$."
+  }
+]

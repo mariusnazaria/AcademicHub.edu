@@ -1,0 +1,171 @@
+[
+  {
+    "id": "linii-importante-in-triunghi-10-01",
+    "tip": "simplu",
+    "intrebare": "Ce unește mediana?",
+    "variante": [
+      "două vârfuri",
+      "vârful cu mijlocul laturii opuse",
+      "mijloacele a două laturi",
+      "vârful cu latura opusă, perpendicular"
+    ],
+    "corect": 1,
+    "explicatie": "Mediana este segmentul care unește un vârf cu mijlocul laturii opuse."
+  },
+  {
+    "id": "linii-importante-in-triunghi-10-02",
+    "tip": "simplu",
+    "intrebare": "Ce este înălțimea triunghiului?",
+    "variante": [
+      "perpendiculara din vârf pe latura opusă",
+      "bisectoarea unghiului",
+      "segmentul spre mijlocul laturii",
+      "latura cea mai mare"
+    ],
+    "corect": 0,
+    "explicatie": "Înălțimea pornește dintr-un vârf și cade perpendicular pe latura opusă (sau pe prelungirea ei)."
+  },
+  {
+    "id": "linii-importante-in-triunghi-10-03",
+    "tip": "simplu",
+    "intrebare": "Ce unește linia mijlocie?",
+    "variante": [
+      "vârful cu baza, perpendicular",
+      "două vârfuri",
+      "mijloacele a două laturi",
+      "vârful cu mijlocul laturii opuse"
+    ],
+    "corect": 2,
+    "explicatie": "Linia mijlocie unește mijloacele a două laturi ale triunghiului."
+  },
+  {
+    "id": "linii-importante-in-triunghi-10-04",
+    "tip": "simplu",
+    "intrebare": "Linia mijlocie este egală cu:",
+    "variante": [
+      "dublul laturii paralele",
+      "un sfert din latura paralelă",
+      "jumătate din latura paralelă cu ea",
+      "latura paralelă cu ea"
+    ],
+    "corect": 2,
+    "explicatie": "Linia mijlocie este jumătate din a treia latură, cea cu care este paralelă."
+  },
+  {
+    "id": "linii-importante-in-triunghi-10-05",
+    "tip": "simplu",
+    "intrebare": "Baza unui triunghi este $10$. Cât este linia mijlocie paralelă cu ea?",
+    "variante": [
+      "$10$",
+      "$20$",
+      "$5$",
+      "$2{,}5$"
+    ],
+    "corect": 2,
+    "explicatie": "Linia mijlocie este jumătate din latura paralelă: $\\frac{10}{2}=5$."
+  },
+  {
+    "id": "linii-importante-in-triunghi-10-06",
+    "tip": "simplu",
+    "intrebare": "În ce raport împarte centrul de greutate $G$ mediana (de la vârf)?",
+    "variante": [
+      "$1:2$",
+      "$1:1$",
+      "$2:1$",
+      "$3:1$"
+    ],
+    "corect": 2,
+    "explicatie": "Centrul de greutate se află la două treimi de vârf, deci vârful-$G$ este dublul lui $G$-mijloc: raportul este $2:1$."
+  },
+  {
+    "id": "linii-importante-in-triunghi-10-07",
+    "tip": "simplu",
+    "intrebare": "Centrul de greutate este intersecția:",
+    "variante": [
+      "bisectoarelor",
+      "medianelor",
+      "mediatoarelor",
+      "înălțimilor"
+    ],
+    "corect": 1,
+    "explicatie": "Centrul de greutate $G$ este punctul în care se intersectează cele trei mediane ale triunghiului."
+  },
+  {
+    "id": "linii-importante-in-triunghi-10-08",
+    "tip": "simplu",
+    "intrebare": "Mediatoarea unui segment trece prin:",
+    "variante": [
+      "mijlocul segmentului",
+      "vârful triunghiului",
+      "centrul de greutate",
+      "un capăt al segmentului"
+    ],
+    "corect": 0,
+    "explicatie": "Este perpendiculara dusă prin mijloc."
+  },
+  {
+    "id": "linii-importante-in-triunghi-10-09",
+    "tip": "simplu",
+    "intrebare": "Bisectoarea împarte unghiul în:",
+    "variante": [
+      "trei unghiuri egale",
+      "două unghiuri suplementare",
+      "două unghiuri egale",
+      "două unghiuri drepte"
+    ],
+    "corect": 2,
+    "explicatie": "De aici vine numele: taie în două."
+  },
+  {
+    "id": "linii-importante-in-triunghi-10-10",
+    "tip": "simplu",
+    "intrebare": "Ortocentrul este intersecția:",
+    "variante": [
+      "mediatoarelor",
+      "bisectoarelor",
+      "înălțimilor",
+      "medianelor"
+    ],
+    "corect": 2,
+    "explicatie": "Înălțimile sunt perpendiculare pe laturi."
+  },
+  {
+    "id": "linii-importante-in-triunghi-10-11",
+    "tip": "simplu",
+    "intrebare": "Mediana din $A$ are lungimea $9$. Distanța de la $A$ la centrul de greutate este:",
+    "variante": [
+      "$4{,}5$",
+      "$3$",
+      "$6$",
+      "$9$"
+    ],
+    "corect": 2,
+    "explicatie": "Două treimi din mediană."
+  },
+  {
+    "id": "linii-importante-in-triunghi-10-12",
+    "tip": "simplu",
+    "intrebare": "Mediana din $A$ are lungimea $12$. Distanța de la centrul de greutate la latura opusă, pe mediană, este:",
+    "variante": [
+      "$8$",
+      "$6$",
+      "$4$",
+      "$3$"
+    ],
+    "corect": 2,
+    "explicatie": "O treime din mediană."
+  },
+  {
+    "id": "linii-importante-in-triunghi-10-13",
+    "tip": "simplu",
+    "intrebare": "Mediana dusă din vârful unghiului drept este egală cu:",
+    "variante": [
+      "o catetă",
+      "jumătate din ipotenuză",
+      "o treime din ipotenuză",
+      "ipotenuza"
+    ],
+    "corect": 1,
+    "explicatie": "$m=\\dfrac c2$."
+  }
+]

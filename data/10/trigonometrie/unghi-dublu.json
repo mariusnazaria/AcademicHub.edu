@@ -1,0 +1,236 @@
+[
+  {
+    "id": "unghi-dublu-10-01",
+    "tip": "simplu",
+    "intrebare": "Cât este $\\sin2\\alpha$?",
+    "variante": [
+      "$2\\sin\\alpha$",
+      "$2\\sin\\alpha\\cos\\alpha$",
+      "$\\sin^2\\alpha-\\cos^2\\alpha$",
+      "$\\sin\\alpha+\\cos\\alpha$"
+    ],
+    "corect": 1,
+    "explicatie": "Formula unghiului dublu: $\\sin2\\alpha=2\\sin\\alpha\\cos\\alpha$."
+  },
+  {
+    "id": "unghi-dublu-10-02",
+    "tip": "simplu",
+    "intrebare": "Care este forma principală a lui $\\cos2\\alpha$?",
+    "variante": [
+      "$\\cos^2\\alpha-\\sin^2\\alpha$",
+      "$2\\cos\\alpha$",
+      "$\\cos^2\\alpha+\\sin^2\\alpha$",
+      "$\\sin^2\\alpha-\\cos^2\\alpha$"
+    ],
+    "corect": 0,
+    "explicatie": "Forma principală este $\\cos2\\alpha=\\cos^2\\alpha-\\sin^2\\alpha$ (din $\\cos(\\alpha+\\alpha)$)."
+  },
+  {
+    "id": "unghi-dublu-10-03",
+    "tip": "simplu",
+    "intrebare": "Cât este $\\cos2\\alpha$ doar cu $\\cos\\alpha$?",
+    "variante": [
+      "$\\cos^2\\alpha-1$",
+      "$2\\cos\\alpha-1$",
+      "$1-2\\cos^2\\alpha$",
+      "$2\\cos^2\\alpha-1$"
+    ],
+    "corect": 3,
+    "explicatie": "Înlocuim $\\sin^2\\alpha=1-\\cos^2\\alpha$ în $\\cos^2\\alpha-\\sin^2\\alpha$ și obținem $2\\cos^2\\alpha-1$."
+  },
+  {
+    "id": "unghi-dublu-10-04",
+    "tip": "simplu",
+    "intrebare": "Cât este $\\cos2\\alpha$ doar cu $\\sin\\alpha$?",
+    "variante": [
+      "$2\\sin\\alpha-1$",
+      "$1-2\\sin^2\\alpha$",
+      "$2\\sin^2\\alpha-1$",
+      "$1-\\sin^2\\alpha$"
+    ],
+    "corect": 1,
+    "explicatie": "Înlocuim $\\cos^2\\alpha=1-\\sin^2\\alpha$ în $\\cos^2\\alpha-\\sin^2\\alpha$ și obținem $1-2\\sin^2\\alpha$."
+  },
+  {
+    "id": "unghi-dublu-10-05",
+    "tip": "simplu",
+    "intrebare": "Cât este $\\sin^2\\alpha$ prin $\\cos2\\alpha$?",
+    "variante": [
+      "$\\frac{1+\\cos2\\alpha}{2}$",
+      "$\\frac{1-\\cos2\\alpha}{2}$",
+      "$\\frac{\\cos2\\alpha}{2}$",
+      "$1-\\cos2\\alpha$"
+    ],
+    "corect": 1,
+    "explicatie": "Din $\\cos2\\alpha=1-2\\sin^2\\alpha$ rezultă $\\sin^2\\alpha=\\frac{1-\\cos2\\alpha}{2}$."
+  },
+  {
+    "id": "unghi-dublu-10-06",
+    "tip": "simplu",
+    "intrebare": "Cât este $\\cos^2\\alpha$ prin $\\cos2\\alpha$?",
+    "variante": [
+      "$\\frac{1-\\cos2\\alpha}{2}$",
+      "$\\frac{\\cos2\\alpha}{2}$",
+      "$\\frac{1+\\cos2\\alpha}{2}$",
+      "$1+\\cos2\\alpha$"
+    ],
+    "corect": 2,
+    "explicatie": "Din $\\cos2\\alpha=2\\cos^2\\alpha-1$ rezultă $\\cos^2\\alpha=\\frac{1+\\cos2\\alpha}{2}$."
+  },
+  {
+    "id": "unghi-dublu-10-07",
+    "tip": "simplu",
+    "intrebare": "Cât este $(\\sin x+\\cos x)^2$?",
+    "variante": [
+      "$1-\\sin2x$",
+      "$1+\\sin2x$",
+      "$1$",
+      "$\\sin^2x+\\cos^2x+2$"
+    ],
+    "corect": 1,
+    "explicatie": "$(\\sin x+\\cos x)^2=\\sin^2x+\\cos^2x+2\\sin x\\cos x=1+\\sin2x$."
+  },
+  {
+    "id": "unghi-dublu-10-08",
+    "tip": "simplu",
+    "intrebare": "Cât este $(\\sin x-\\cos x)^2$?",
+    "variante": [
+      "$-1$",
+      "$1+\\sin2x$",
+      "$1-\\sin2x$",
+      "$1$"
+    ],
+    "corect": 2,
+    "explicatie": "$(\\sin x-\\cos x)^2=\\sin^2x+\\cos^2x-2\\sin x\\cos x=1-\\sin2x$."
+  },
+  {
+    "id": "unghi-dublu-10-09",
+    "tip": "simplu",
+    "intrebare": "Cât este $\\sin x\\cos x$?",
+    "variante": [
+      "$\\frac{\\cos2x}{2}$",
+      "$2\\sin2x$",
+      "$\\sin2x$",
+      "$\\frac{\\sin2x}{2}$"
+    ],
+    "corect": 3,
+    "explicatie": "Din $\\sin2x=2\\sin x\\cos x$ rezultă $\\sin x\\cos x=\\frac{\\sin2x}{2}$."
+  },
+  {
+    "id": "unghi-dublu-10-10",
+    "tip": "simplu",
+    "intrebare": "Cât este $\\operatorname{tg}2x$?",
+    "variante": [
+      "$2\\operatorname{tg}x$",
+      "$\\frac{\\operatorname{tg}x}{1-\\operatorname{tg}^2x}$",
+      "$\\frac{2\\operatorname{tg}x}{1-\\operatorname{tg}^2x}$",
+      "$\\frac{2\\operatorname{tg}x}{1+\\operatorname{tg}^2x}$"
+    ],
+    "corect": 2,
+    "explicatie": "Cu $a=b=x$ în formula sumei: $\\operatorname{tg}2x=\\frac{2\\operatorname{tg}x}{1-\\operatorname{tg}^2x}$."
+  },
+  {
+    "id": "unghi-dublu-10-11",
+    "tip": "simplu",
+    "intrebare": "Dacă $\\sin x=\\frac35$ și $\\cos x=\\frac45$, cât este $\\sin2x$?",
+    "variante": [
+      "$\\frac{6}{5}$",
+      "$\\frac{24}{25}$",
+      "$\\frac{12}{25}$",
+      "$\\frac{7}{25}$"
+    ],
+    "corect": 1,
+    "explicatie": "$\\sin2x=2\\sin x\\cos x=2\\cdot\\frac35\\cdot\\frac45=\\frac{24}{25}$."
+  },
+  {
+    "id": "unghi-dublu-10-12",
+    "tip": "simplu",
+    "intrebare": "Dacă $\\sin x=\\frac35$ și $\\cos x=\\frac45$, cât este $\\cos2x$?",
+    "variante": [
+      "$\\frac{7}{25}$",
+      "$1$",
+      "$-\\frac{7}{25}$",
+      "$\\frac{24}{25}$"
+    ],
+    "corect": 0,
+    "explicatie": "$\\cos2x=\\cos^2x-\\sin^2x=\\frac{16}{25}-\\frac{9}{25}=\\frac{7}{25}$."
+  },
+  {
+    "id": "unghi-dublu-10-13",
+    "tip": "simplu",
+    "intrebare": "$2\\sin15^\\circ\\cos15^\\circ=$",
+    "variante": [
+      "$\\dfrac{\\sqrt3}2$",
+      "$\\dfrac12$",
+      "$1$",
+      "$\\dfrac14$"
+    ],
+    "corect": 1,
+    "explicatie": "$\\sin(2\\cdot15^\\circ)=\\sin30^\\circ$."
+  },
+  {
+    "id": "unghi-dublu-10-14",
+    "tip": "simplu",
+    "intrebare": "$2\\sin3x\\cos3x=$",
+    "variante": [
+      "$\\sin3x$",
+      "$2\\sin6x$",
+      "$\\sin6x$",
+      "$\\cos6x$"
+    ],
+    "corect": 2,
+    "explicatie": "$2\\sin\\alpha\\cos\\alpha=\\sin2\\alpha$, cu $\\alpha=3x$."
+  },
+  {
+    "id": "unghi-dublu-10-15",
+    "tip": "simplu",
+    "intrebare": "$\\cos^24x-\\sin^24x=$",
+    "variante": [
+      "$\\cos4x$",
+      "$\\sin8x$",
+      "$\\cos8x$",
+      "$1$"
+    ],
+    "corect": 2,
+    "explicatie": "$\\cos^2\\alpha-\\sin^2\\alpha=\\cos2\\alpha$, cu $\\alpha=4x$."
+  },
+  {
+    "id": "unghi-dublu-10-16",
+    "tip": "simplu",
+    "intrebare": "$\\cos^215^\\circ-\\sin^215^\\circ=$",
+    "variante": [
+      "$1$",
+      "$\\dfrac{\\sqrt3}2$",
+      "$\\dfrac12$",
+      "$\\dfrac{\\sqrt2}2$"
+    ],
+    "corect": 1,
+    "explicatie": "$\\cos30^\\circ$."
+  },
+  {
+    "id": "unghi-dublu-10-17",
+    "tip": "simplu",
+    "intrebare": "$1-2\\sin^230^\\circ=$",
+    "variante": [
+      "$\\dfrac{\\sqrt3}2$",
+      "$0$",
+      "$\\dfrac12$",
+      "$1$"
+    ],
+    "corect": 2,
+    "explicatie": "$\\cos60^\\circ$."
+  },
+  {
+    "id": "unghi-dublu-10-18",
+    "tip": "simplu",
+    "intrebare": "$\\sin4x=$",
+    "variante": [
+      "$2\\sin2x\\cos2x$",
+      "$2\\sin4x\\cos4x$",
+      "$4\\sin x\\cos x$",
+      "$4\\sin x$"
+    ],
+    "corect": 0,
+    "explicatie": "$\\sin2\\alpha$, cu $\\alpha=2x$."
+  }
+]

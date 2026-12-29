@@ -1,0 +1,160 @@
+[
+  {
+    "id": "functia-exponentiala-10-01",
+    "tip": "simplu",
+    "intrebare": "Funcția din figură este:",
+    "variante": [
+      "$f(x)=\\left(\\dfrac12\\right)^x$",
+      "$f(x)=\\log_2x$",
+      "$f(x)=x^2$",
+      "$f(x)=2^x$"
+    ],
+    "corect": 3,
+    "imagine": "data/imagini/g10-e_2.svg",
+    "explicatie": "Trece prin $(0;1)$, $(1;2)$ și $(2;4)$."
+  },
+  {
+    "id": "functia-exponentiala-10-02",
+    "tip": "simplu",
+    "intrebare": "Funcția din figură este:",
+    "variante": [
+      "$f(x)=2^x$",
+      "$f(x)=-2^x$",
+      "$f(x)=x^2$",
+      "$f(x)=\\left(\\dfrac12\\right)^x$"
+    ],
+    "corect": 3,
+    "imagine": "data/imagini/g10-e_0p5.svg",
+    "explicatie": "Trece prin $(0;1)$, $(-1;2)$ și $(-2;4)$."
+  },
+  {
+    "id": "functia-exponentiala-10-03",
+    "tip": "simplu",
+    "intrebare": "Funcția $f(x)=a^x$ din figură are:",
+    "variante": [
+      "$a>1$",
+      "$0<a<1$",
+      "$a=1$",
+      "$a<0$"
+    ],
+    "corect": 0,
+    "imagine": "data/imagini/g10-e_2.svg",
+    "explicatie": "Graficul urcă."
+  },
+  {
+    "id": "functia-exponentiala-10-04",
+    "tip": "simplu",
+    "intrebare": "Funcția $f(x)=a^x$ din figură are:",
+    "variante": [
+      "$a<0$",
+      "$a=1$",
+      "$0<a<1$",
+      "$a>1$"
+    ],
+    "corect": 2,
+    "imagine": "data/imagini/g10-e_0p5.svg",
+    "explicatie": "Graficul coboară."
+  },
+  {
+    "id": "functia-exponentiala-10-05",
+    "tip": "simplu",
+    "intrebare": "Graficul funcției $f(x)=a^x$ trece mereu prin punctul:",
+    "variante": [
+      "$(1;1)$",
+      "$(0;0)$",
+      "$(1;0)$",
+      "$(0;1)$"
+    ],
+    "corect": 3,
+    "explicatie": "$a^0=1$."
+  },
+  {
+    "id": "functia-exponentiala-10-06",
+    "tip": "simplu",
+    "intrebare": "Mulțimea valorilor funcției $f(x)=2^x$ este:",
+    "variante": [
+      "$\\mathbb R$",
+      "$(0;+\\infty)$",
+      "$[0;+\\infty)$",
+      "$[1;+\\infty)$"
+    ],
+    "corect": 1,
+    "explicatie": "Puterile lui $2$ sunt mereu pozitive."
+  },
+  {
+    "id": "functia-exponentiala-10-07",
+    "tip": "simplu",
+    "intrebare": "Funcția $f(x)=5^x$ este:",
+    "variante": [
+      "descrescătoare",
+      "crescătoare",
+      "constantă"
+    ],
+    "corect": 1,
+    "explicatie": "Baza $5>1$."
+  },
+  {
+    "id": "functia-exponentiala-10-08",
+    "tip": "simplu",
+    "intrebare": "Funcția $f(x)=0{,}3^x$ este:",
+    "variante": [
+      "constantă",
+      "crescătoare",
+      "descrescătoare"
+    ],
+    "corect": 2,
+    "explicatie": "Baza $0{,}3<1$."
+  },
+  {
+    "id": "functia-exponentiala-10-09",
+    "tip": "simplu",
+    "intrebare": "Dacă $f(x)=3^x$, atunci $f(-1)=$",
+    "variante": [
+      "$3$",
+      "$\\dfrac13$",
+      "$-\\dfrac13$",
+      "$-3$"
+    ],
+    "corect": 1,
+    "explicatie": "$3^{-1}=\\dfrac13$."
+  },
+  {
+    "id": "functia-exponentiala-10-10",
+    "tip": "simplu",
+    "intrebare": "Dacă $f(x)=4^x$, atunci $f\\left(\\dfrac12\\right)=$",
+    "variante": [
+      "$2$",
+      "$\\dfrac14$",
+      "$16$",
+      "$8$"
+    ],
+    "corect": 0,
+    "explicatie": "$4^{\\frac12}=\\sqrt4$."
+  },
+  {
+    "id": "functia-exponentiala-10-11",
+    "tip": "simplu",
+    "intrebare": "Care număr este mai mare?",
+    "variante": [
+      "$2^{-5}$",
+      "$2^0$",
+      "$2^5$",
+      "$2^3$"
+    ],
+    "corect": 2,
+    "explicatie": "Baza este mai mare ca $1$: exponent mai mare, număr mai mare."
+  },
+  {
+    "id": "functia-exponentiala-10-12",
+    "tip": "simplu",
+    "intrebare": "Care număr este mai mare?",
+    "variante": [
+      "$\\left(\\dfrac12\\right)^0$",
+      "$\\left(\\dfrac12\\right)^2$",
+      "$\\left(\\dfrac12\\right)^{-3}$",
+      "$\\left(\\dfrac12\\right)^5$"
+    ],
+    "corect": 2,
+    "explicatie": "$\\left(\\dfrac12\\right)^{-3}=8$."
+  }
+]

@@ -1,0 +1,132 @@
+[
+  {
+    "id": "sume-in-produse-10-01",
+    "tip": "simplu",
+    "intrebare": "$\\sin a+\\sin b=$",
+    "variante": [
+      "$2\\sin\\dfrac{a+b}2\\cos\\dfrac{a-b}2$",
+      "$2\\sin\\dfrac{a+b}2\\sin\\dfrac{a-b}2$",
+      "$2\\cos\\dfrac{a+b}2\\sin\\dfrac{a-b}2$",
+      "$\\sin(a+b)$"
+    ],
+    "corect": 0,
+    "explicatie": "La suma sinusurilor: sinus de semisumă, cosinus de semidiferență."
+  },
+  {
+    "id": "sume-in-produse-10-02",
+    "tip": "simplu",
+    "intrebare": "$\\sin a-\\sin b=$",
+    "variante": [
+      "$\\sin(a-b)$",
+      "$2\\sin\\dfrac{a+b}2\\cos\\dfrac{a-b}2$",
+      "$-2\\sin\\dfrac{a+b}2\\sin\\dfrac{a-b}2$",
+      "$2\\sin\\dfrac{a-b}2\\cos\\dfrac{a+b}2$"
+    ],
+    "corect": 3,
+    "explicatie": "La diferența sinusurilor: sinus de semidiferență, cosinus de semisumă."
+  },
+  {
+    "id": "sume-in-produse-10-03",
+    "tip": "simplu",
+    "intrebare": "$\\cos a+\\cos b=$",
+    "variante": [
+      "$2\\sin\\dfrac{a+b}2\\cos\\dfrac{a-b}2$",
+      "$2\\cos\\dfrac{a+b}2\\cos\\dfrac{a-b}2$",
+      "$-2\\sin\\dfrac{a+b}2\\sin\\dfrac{a-b}2$",
+      "$\\cos(a+b)$"
+    ],
+    "corect": 1,
+    "explicatie": "La suma cosinusurilor apar doar cosinusuri."
+  },
+  {
+    "id": "sume-in-produse-10-04",
+    "tip": "simplu",
+    "intrebare": "$\\cos a-\\cos b=$",
+    "variante": [
+      "$2\\cos\\dfrac{a+b}2\\cos\\dfrac{a-b}2$",
+      "$\\cos(a-b)$",
+      "$-2\\sin\\dfrac{a+b}2\\sin\\dfrac{a-b}2$",
+      "$2\\sin\\dfrac{a+b}2\\sin\\dfrac{a-b}2$"
+    ],
+    "corect": 2,
+    "explicatie": "La diferența cosinusurilor apare minus și doar sinusuri."
+  },
+  {
+    "id": "sume-in-produse-10-05",
+    "tip": "simplu",
+    "intrebare": "$\\sin5x+\\sin3x=$",
+    "variante": [
+      "$2\\sin8x\\cos2x$",
+      "$2\\sin4x\\cos x$",
+      "$\\sin8x$",
+      "$2\\cos4x\\sin x$"
+    ],
+    "corect": 1,
+    "explicatie": "$\\dfrac{5x+3x}2=4x$ și $\\dfrac{5x-3x}2=x$."
+  },
+  {
+    "id": "sume-in-produse-10-06",
+    "tip": "simplu",
+    "intrebare": "$\\cos5x+\\cos x=$",
+    "variante": [
+      "$2\\sin3x\\sin2x$",
+      "$\\cos6x$",
+      "$2\\cos6x\\cos4x$",
+      "$2\\cos3x\\cos2x$"
+    ],
+    "corect": 3,
+    "explicatie": "$\\dfrac{5x+x}2=3x$ și $\\dfrac{5x-x}2=2x$."
+  },
+  {
+    "id": "sume-in-produse-10-07",
+    "tip": "simplu",
+    "intrebare": "$\\sin3x-\\sin x=$",
+    "variante": [
+      "$\\sin2x$",
+      "$2\\sin x\\cos2x$",
+      "$2\\sin2x\\cos x$",
+      "$2\\sin2x\\sin x$"
+    ],
+    "corect": 1,
+    "explicatie": "$\\dfrac{3x-x}2=x$ și $\\dfrac{3x+x}2=2x$."
+  },
+  {
+    "id": "sume-in-produse-10-08",
+    "tip": "simplu",
+    "intrebare": "$\\cos3x-\\cos x=$",
+    "variante": [
+      "$\\cos2x$",
+      "$2\\cos2x\\cos x$",
+      "$-2\\sin2x\\sin x$",
+      "$2\\sin2x\\sin x$"
+    ],
+    "corect": 2,
+    "explicatie": "$\\dfrac{3x+x}2=2x$ și $\\dfrac{3x-x}2=x$."
+  },
+  {
+    "id": "sume-in-produse-10-09",
+    "tip": "simplu",
+    "intrebare": "$\\sin75^\\circ+\\sin15^\\circ=$",
+    "variante": [
+      "$\\sin90^\\circ$",
+      "$2\\sin45^\\circ\\cos30^\\circ$",
+      "$2\\cos45^\\circ\\sin30^\\circ$",
+      "$2\\sin45^\\circ\\sin30^\\circ$"
+    ],
+    "corect": 1,
+    "explicatie": "Semisuma este $45^\\circ$, semidiferența este $30^\\circ$."
+  },
+  {
+    "id": "sume-in-produse-10-10",
+    "tip": "simplu",
+    "intrebare": "$\\cos75^\\circ+\\cos15^\\circ=$",
+    "variante": [
+      "$2\\cos45^\\circ\\sin30^\\circ$",
+      "$\\cos90^\\circ$",
+      "$2\\cos45^\\circ\\cos30^\\circ$",
+      "$2\\sin45^\\circ\\sin30^\\circ$"
+    ],
+    "corect": 2,
+    "explicatie": "Semisuma este $45^\\circ$, semidiferența este $30^\\circ$."
+  }
+]

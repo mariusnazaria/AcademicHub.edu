@@ -1,0 +1,132 @@
+[
+  {
+    "id": "functia-inversa-10-01",
+    "tip": "simplu",
+    "intrebare": "Dacă $f(2)=7$, atunci $f^{-1}(7)=$",
+    "variante": [
+      "$\\dfrac17$",
+      "$2$",
+      "$-2$",
+      "$7$"
+    ],
+    "corect": 1,
+    "explicatie": "Inversa schimbă $x$ cu $y$."
+  },
+  {
+    "id": "functia-inversa-10-02",
+    "tip": "simplu",
+    "intrebare": "Inversa funcției $f(x)=x+3$ este:",
+    "variante": [
+      "$f^{-1}(x)=3-x$",
+      "$f^{-1}(x)=3x$",
+      "$f^{-1}(x)=\\dfrac1{x+3}$",
+      "$f^{-1}(x)=x-3$"
+    ],
+    "corect": 3,
+    "explicatie": "Din $y=x+3$ rezultă $x=y-3$."
+  },
+  {
+    "id": "functia-inversa-10-03",
+    "tip": "simplu",
+    "intrebare": "Inversa funcției $f(x)=2x$ este:",
+    "variante": [
+      "$f^{-1}(x)=x-2$",
+      "$f^{-1}(x)=\\dfrac2x$",
+      "$f^{-1}(x)=-2x$",
+      "$f^{-1}(x)=\\dfrac x2$"
+    ],
+    "corect": 3,
+    "explicatie": "Din $y=2x$ rezultă $x=\\dfrac y2$."
+  },
+  {
+    "id": "functia-inversa-10-04",
+    "tip": "simplu",
+    "intrebare": "Inversa funcției $f(x)=2x+1$ este:",
+    "variante": [
+      "$f^{-1}(x)=\\dfrac1{2x+1}$",
+      "$f^{-1}(x)=\\dfrac{x-1}2$",
+      "$f^{-1}(x)=\\dfrac{x+1}2$",
+      "$f^{-1}(x)=\\dfrac x2-1$"
+    ],
+    "corect": 1,
+    "explicatie": "Din $y=2x+1$ rezultă $x=\\dfrac{y-1}2$."
+  },
+  {
+    "id": "functia-inversa-10-05",
+    "tip": "simplu",
+    "intrebare": "Inversa funcției $f(x)=x^3$ este:",
+    "variante": [
+      "$f^{-1}(x)=\\sqrt[3]x$",
+      "$f^{-1}(x)=\\dfrac1{x^3}$",
+      "$f^{-1}(x)=3x$",
+      "$f^{-1}(x)=-x^3$"
+    ],
+    "corect": 0,
+    "explicatie": "Din $y=x^3$ rezultă $x=\\sqrt[3]y$."
+  },
+  {
+    "id": "functia-inversa-10-06",
+    "tip": "simplu",
+    "intrebare": "Inversa funcției $f(x)=2^x$ este:",
+    "variante": [
+      "$f^{-1}(x)=2^{-x}$",
+      "$f^{-1}(x)=\\sqrt x$",
+      "$f^{-1}(x)=x^2$",
+      "$f^{-1}(x)=\\log_2x$"
+    ],
+    "corect": 3,
+    "explicatie": "Din $y=2^x$ rezultă $x=\\log_2y$."
+  },
+  {
+    "id": "functia-inversa-10-07",
+    "tip": "simplu",
+    "intrebare": "Graficele funcțiilor $f$ și $f^{-1}$ sunt simetrice față de:",
+    "variante": [
+      "axa $Ox$",
+      "axa $Oy$",
+      "dreapta $y=x$",
+      "originea $O$"
+    ],
+    "corect": 2,
+    "explicatie": "Punctul $(a;b)$ devine $(b;a)$."
+  },
+  {
+    "id": "functia-inversa-10-08",
+    "tip": "simplu",
+    "intrebare": "$f^{-1}(f(x))=$",
+    "variante": [
+      "$x$",
+      "$f(x)$",
+      "$1$",
+      "$0$"
+    ],
+    "corect": 0,
+    "explicatie": "Inversa anulează funcția."
+  },
+  {
+    "id": "functia-inversa-10-09",
+    "tip": "simplu",
+    "intrebare": "Punctul $(3;8)$ aparține graficului lui $f$. Pe graficul lui $f^{-1}$ se află punctul:",
+    "variante": [
+      "$(3;8)$",
+      "$(-3;-8)$",
+      "$(-8;-3)$",
+      "$(8;3)$"
+    ],
+    "corect": 3,
+    "explicatie": "Schimbăm coordonatele între ele."
+  },
+  {
+    "id": "functia-inversa-10-10",
+    "tip": "simplu",
+    "intrebare": "Ca să aibă inversă, funcția trebuie să fie:",
+    "variante": [
+      "periodică",
+      "pară",
+      "bijectivă",
+      "constantă"
+    ],
+    "corect": 2,
+    "explicatie": "Fiecărui $y$ îi corespunde un singur $x$."
+  }
+]

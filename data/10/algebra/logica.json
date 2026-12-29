@@ -1,0 +1,158 @@
+[
+  {
+    "id": "logica-10-01",
+    "tip": "simplu",
+    "intrebare": "Care propoziție este adevărată?",
+    "variante": [
+      "$5>8$",
+      "$3+4=7$",
+      "$\\sqrt9=9$",
+      "$2\\cdot3=5$"
+    ],
+    "corect": 1,
+    "explicatie": "$3+4$ este chiar $7$."
+  },
+  {
+    "id": "logica-10-02",
+    "tip": "simplu",
+    "intrebare": "Care propoziție este falsă?",
+    "variante": [
+      "$5\\in\\mathbb N$",
+      "$-3\\in\\mathbb Z$",
+      "$\\pi\\in\\mathbb R$",
+      "$\\sqrt2\\in\\mathbb Q$"
+    ],
+    "corect": 3,
+    "explicatie": "$\\sqrt2$ este irațional."
+  },
+  {
+    "id": "logica-10-03",
+    "tip": "simplu",
+    "intrebare": "Semnul $\\forall$ se citește:",
+    "variante": [
+      "există",
+      "oricare ar fi",
+      "aparține",
+      "nu există"
+    ],
+    "corect": 1,
+    "explicatie": "$\\forall$ este cuantificatorul universal."
+  },
+  {
+    "id": "logica-10-04",
+    "tip": "simplu",
+    "intrebare": "Semnul $\\exists$ se citește:",
+    "variante": [
+      "rezultă",
+      "oricare ar fi",
+      "aparține",
+      "există"
+    ],
+    "corect": 3,
+    "explicatie": "$\\exists$ este cuantificatorul existențial."
+  },
+  {
+    "id": "logica-10-05",
+    "tip": "simplu",
+    "intrebare": "Semnul $\\Rightarrow$ se citește:",
+    "variante": [
+      "aparține",
+      "există",
+      "rezultă",
+      "dacă și numai dacă"
+    ],
+    "corect": 2,
+    "explicatie": "$p\\Rightarrow q$: din $p$ rezultă $q$."
+  },
+  {
+    "id": "logica-10-06",
+    "tip": "simplu",
+    "intrebare": "Semnul $\\Leftrightarrow$ se citește:",
+    "variante": [
+      "dacă și numai dacă",
+      "există",
+      "rezultă",
+      "aparține"
+    ],
+    "corect": 0,
+    "explicatie": "Merge în ambele sensuri."
+  },
+  {
+    "id": "logica-10-07",
+    "tip": "simplu",
+    "intrebare": "Propoziția „$p$ și $q$” este adevărată când:",
+    "variante": [
+      "ambele sunt adevărate",
+      "doar $p$ este adevărată",
+      "ambele sunt false",
+      "cel puțin una este adevărată"
+    ],
+    "corect": 0,
+    "explicatie": "„Și” le cere pe amândouă."
+  },
+  {
+    "id": "logica-10-08",
+    "tip": "simplu",
+    "intrebare": "Propoziția „$p$ sau $q$” este falsă când:",
+    "variante": [
+      "doar $q$ este falsă",
+      "ambele sunt false",
+      "doar $p$ este falsă",
+      "ambele sunt adevărate"
+    ],
+    "corect": 1,
+    "explicatie": "Pentru „sau” ajunge una adevărată."
+  },
+  {
+    "id": "logica-10-09",
+    "tip": "simplu",
+    "intrebare": "Negația propoziției „$x>5$” este:",
+    "variante": [
+      "$x=5$",
+      "$x\\geq5$",
+      "$x<5$",
+      "$x\\leq5$"
+    ],
+    "corect": 3,
+    "explicatie": "Dacă nu e mai mare, e mai mic sau egal."
+  },
+  {
+    "id": "logica-10-10",
+    "tip": "simplu",
+    "intrebare": "Negația propoziției „$x=3$” este:",
+    "variante": [
+      "$x>3$",
+      "$x=-3$",
+      "$x\\neq3$",
+      "$x<3$"
+    ],
+    "corect": 2,
+    "explicatie": "Poate fi orice alt număr."
+  },
+  {
+    "id": "logica-10-11",
+    "tip": "simplu",
+    "intrebare": "Reciproca propoziției „dacă $p$, atunci $q$” este:",
+    "variante": [
+      "dacă $q$, atunci $p$",
+      "$p$ și $q$",
+      "$p$ sau $q$",
+      "dacă nu $p$, atunci nu $q$"
+    ],
+    "corect": 0,
+    "explicatie": "Schimbăm ipoteza cu concluzia."
+  },
+  {
+    "id": "logica-10-12",
+    "tip": "simplu",
+    "intrebare": "Pentru propoziția „orice număr prim este impar”, un contraexemplu este:",
+    "variante": [
+      "$7$",
+      "$2$",
+      "$3$",
+      "$9$"
+    ],
+    "corect": 1,
+    "explicatie": "$2$ este prim și par."
+  }
+]

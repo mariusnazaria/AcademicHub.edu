@@ -1,0 +1,161 @@
+[
+  {
+    "id": "inecuatii-irationale-10-01",
+    "tip": "simplu",
+    "intrebare": "Graficul lui $y=\\sqrt{x}$ și dreapta $y=2$ (roșie). Rezolvă $\\sqrt{x}<2$.",
+    "variante": [
+      "$(4;+\\infty)$",
+      "$[0;2)$",
+      "$(-\\infty;4)$",
+      "$[0;4)$"
+    ],
+    "corect": 3,
+    "imagine": "data/imagini/g-ir-4.svg",
+    "explicatie": "Cu $x\\geq0$ pentru existența radicalului: $\\sqrt x<2$ dă $x<4$, deci $[0;4)$."
+  },
+  {
+    "id": "inecuatii-irationale-10-02",
+    "tip": "simplu",
+    "intrebare": "Rezolvă $\\sqrt{x}>2$.",
+    "variante": [
+      "$[0;2)$",
+      "$[0;4)$",
+      "$(4;+\\infty)$",
+      "$(2;+\\infty)$"
+    ],
+    "corect": 2,
+    "imagine": "data/imagini/g-ir-4.svg",
+    "explicatie": "Funcția $\\sqrt x$ crește și $\\sqrt4=2$. Graficul e deasupra dreptei $y=2$ pentru $x>4$."
+  },
+  {
+    "id": "inecuatii-irationale-10-03",
+    "tip": "simplu",
+    "intrebare": "Graficul lui $y=\\sqrt{x}$ și dreapta $y=3$ (roșie). Rezolvă $\\sqrt{x}>3$.",
+    "variante": [
+      "$[0;3)$",
+      "$(9;+\\infty)$",
+      "$(3;+\\infty)$",
+      "$[0;9)$"
+    ],
+    "corect": 1,
+    "imagine": "data/imagini/g-ir-5.svg",
+    "explicatie": "$\\sqrt x>3$ se ridică la pătrat (ambii membri pozitivi): $x>9$."
+  },
+  {
+    "id": "inecuatii-irationale-10-04",
+    "tip": "simplu",
+    "intrebare": "Ce condiție cerem la $\\sqrt{f(x)}$?",
+    "variante": [
+      "$f(x)\\leq0$",
+      "$f(x)>0$",
+      "$f(x)\\geq0$",
+      "$f(x)\\neq0$"
+    ],
+    "corect": 2,
+    "explicatie": "Radicalul de ordin par există când expresia de sub el este pozitivă sau zero: $f(x)\\geq0$."
+  },
+  {
+    "id": "inecuatii-irationale-10-05",
+    "tip": "simplu",
+    "intrebare": "$\\sqrt x<3$ înseamnă:",
+    "variante": [
+      "$0\\leq x<9$",
+      "$0\\leq x<3$",
+      "$x<9$",
+      "$x>9$"
+    ],
+    "corect": 0,
+    "explicatie": "Sub radical $x\\geq0$, apoi ridicăm la pătrat."
+  },
+  {
+    "id": "inecuatii-irationale-10-06",
+    "tip": "simplu",
+    "intrebare": "DVA pentru $\\sqrt{x-5}<2$ este:",
+    "variante": [
+      "$(5;+\\infty)$",
+      "$[5;+\\infty)$",
+      "$\\mathbb R\\setminus\\{5\\}$",
+      "$(-\\infty;5]$"
+    ],
+    "corect": 1,
+    "explicatie": "$x-5\\geq0$."
+  },
+  {
+    "id": "inecuatii-irationale-10-07",
+    "tip": "simplu",
+    "intrebare": "$\\sqrt x\\geq5$ înseamnă:",
+    "variante": [
+      "$x\\geq\\sqrt5$",
+      "$x\\geq5$",
+      "$x\\geq25$",
+      "$0\\leq x\\leq25$"
+    ],
+    "corect": 2,
+    "explicatie": "Ridicăm la pătrat."
+  },
+  {
+    "id": "inecuatii-irationale-10-08",
+    "tip": "simplu",
+    "intrebare": "$\\sqrt x\\leq1$ înseamnă:",
+    "variante": [
+      "$-1\\leq x\\leq1$",
+      "$x\\geq1$",
+      "$0\\leq x\\leq1$",
+      "$x\\leq1$"
+    ],
+    "corect": 2,
+    "explicatie": "Sub radical $x\\geq0$."
+  },
+  {
+    "id": "inecuatii-irationale-10-09",
+    "tip": "simplu",
+    "intrebare": "$\\sqrt{x-1}>2$ înseamnă:",
+    "variante": [
+      "$x>5$",
+      "$x>3$",
+      "$x>4$",
+      "$1\\leq x<5$"
+    ],
+    "corect": 0,
+    "explicatie": "$x-1>4$."
+  },
+  {
+    "id": "inecuatii-irationale-10-10",
+    "tip": "simplu",
+    "intrebare": "$\\sqrt{x-1}<2$ înseamnă:",
+    "variante": [
+      "$0\\leq x<5$",
+      "$x<5$",
+      "$x>5$",
+      "$1\\leq x<5$"
+    ],
+    "corect": 3,
+    "explicatie": "$x-1\\geq0$ și $x-1<4$."
+  },
+  {
+    "id": "inecuatii-irationale-10-11",
+    "tip": "simplu",
+    "intrebare": "$\\sqrt[3]x>2$ înseamnă:",
+    "variante": [
+      "$x>6$",
+      "$x>8$",
+      "$0\\leq x<8$",
+      "$x<8$"
+    ],
+    "corect": 1,
+    "explicatie": "Ridicăm la puterea a treia."
+  },
+  {
+    "id": "inecuatii-irationale-10-12",
+    "tip": "simplu",
+    "intrebare": "$\\sqrt{x+2}\\geq3$ înseamnă:",
+    "variante": [
+      "$x\\geq1$",
+      "$-2\\leq x\\leq7$",
+      "$x\\geq11$",
+      "$x\\geq7$"
+    ],
+    "corect": 3,
+    "explicatie": "$x+2\\geq9$."
+  }
+]

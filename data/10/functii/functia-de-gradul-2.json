@@ -1,0 +1,281 @@
+[
+  {
+    "id": "functia-de-gradul-2-10-01",
+    "tip": "simplu",
+    "intrebare": "Care sunt zerourile funcției (unde taie axa $Ox$)?",
+    "variante": [
+      "$1$ și $3$",
+      "$0$ și $3$",
+      "$-1$ și $-3$",
+      "$2$"
+    ],
+    "corect": 0,
+    "imagine": "data/imagini/g-s1.svg",
+    "explicatie": "Zerourile sunt abscisele punctelor în care parabola taie axa $Ox$: $x=1$ și $x=3$."
+  },
+  {
+    "id": "functia-de-gradul-2-10-02",
+    "tip": "simplu",
+    "intrebare": "Care este vârful parabolei?",
+    "variante": [
+      "$(2;-1)$",
+      "$(-1;2)$",
+      "$(1;-2)$",
+      "$(2;1)$"
+    ],
+    "corect": 0,
+    "imagine": "data/imagini/g-s1.svg",
+    "explicatie": "Vârful e punctul cel mai de jos al parabolei. Citit pe grafic, este $(2;-1)$."
+  },
+  {
+    "id": "functia-de-gradul-2-10-03",
+    "tip": "simplu",
+    "intrebare": "Pe ce mulțime este $f(x)<0$?",
+    "variante": [
+      "$(1;3)$",
+      "$(-1;2)$",
+      "$(2;+\\infty)$",
+      "$(-\\infty;1)\\cup(3;+\\infty)$"
+    ],
+    "corect": 0,
+    "imagine": "data/imagini/g-s1.svg",
+    "explicatie": "Parabola are ramurile în sus, deci e sub axa $Ox$ între zerouri. Rezultă $f(x)<0$ pe $(1;3)$."
+  },
+  {
+    "id": "functia-de-gradul-2-10-04",
+    "tip": "simplu",
+    "intrebare": "În ce punct taie graficul axa $Oy$?",
+    "variante": [
+      "$(0;3)$",
+      "$(0;1)$",
+      "$(0;-1)$",
+      "$(3;0)$"
+    ],
+    "corect": 0,
+    "imagine": "data/imagini/g-s1.svg",
+    "explicatie": "Axa $Oy$ se taie la $x=0$. Din grafic punctul este $(0;3)$."
+  },
+  {
+    "id": "functia-de-gradul-2-10-05",
+    "tip": "simplu",
+    "intrebare": "Ce semn are discriminantul $\\Delta$?",
+    "variante": [
+      "nu se poate ști",
+      "$\\Delta=0$",
+      "$\\Delta<0$",
+      "$\\Delta>0$ (două zerouri)"
+    ],
+    "corect": 3,
+    "imagine": "data/imagini/g-s1.svg",
+    "explicatie": "Parabola taie axa $Ox$ în două puncte, deci ecuația $f(x)=0$ are două soluții reale distincte: $\\Delta>0$."
+  },
+  {
+    "id": "functia-de-gradul-2-10-06",
+    "tip": "simplu",
+    "intrebare": "Ce semn are coeficientul $a$?",
+    "variante": [
+      "nu se poate ști",
+      "minus (ramuri în jos)",
+      "plus",
+      "zero"
+    ],
+    "corect": 1,
+    "imagine": "data/imagini/g-s2.svg",
+    "explicatie": "Ramurile merg în jos, deci coeficientul $a$ este negativ."
+  },
+  {
+    "id": "functia-de-gradul-2-10-07",
+    "tip": "simplu",
+    "intrebare": "Care este cea mai mare valoare a funcției?",
+    "variante": [
+      "$2$",
+      "$4$",
+      "nu există",
+      "$-2$"
+    ],
+    "corect": 1,
+    "imagine": "data/imagini/g-s2.svg",
+    "explicatie": "Parabola e în jos, deci valoarea maximă este ordonata vârfului. Din grafic este $4$."
+  },
+  {
+    "id": "functia-de-gradul-2-10-08",
+    "tip": "simplu",
+    "intrebare": "Pe ce mulțime este $f(x)>0$?",
+    "variante": [
+      "$(-2;2)$",
+      "$(0;4)$",
+      "$(-\\infty;-2)\\cup(2;+\\infty)$",
+      "$(2;+\\infty)$"
+    ],
+    "corect": 0,
+    "imagine": "data/imagini/g-s2.svg",
+    "explicatie": "Parabola e în jos și taie $Ox$ în $-2$ și $2$. Ea e deasupra axei între zerouri: $f(x)>0$ pe $(-2;2)$."
+  },
+  {
+    "id": "functia-de-gradul-2-10-09",
+    "tip": "simplu",
+    "intrebare": "Care sunt zerourile funcției?",
+    "variante": [
+      "$4$",
+      "$-4$ și $4$",
+      "$0$ și $4$",
+      "$-2$ și $2$"
+    ],
+    "corect": 3,
+    "imagine": "data/imagini/g-s2.svg",
+    "explicatie": "Zerourile sunt abscisele punctelor în care parabola taie axa $Ox$: $-2$ și $2$."
+  },
+  {
+    "id": "functia-de-gradul-2-10-10",
+    "tip": "simplu",
+    "intrebare": "Câte zerouri are funcția?",
+    "variante": [
+      "niciunul",
+      "trei",
+      "unul",
+      "două"
+    ],
+    "corect": 2,
+    "imagine": "data/imagini/g-s3.svg",
+    "explicatie": "Parabola atinge axa $Ox$ într-un singur punct (vârful), deci funcția are un singur zero."
+  },
+  {
+    "id": "functia-de-gradul-2-10-11",
+    "tip": "simplu",
+    "intrebare": "Ce semn are $\\Delta$?",
+    "variante": [
+      "$\\Delta>0$",
+      "$\\Delta=0$",
+      "nu se poate ști",
+      "$\\Delta<0$"
+    ],
+    "corect": 1,
+    "imagine": "data/imagini/g-s3.svg",
+    "explicatie": "Parabola atinge axa $Ox$ doar cu vârful, deci ecuația are o soluție dublă: $\\Delta=0$."
+  },
+  {
+    "id": "functia-de-gradul-2-10-12",
+    "tip": "simplu",
+    "intrebare": "Câte zerouri are funcția?",
+    "variante": [
+      "niciunul",
+      "trei",
+      "unul",
+      "două"
+    ],
+    "corect": 0,
+    "imagine": "data/imagini/g-s4.svg",
+    "explicatie": "Parabola nu atinge și nu taie axa $Ox$, deci $f(x)=0$ nu are soluții reale. Funcția nu are zerouri."
+  },
+  {
+    "id": "functia-de-gradul-2-10-13",
+    "tip": "simplu",
+    "intrebare": "Ce semn are $\\Delta$?",
+    "variante": [
+      "$\\Delta<0$",
+      "nu se poate ști",
+      "$\\Delta=0$",
+      "$\\Delta>0$"
+    ],
+    "corect": 0,
+    "imagine": "data/imagini/g-s4.svg",
+    "explicatie": "Fără zerouri reale, ecuația $f(x)=0$ nu are soluții reale, deci $\\Delta<0$."
+  },
+  {
+    "id": "functia-de-gradul-2-10-14",
+    "tip": "simplu",
+    "intrebare": "Pe ce interval funcția crește?",
+    "variante": [
+      "$(-\\infty;4]$",
+      "$(-\\infty;1]$",
+      "$[-1;3]$",
+      "$[1;+\\infty)$"
+    ],
+    "corect": 1,
+    "imagine": "data/imagini/g-s5.svg",
+    "explicatie": "Parabola e în jos, deci crește până la vârf. Vârful are abscisa $1$, deci funcția crește pe $(-\\infty;1]$."
+  },
+  {
+    "id": "functia-de-gradul-2-10-15",
+    "tip": "simplu",
+    "intrebare": "Care este valoarea maximă a funcției?",
+    "variante": [
+      "$3$",
+      "$1$",
+      "$-1$",
+      "$4$"
+    ],
+    "corect": 3,
+    "imagine": "data/imagini/g-s5.svg",
+    "explicatie": "Parabola e în jos, deci valoarea maximă este ordonata vârfului. Din grafic ea este $4$."
+  },
+  {
+    "id": "functia-de-gradul-2-10-16",
+    "tip": "simplu",
+    "intrebare": "Care sunt zerourile funcției?",
+    "variante": [
+      "$1$ și $4$",
+      "$0$ și $3$",
+      "$1$ și $-3$",
+      "$-1$ și $3$"
+    ],
+    "corect": 3,
+    "imagine": "data/imagini/g-s5.svg",
+    "explicatie": "Zerourile sunt abscisele punctelor în care parabola taie axa $Ox$: $-1$ și $3$."
+  },
+  {
+    "id": "functia-de-gradul-2-10-17",
+    "tip": "simplu",
+    "intrebare": "Vârful parabolei $y=ax^2+bx+c$ are coordonatele:",
+    "variante": [
+      "$\\left(-\\dfrac\\Delta{4a};-\\dfrac b{2a}\\right)$",
+      "$\\left(-\\dfrac b{2a};-\\dfrac\\Delta{4a}\\right)$",
+      "$\\left(\\dfrac b{2a};\\dfrac\\Delta{4a}\\right)$",
+      "$\\left(-\\dfrac ba;-\\dfrac\\Delta a\\right)$"
+    ],
+    "corect": 1,
+    "explicatie": "Abscisa vârfului este $-\\dfrac b{2a}$, ordonata este $-\\dfrac\\Delta{4a}$."
+  },
+  {
+    "id": "functia-de-gradul-2-10-18",
+    "tip": "simplu",
+    "intrebare": "În figură este graficul funcției $f(x)=ax^2+bx+c$. Atunci $c=$",
+    "variante": [
+      "$-3$",
+      "$-4$",
+      "$1$",
+      "$-1$"
+    ],
+    "corect": 0,
+    "imagine": "data/imagini/g9-p_1_2_m3.svg",
+    "explicatie": "$c$ este locul în care parabola taie axa $Oy$."
+  },
+  {
+    "id": "functia-de-gradul-2-10-19",
+    "tip": "simplu",
+    "intrebare": "În figură este graficul funcției $f(x)=ax^2+bx+c$. Atunci:",
+    "variante": [
+      "$a>0,\\ \\Delta<0$",
+      "$a<0,\\ \\Delta>0$",
+      "$a<0,\\ \\Delta=0$",
+      "$a<0,\\ \\Delta<0$"
+    ],
+    "corect": 3,
+    "imagine": "data/imagini/g9-p_m1_2_m2.svg",
+    "explicatie": "Ramurile sunt în jos, iar parabola nu taie axa $Ox$."
+  },
+  {
+    "id": "functia-de-gradul-2-10-20",
+    "tip": "simplu",
+    "intrebare": "Funcția din figură este descrescătoare pe:",
+    "variante": [
+      "$(-\\infty;1]$",
+      "$(-\\infty;-2]$",
+      "$\\mathbb R$",
+      "$[1;+\\infty)$"
+    ],
+    "corect": 0,
+    "imagine": "data/imagini/g9-p_1_m2_m1.svg",
+    "explicatie": "Graficul coboară până la vârf, adică până la $x=1$."
+  }
+]

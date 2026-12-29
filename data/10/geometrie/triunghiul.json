@@ -1,0 +1,262 @@
+[
+  {
+    "id": "triunghiul-10-01",
+    "tip": "simplu",
+    "intrebare": "Cât este suma unghiurilor unui triunghi?",
+    "variante": [
+      "$90^\\circ$",
+      "$360^\\circ$",
+      "$270^\\circ$",
+      "$180^\\circ$"
+    ],
+    "corect": 3,
+    "explicatie": "În orice triunghi suma măsurilor unghiurilor este $180^\\circ$."
+  },
+  {
+    "id": "triunghiul-10-02",
+    "tip": "simplu",
+    "intrebare": "Un triunghi are unghiurile $50^\\circ$ și $60^\\circ$. Cât măsoară al treilea?",
+    "variante": [
+      "$60^\\circ$",
+      "$70^\\circ$",
+      "$80^\\circ$",
+      "$110^\\circ$"
+    ],
+    "corect": 1,
+    "explicatie": "Suma unghiurilor este $180^\\circ$, deci al treilea unghi este $180^\\circ-50^\\circ-60^\\circ=70^\\circ$."
+  },
+  {
+    "id": "triunghiul-10-03",
+    "tip": "simplu",
+    "intrebare": "Cât măsoară fiecare unghi al unui triunghi echilateral?",
+    "variante": [
+      "$60^\\circ$",
+      "$45^\\circ$",
+      "$30^\\circ$",
+      "$90^\\circ$"
+    ],
+    "corect": 0,
+    "explicatie": "Cele trei unghiuri sunt egale și suma lor este $180^\\circ$, deci fiecare are $180^\\circ:3=60^\\circ$."
+  },
+  {
+    "id": "triunghiul-10-04",
+    "tip": "simplu",
+    "intrebare": "Ce are un triunghi isoscel?",
+    "variante": [
+      "un unghi drept",
+      "trei laturi egale",
+      "două laturi egale",
+      "laturile diferite"
+    ],
+    "corect": 2,
+    "explicatie": "Triunghiul isoscel are (cel puțin) două laturi egale, numite laturi laterale; a treia latură este baza."
+  },
+  {
+    "id": "triunghiul-10-05",
+    "tip": "simplu",
+    "intrebare": "Într-un triunghi isoscel, unghiurile de la bază sunt:",
+    "variante": [
+      "diferite",
+      "complementare",
+      "suplementare",
+      "egale"
+    ],
+    "corect": 3,
+    "explicatie": "În triunghiul isoscel, unghiurile opuse laturilor egale (cele de la bază) sunt egale."
+  },
+  {
+    "id": "triunghiul-10-06",
+    "tip": "simplu",
+    "intrebare": "Un triunghi isoscel are unghiul de la vârf $40^\\circ$. Cât măsoară unghiurile de la bază?",
+    "variante": [
+      "$70^\\circ$ și $70^\\circ$",
+      "$40^\\circ$ și $40^\\circ$",
+      "$50^\\circ$ și $90^\\circ$",
+      "$140^\\circ$ și $140^\\circ$"
+    ],
+    "corect": 0,
+    "explicatie": "Unghiurile de la bază sunt egale și suma lor este $180^\\circ-40^\\circ=140^\\circ$, deci fiecare are $70^\\circ$."
+  },
+  {
+    "id": "triunghiul-10-07",
+    "tip": "simplu",
+    "intrebare": "Care trei lungimi pot fi laturile unui triunghi?",
+    "variante": [
+      "$2,2,6$",
+      "$3,4,5$",
+      "$3,4,8$",
+      "$1,2,5$"
+    ],
+    "corect": 1,
+    "explicatie": "Trebuie ca fiecare latură să fie mai mică decât suma celorlalte două. Doar $3,4,5$ respectă: $3+4=7>5$; la celelalte suma celor mici nu depășește cea mare."
+  },
+  {
+    "id": "triunghiul-10-08",
+    "tip": "simplu",
+    "intrebare": "Un unghi exterior al triunghiului este egal cu:",
+    "variante": [
+      "$180^\\circ$",
+      "$90^\\circ$",
+      "suma celor două unghiuri interioare neadiacente",
+      "unghiul interior adiacent"
+    ],
+    "corect": 2,
+    "explicatie": "Unghiul exterior este egal cu suma celor două unghiuri interioare care nu îi sunt adiacente, deoarece împreună cu cel adiacent formează $180^\\circ$."
+  },
+  {
+    "id": "triunghiul-10-09",
+    "tip": "simplu",
+    "intrebare": "Cât este perimetrul triunghiului cu laturile $3,4,5$?",
+    "variante": [
+      "$7$",
+      "$60$",
+      "$12$",
+      "$6$"
+    ],
+    "corect": 2,
+    "explicatie": "Perimetrul este suma laturilor: $3+4+5=12$."
+  },
+  {
+    "id": "triunghiul-10-10",
+    "tip": "simplu",
+    "intrebare": "Un triunghi cu un unghi de $100^\\circ$ este:",
+    "variante": [
+      "dreptunghic",
+      "ascuțitunghic",
+      "obtuzunghic",
+      "echilateral"
+    ],
+    "corect": 2,
+    "explicatie": "Un unghi de $100^\\circ$ este obtuz (mai mare de $90^\\circ$), deci triunghiul este obtuzunghic."
+  },
+  {
+    "id": "triunghiul-10-11",
+    "tip": "simplu",
+    "intrebare": "Care este unul dintre cazurile de congruență a triunghiurilor?",
+    "variante": [
+      "UUU (trei unghiuri)",
+      "LLL (trei laturi)",
+      "LLU oricare",
+      "UL oricare"
+    ],
+    "corect": 1,
+    "explicatie": "LLL (latură-latură-latură) este un caz de congruență: trei laturi respectiv egale determină triunghiul. Trei unghiuri egale (UUU) nu ajung."
+  },
+  {
+    "id": "triunghiul-10-12",
+    "tip": "simplu",
+    "intrebare": "Ce înseamnă cazul LUL?",
+    "variante": [
+      "două unghiuri și latura dintre ele",
+      "două laturi și unghiul dintre ele",
+      "trei laturi",
+      "trei unghiuri"
+    ],
+    "corect": 1,
+    "explicatie": "LUL înseamnă două laturi egale și unghiul cuprins între ele egal; unghiul trebuie să fie chiar cel dintre cele două laturi."
+  },
+  {
+    "id": "triunghiul-10-13",
+    "tip": "simplu",
+    "intrebare": "Ce înseamnă cazul ULU?",
+    "variante": [
+      "două laturi și unghiul dintre ele",
+      "două unghiuri și latura dintre ele",
+      "trei laturi",
+      "trei unghiuri"
+    ],
+    "corect": 1,
+    "explicatie": "ULU înseamnă două unghiuri egale și latura dintre ele egală, adică latura care are ca extremități vârfurile celor două unghiuri."
+  },
+  {
+    "id": "triunghiul-10-14",
+    "tip": "simplu",
+    "intrebare": "Triunghiuri congruente au:",
+    "variante": [
+      "doar același perimetru",
+      "aceeași formă și aceleași dimensiuni",
+      "doar aceeași formă",
+      "doar aceleași unghiuri"
+    ],
+    "corect": 1,
+    "explicatie": "Triunghiurile congruente se pot suprapune perfect, deci au aceeași formă și aceleași dimensiuni."
+  },
+  {
+    "id": "triunghiul-10-15",
+    "tip": "simplu",
+    "intrebare": "Triunghiurile cu laturile $3,4,5$ și $6,8,10$ sunt:",
+    "variante": [
+      "asemenea, cu raportul $2$",
+      "congruente",
+      "neasemenea",
+      "asemenea, cu raportul $3$"
+    ],
+    "corect": 0,
+    "explicatie": "Rapoartele laturilor sunt $\\frac63=\\frac84=\\frac{10}{5}=2$, deci triunghiurile sunt asemenea (LLL) cu raportul $2$."
+  },
+  {
+    "id": "triunghiul-10-16",
+    "tip": "simplu",
+    "intrebare": "Triunghiurile $ABC$ și $DEF$ au $\\hat A=\\hat D$ și $\\hat B=\\hat E$. Sunt:",
+    "variante": [
+      "echilaterale",
+      "asemenea (UU)",
+      "neasemenea",
+      "congruente sigur"
+    ],
+    "corect": 1,
+    "explicatie": "Două unghiuri egale în cele două triunghiuri înseamnă asemănare după cazul UU; laturile nu sunt neapărat egale."
+  },
+  {
+    "id": "triunghiul-10-17",
+    "tip": "simplu",
+    "intrebare": "Două triunghiuri au două laturi și unghiul dintre ele respectiv congruente. Criteriul este:",
+    "variante": [
+      "LUL",
+      "UU",
+      "ULU",
+      "LLL"
+    ],
+    "corect": 0,
+    "explicatie": "Latură – unghi – latură."
+  },
+  {
+    "id": "triunghiul-10-18",
+    "tip": "simplu",
+    "intrebare": "Pentru ca două triunghiuri să fie asemenea este suficient să aibă:",
+    "variante": [
+      "două laturi congruente",
+      "o latură congruentă",
+      "două unghiuri respectiv congruente",
+      "un unghi congruent"
+    ],
+    "corect": 2,
+    "explicatie": "Este cazul de asemănare UU."
+  },
+  {
+    "id": "triunghiul-10-19",
+    "tip": "simplu",
+    "intrebare": "Două triunghiuri au două unghiuri și latura dintre ele respectiv congruente. Criteriul este:",
+    "variante": [
+      "ULU",
+      "LLL",
+      "LUL",
+      "UU"
+    ],
+    "corect": 0,
+    "explicatie": "Unghi – latură – unghi."
+  },
+  {
+    "id": "triunghiul-10-20",
+    "tip": "simplu",
+    "intrebare": "Două triunghiuri au toate cele trei laturi respectiv congruente. Criteriul este:",
+    "variante": [
+      "UU",
+      "LLL",
+      "LUL",
+      "ULU"
+    ],
+    "corect": 1,
+    "explicatie": "Latură – latură – latură."
+  }
+]

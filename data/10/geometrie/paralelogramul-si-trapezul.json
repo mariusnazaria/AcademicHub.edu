@@ -1,0 +1,236 @@
+[
+  {
+    "id": "paralelogramul-si-trapezul-10-01",
+    "tip": "simplu",
+    "intrebare": "Cât este suma unghiurilor unui patrulater?",
+    "variante": [
+      "$360^\\circ$",
+      "$270^\\circ$",
+      "$180^\\circ$",
+      "$540^\\circ$"
+    ],
+    "corect": 0,
+    "explicatie": "Diagonala împarte patrulaterul în două triunghiuri, fiecare cu suma $180^\\circ$, deci $2\\cdot180^\\circ=360^\\circ$."
+  },
+  {
+    "id": "paralelogramul-si-trapezul-10-02",
+    "tip": "simplu",
+    "intrebare": "Ce are un paralelogram?",
+    "variante": [
+      "toate laturile egale",
+      "doar o pereche de laturi paralele",
+      "laturile opuse paralele și egale",
+      "toate unghiurile drepte"
+    ],
+    "corect": 2,
+    "explicatie": "Paralelogramul are ambele perechi de laturi opuse paralele, iar laturile opuse sunt și egale."
+  },
+  {
+    "id": "paralelogramul-si-trapezul-10-03",
+    "tip": "simplu",
+    "intrebare": "Diagonalele paralelogramului:",
+    "variante": [
+      "sunt paralele",
+      "se înjumătățesc",
+      "sunt egale",
+      "sunt perpendiculare"
+    ],
+    "corect": 1,
+    "explicatie": "În paralelogram diagonalele se intersectează în mijlocul fiecăreia, adică se înjumătățesc. Nu sunt în general egale sau perpendiculare."
+  },
+  {
+    "id": "paralelogramul-si-trapezul-10-04",
+    "tip": "simplu",
+    "intrebare": "Ce are un romb în plus față de paralelogram?",
+    "variante": [
+      "toate laturile egale (diagonale perpendiculare)",
+      "trei laturi egale",
+      "unghiuri drepte",
+      "diagonale egale"
+    ],
+    "corect": 0,
+    "explicatie": "Rombul este paralelogramul cu toate laturile egale; consecința este că diagonalele lui sunt perpendiculare."
+  },
+  {
+    "id": "paralelogramul-si-trapezul-10-05",
+    "tip": "simplu",
+    "intrebare": "Ce are un trapez?",
+    "variante": [
+      "toate laturile egale",
+      "două laturi paralele (bazele)",
+      "unghiuri drepte",
+      "toate laturile paralele"
+    ],
+    "corect": 1,
+    "explicatie": "Trapezul are exact două laturi paralele, numite baze; celelalte două se numesc laturi neparalele."
+  },
+  {
+    "id": "paralelogramul-si-trapezul-10-06",
+    "tip": "simplu",
+    "intrebare": "Diagonalele trapezului isoscel sunt:",
+    "variante": [
+      "perpendiculare",
+      "paralele",
+      "neegale",
+      "egale"
+    ],
+    "corect": 3,
+    "explicatie": "Trapezul isoscel are laturile neparalele egale, iar diagonalele lui sunt egale."
+  },
+  {
+    "id": "paralelogramul-si-trapezul-10-07",
+    "tip": "simplu",
+    "intrebare": "Cât este linia mijlocie a trapezului cu bazele $a$ și $b$?",
+    "variante": [
+      "$a+b$",
+      "$a\\cdot b$",
+      "$\\frac{a-b}{2}$",
+      "$\\frac{a+b}{2}$"
+    ],
+    "corect": 3,
+    "explicatie": "Linia mijlocie a trapezului este media aritmetică a bazelor: $\\frac{a+b}{2}$."
+  },
+  {
+    "id": "paralelogramul-si-trapezul-10-08",
+    "tip": "simplu",
+    "intrebare": "Un trapez are bazele $6$ și $10$. Cât este linia mijlocie?",
+    "variante": [
+      "$8$",
+      "$4$",
+      "$16$",
+      "$60$"
+    ],
+    "corect": 0,
+    "explicatie": "Linia mijlocie este $\\frac{6+10}{2}=\\frac{16}{2}=8$."
+  },
+  {
+    "id": "paralelogramul-si-trapezul-10-09",
+    "tip": "simplu",
+    "intrebare": "Cât este diagonala pătratului cu latura $4$?",
+    "variante": [
+      "$8$",
+      "$4$",
+      "$4\\sqrt2$",
+      "$16$"
+    ],
+    "corect": 2,
+    "explicatie": "Diagonala pătratului de latură $a$ este $a\\sqrt2$ (Pitagora), deci $4\\sqrt2$."
+  },
+  {
+    "id": "paralelogramul-si-trapezul-10-10",
+    "tip": "simplu",
+    "intrebare": "Un dreptunghi are laturile $3$ și $4$. Cât este diagonala?",
+    "variante": [
+      "$25$",
+      "$12$",
+      "$7$",
+      "$5$"
+    ],
+    "corect": 3,
+    "explicatie": "Diagonala este ipotenuza unui triunghi dreptunghic cu catetele $3$ și $4$: $\\sqrt{9+16}=5$."
+  },
+  {
+    "id": "paralelogramul-si-trapezul-10-11",
+    "tip": "simplu",
+    "intrebare": "Unghiurile alăturate ale unui paralelogram sunt:",
+    "variante": [
+      "suplementare",
+      "complementare",
+      "egale",
+      "drepte mereu"
+    ],
+    "corect": 0,
+    "explicatie": "Într-un paralelogram unghiurile alăturate au suma $180^\\circ$ (unghiuri interne de aceeași parte a secantei), deci sunt suplementare."
+  },
+  {
+    "id": "paralelogramul-si-trapezul-10-12",
+    "tip": "simplu",
+    "intrebare": "Un paralelogram are un unghi de $70^\\circ$. Unghiul alăturat este:",
+    "variante": [
+      "$70^\\circ$",
+      "$20^\\circ$",
+      "$290^\\circ$",
+      "$110^\\circ$"
+    ],
+    "corect": 3,
+    "explicatie": "Unghiurile alăturate sunt suplementare: $180^\\circ-70^\\circ=110^\\circ$."
+  },
+  {
+    "id": "paralelogramul-si-trapezul-10-13",
+    "tip": "simplu",
+    "intrebare": "Diagonalele rombului sunt mereu:",
+    "variante": [
+      "egale cu latura",
+      "perpendiculare",
+      "egale",
+      "paralele"
+    ],
+    "corect": 1,
+    "explicatie": "Diagonalele rombului formează unghiuri de $90^\\circ$."
+  },
+  {
+    "id": "paralelogramul-si-trapezul-10-14",
+    "tip": "simplu",
+    "intrebare": "Diagonalele dreptunghiului sunt mereu:",
+    "variante": [
+      "bisectoare ale unghiurilor",
+      "perpendiculare",
+      "paralele",
+      "egale"
+    ],
+    "corect": 3,
+    "explicatie": "Diagonalele dreptunghiului au aceeași lungime."
+  },
+  {
+    "id": "paralelogramul-si-trapezul-10-15",
+    "tip": "simplu",
+    "intrebare": "Un romb are latura $5$. Perimetrul lui este:",
+    "variante": [
+      "$25$",
+      "$10$",
+      "$20$",
+      "$15$"
+    ],
+    "corect": 2,
+    "explicatie": "$4\\cdot5=20$."
+  },
+  {
+    "id": "paralelogramul-si-trapezul-10-16",
+    "tip": "simplu",
+    "intrebare": "Diagonala pătratului cu latura $3$ este:",
+    "variante": [
+      "$9$",
+      "$3\\sqrt2$",
+      "$6$",
+      "$3\\sqrt3$"
+    ],
+    "corect": 1,
+    "explicatie": "$d=a\\sqrt2$."
+  },
+  {
+    "id": "paralelogramul-si-trapezul-10-17",
+    "tip": "simplu",
+    "intrebare": "Un trapez are bazele $4$ și $8$. Linia mijlocie este:",
+    "variante": [
+      "$4$",
+      "$6$",
+      "$12$",
+      "$2$"
+    ],
+    "corect": 1,
+    "explicatie": "$\\dfrac{4+8}2=6$."
+  },
+  {
+    "id": "paralelogramul-si-trapezul-10-18",
+    "tip": "simplu",
+    "intrebare": "Trei unghiuri ale unui patrulater au $90^\\circ$, $90^\\circ$ și $100^\\circ$. Al patrulea are:",
+    "variante": [
+      "$80^\\circ$",
+      "$100^\\circ$",
+      "$180^\\circ$",
+      "$90^\\circ$"
+    ],
+    "corect": 0,
+    "explicatie": "$360^\\circ-280^\\circ=80^\\circ$."
+  }
+]

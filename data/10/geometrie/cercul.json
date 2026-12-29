@@ -1,0 +1,197 @@
+[
+  {
+    "id": "cercul-10-01",
+    "tip": "simplu",
+    "intrebare": "Cum se află diametrul când știm raza $r$?",
+    "variante": [
+      "$d=\\frac r2$",
+      "$d=2r$",
+      "$d=r$",
+      "$d=r^2$"
+    ],
+    "corect": 1,
+    "explicatie": "Diametrul trece prin centru și este format din două raze, deci $d=2r$."
+  },
+  {
+    "id": "cercul-10-02",
+    "tip": "simplu",
+    "intrebare": "Raza cercului este $5$. Cât este diametrul?",
+    "variante": [
+      "$2{,}5$",
+      "$25$",
+      "$5$",
+      "$10$"
+    ],
+    "corect": 3,
+    "explicatie": "$d=2r=2\\cdot5=10$."
+  },
+  {
+    "id": "cercul-10-03",
+    "tip": "simplu",
+    "intrebare": "Care este coarda cea mai lungă a unui cerc?",
+    "variante": [
+      "arcul",
+      "raza",
+      "diametrul",
+      "tangenta"
+    ],
+    "corect": 2,
+    "explicatie": "Diametrul este coarda care trece prin centru și are lungimea $2r$, cea mai mare posibilă pentru o coardă."
+  },
+  {
+    "id": "cercul-10-04",
+    "tip": "simplu",
+    "intrebare": "Raza dusă în punctul de tangență este față de tangentă:",
+    "variante": [
+      "oblică",
+      "paralelă",
+      "egală",
+      "perpendiculară"
+    ],
+    "corect": 3,
+    "explicatie": "Tangenta este perpendiculară pe raza dusă în punctul de tangență."
+  },
+  {
+    "id": "cercul-10-05",
+    "tip": "simplu",
+    "intrebare": "Tangentele duse dintr-un punct exterior la cerc sunt:",
+    "variante": [
+      "perpendiculare",
+      "paralele",
+      "diferite",
+      "egale"
+    ],
+    "corect": 3,
+    "explicatie": "Cele două tangente dintr-un punct exterior au lungimi egale (segmentele de tangență sunt congruente)."
+  },
+  {
+    "id": "cercul-10-06",
+    "tip": "simplu",
+    "intrebare": "Diametrul cercului este $12$. Raza este:",
+    "variante": [
+      "$12$",
+      "$24$",
+      "$4$",
+      "$6$"
+    ],
+    "corect": 3,
+    "explicatie": "$r=\\dfrac d2$."
+  },
+  {
+    "id": "cercul-10-07",
+    "tip": "simplu",
+    "intrebare": "Diametrul cercului este $9$. Raza este:",
+    "variante": [
+      "$4{,}5$",
+      "$9$",
+      "$18$",
+      "$3$"
+    ],
+    "corect": 0,
+    "explicatie": "$r=\\dfrac d2$."
+  },
+  {
+    "id": "cercul-10-08",
+    "tip": "simplu",
+    "intrebare": "Raza cercului este $7$. Diametrul este:",
+    "variante": [
+      "$14$",
+      "$7$",
+      "$3{,}5$",
+      "$49$"
+    ],
+    "corect": 0,
+    "explicatie": "$d=2r$."
+  },
+  {
+    "id": "cercul-10-09",
+    "tip": "simplu",
+    "intrebare": "Din punctul $M$ ducem tangentele $MA$ și $MB$. Dacă $MA=6$, atunci $MB=$",
+    "variante": [
+      "$12$",
+      "$3$",
+      "$36$",
+      "$6$"
+    ],
+    "corect": 3,
+    "explicatie": "Tangentele duse din același punct sunt egale."
+  },
+  {
+    "id": "cercul-10-10",
+    "tip": "simplu",
+    "intrebare": "$MA$ este tangentă la cercul cu centrul $O$ în punctul $A$. Unghiul $OAM$ are:",
+    "variante": [
+      "$90^\\circ$",
+      "$60^\\circ$",
+      "$180^\\circ$",
+      "$45^\\circ$"
+    ],
+    "corect": 0,
+    "explicatie": "Raza este perpendiculară pe tangentă în punctul de tangență."
+  },
+  {
+    "id": "cercul-10-11",
+    "tip": "simplu",
+    "intrebare": "Coarda care trece prin centrul cercului se numește:",
+    "variante": [
+      "diametru",
+      "arc",
+      "rază",
+      "tangentă"
+    ],
+    "corect": 0,
+    "explicatie": "Este cea mai lungă coardă."
+  },
+  {
+    "id": "cercul-10-12",
+    "tip": "simplu",
+    "intrebare": "Segmentul care unește centrul cu un punct al cercului se numește:",
+    "variante": [
+      "coardă",
+      "arc",
+      "diametru",
+      "rază"
+    ],
+    "corect": 3,
+    "explicatie": "Toate razele unui cerc sunt egale."
+  },
+  {
+    "id": "cercul-10-13",
+    "tip": "simplu",
+    "intrebare": "Segmentul care unește două puncte ale cercului se numește:",
+    "variante": [
+      "rază",
+      "arc",
+      "tangentă",
+      "coardă"
+    ],
+    "corect": 3,
+    "explicatie": "Arcul este porțiunea de cerc, coarda este segmentul."
+  },
+  {
+    "id": "cercul-10-14",
+    "tip": "simplu",
+    "intrebare": "Câte puncte comune are tangenta cu cercul?",
+    "variante": [
+      "unul",
+      "trei",
+      "două",
+      "niciunul"
+    ],
+    "corect": 0,
+    "explicatie": "Tangenta atinge cercul într-un singur punct."
+  },
+  {
+    "id": "cercul-10-15",
+    "tip": "simplu",
+    "intrebare": "Câte puncte comune are secanta cu cercul?",
+    "variante": [
+      "trei",
+      "niciunul",
+      "unul",
+      "două"
+    ],
+    "corect": 3,
+    "explicatie": "Secanta taie cercul în două puncte."
+  }
+]

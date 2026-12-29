@@ -1,0 +1,187 @@
+[
+  {
+    "id": "formule-de-adunare-10-01",
+    "tip": "simplu",
+    "intrebare": "Cât este $\\sin(a+b)$?",
+    "variante": [
+      "$\\sin a\\cos b-\\cos a\\sin b$",
+      "$\\sin a+\\sin b$",
+      "$\\sin a\\cos b+\\cos a\\sin b$",
+      "$\\cos a\\cos b-\\sin a\\sin b$"
+    ],
+    "corect": 2,
+    "explicatie": "Formula de adunare pentru sinus: $\\sin(a+b)=\\sin a\\cos b+\\cos a\\sin b$ (semne plus)."
+  },
+  {
+    "id": "formule-de-adunare-10-02",
+    "tip": "simplu",
+    "intrebare": "Cât este $\\sin(a-b)$?",
+    "variante": [
+      "$\\sin a\\cos b-\\cos a\\sin b$",
+      "$\\cos a\\cos b+\\sin a\\sin b$",
+      "$\\sin a-\\sin b$",
+      "$\\sin a\\cos b+\\cos a\\sin b$"
+    ],
+    "corect": 0,
+    "explicatie": "La sinusul diferenței semnul din mijloc este minus: $\\sin(a-b)=\\sin a\\cos b-\\cos a\\sin b$."
+  },
+  {
+    "id": "formule-de-adunare-10-03",
+    "tip": "simplu",
+    "intrebare": "Cât este $\\cos(a+b)$?",
+    "variante": [
+      "$\\cos a\\cos b-\\sin a\\sin b$",
+      "$\\cos a\\cos b+\\sin a\\sin b$",
+      "$\\cos a+\\cos b$",
+      "$\\sin a\\cos b+\\cos a\\sin b$"
+    ],
+    "corect": 0,
+    "explicatie": "Cosinusul sumei are semn schimbat: $\\cos(a+b)=\\cos a\\cos b-\\sin a\\sin b$."
+  },
+  {
+    "id": "formule-de-adunare-10-04",
+    "tip": "simplu",
+    "intrebare": "Cât este $\\cos(a-b)$?",
+    "variante": [
+      "$\\cos a\\cos b-\\sin a\\sin b$",
+      "$\\cos a\\cos b+\\sin a\\sin b$",
+      "$\\sin a\\cos b-\\cos a\\sin b$",
+      "$\\cos a-\\cos b$"
+    ],
+    "corect": 1,
+    "explicatie": "Cosinusul diferenței are semn schimbat față de diferență: $\\cos(a-b)=\\cos a\\cos b+\\sin a\\sin b$."
+  },
+  {
+    "id": "formule-de-adunare-10-05",
+    "tip": "simplu",
+    "intrebare": "Cât este $\\operatorname{tg}(a+b)$?",
+    "variante": [
+      "$\\operatorname{tg}a+\\operatorname{tg}b$",
+      "$\\frac{\\operatorname{tg}a+\\operatorname{tg}b}{1-\\operatorname{tg}a\\operatorname{tg}b}$",
+      "$\\frac{\\operatorname{tg}a-\\operatorname{tg}b}{1-\\operatorname{tg}a\\operatorname{tg}b}$",
+      "$\\frac{\\operatorname{tg}a+\\operatorname{tg}b}{1+\\operatorname{tg}a\\operatorname{tg}b}$"
+    ],
+    "corect": 1,
+    "explicatie": "Formula este $\\operatorname{tg}(a+b)=\\frac{\\operatorname{tg}a+\\operatorname{tg}b}{1-\\operatorname{tg}a\\operatorname{tg}b}$: la numitor apare minus."
+  },
+  {
+    "id": "formule-de-adunare-10-06",
+    "tip": "simplu",
+    "intrebare": "Cum calculăm $\\sin75^\\circ$?",
+    "variante": [
+      "$2\\sin30^\\circ$",
+      "$\\sin(90^\\circ-30^\\circ)$",
+      "$\\sin45^\\circ+\\sin30^\\circ$",
+      "$\\sin(45^\\circ+30^\\circ)$"
+    ],
+    "corect": 3,
+    "explicatie": "$75^\\circ=45^\\circ+30^\\circ$, ambele cu valori cunoscute, deci aplicăm formula $\\sin(a+b)$."
+  },
+  {
+    "id": "formule-de-adunare-10-07",
+    "tip": "simplu",
+    "intrebare": "Cum calculăm $\\cos15^\\circ$?",
+    "variante": [
+      "$\\frac{\\cos30^\\circ}{2}$",
+      "$\\cos(45^\\circ-30^\\circ)$",
+      "$\\cos(60^\\circ-30^\\circ)$",
+      "$\\cos45^\\circ-\\cos30^\\circ$"
+    ],
+    "corect": 1,
+    "explicatie": "$15^\\circ=45^\\circ-30^\\circ$, deci aplicăm formula $\\cos(a-b)$ cu valorile din tabel."
+  },
+  {
+    "id": "formule-de-adunare-10-08",
+    "tip": "simplu",
+    "intrebare": "Dacă $\\sin x=\\frac35$ și $\\cos x=\\frac45$, cât este $\\operatorname{tg}x$?",
+    "variante": [
+      "$\\frac{12}{25}$",
+      "$\\frac43$",
+      "$\\frac34$",
+      "$\\frac15$"
+    ],
+    "corect": 2,
+    "explicatie": "$\\operatorname{tg}x=\\frac{\\sin x}{\\cos x}=\\frac35:\\frac45=\\frac34$."
+  },
+  {
+    "id": "formule-de-adunare-10-09",
+    "tip": "multiplu",
+    "intrebare": "Care formule sunt corecte?",
+    "variante": [
+      "$\\sin(a+b)=\\sin a+\\sin b$",
+      "$\\cos(a+b)=\\cos a\\cos b+\\sin a\\sin b$",
+      "$\\cos(a-b)=\\cos a\\cos b+\\sin a\\sin b$",
+      "$\\sin(a+b)=\\sin a\\cos b+\\cos a\\sin b$"
+    ],
+    "corect": [
+      2,
+      3
+    ],
+    "explicatie": "Formulele corecte: $\\cos(a-b)=\\cos a\\cos b+\\sin a\\sin b$ și $\\sin(a+b)=\\sin a\\cos b+\\cos a\\sin b$. Sinusul nu se distribuie: $\\sin(a+b)\\neq\\sin a+\\sin b$."
+  },
+  {
+    "id": "formule-de-adunare-10-10",
+    "tip": "simplu",
+    "intrebare": "$\\operatorname{tg}(a-b)=$",
+    "variante": [
+      "$\\dfrac{\\operatorname{tg}a-\\operatorname{tg}b}{1+\\operatorname{tg}a\\operatorname{tg}b}$",
+      "$\\operatorname{tg}a-\\operatorname{tg}b$",
+      "$\\dfrac{\\operatorname{tg}a-\\operatorname{tg}b}{1-\\operatorname{tg}a\\operatorname{tg}b}$",
+      "$\\dfrac{\\operatorname{tg}a+\\operatorname{tg}b}{1+\\operatorname{tg}a\\operatorname{tg}b}$"
+    ],
+    "corect": 0,
+    "explicatie": "Minus sus, plus jos."
+  },
+  {
+    "id": "formule-de-adunare-10-11",
+    "tip": "simplu",
+    "intrebare": "$\\sin20^\\circ\\cos10^\\circ+\\cos20^\\circ\\sin10^\\circ=$",
+    "variante": [
+      "$\\sin10^\\circ$",
+      "$\\dfrac{\\sqrt3}2$",
+      "$1$",
+      "$\\dfrac12$"
+    ],
+    "corect": 3,
+    "explicatie": "$\\sin(20^\\circ+10^\\circ)=\\sin30^\\circ$."
+  },
+  {
+    "id": "formule-de-adunare-10-12",
+    "tip": "simplu",
+    "intrebare": "$\\sin40^\\circ\\cos10^\\circ-\\cos40^\\circ\\sin10^\\circ=$",
+    "variante": [
+      "$\\sin50^\\circ$",
+      "$0$",
+      "$\\dfrac{\\sqrt3}2$",
+      "$\\dfrac12$"
+    ],
+    "corect": 3,
+    "explicatie": "$\\sin(40^\\circ-10^\\circ)=\\sin30^\\circ$."
+  },
+  {
+    "id": "formule-de-adunare-10-13",
+    "tip": "simplu",
+    "intrebare": "$\\cos40^\\circ\\cos20^\\circ-\\sin40^\\circ\\sin20^\\circ=$",
+    "variante": [
+      "$1$",
+      "$\\dfrac{\\sqrt3}2$",
+      "$\\dfrac12$",
+      "$\\cos20^\\circ$"
+    ],
+    "corect": 2,
+    "explicatie": "$\\cos(40^\\circ+20^\\circ)=\\cos60^\\circ$."
+  },
+  {
+    "id": "formule-de-adunare-10-14",
+    "tip": "simplu",
+    "intrebare": "$\\cos50^\\circ\\cos5^\\circ+\\sin50^\\circ\\sin5^\\circ=$",
+    "variante": [
+      "$1$",
+      "$\\dfrac12$",
+      "$\\cos55^\\circ$",
+      "$\\dfrac{\\sqrt2}2$"
+    ],
+    "corect": 3,
+    "explicatie": "$\\cos(50^\\circ-5^\\circ)=\\cos45^\\circ$."
+  }
+]
