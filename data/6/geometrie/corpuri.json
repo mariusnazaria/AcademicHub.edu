@@ -1,0 +1,189 @@
+[
+  {
+    "id": "corpuri-6-01",
+    "tip": "simplu",
+    "intrebare": "Cum se numește corpul?",
+    "variante": [
+      "piramidă",
+      "cilindru",
+      "cub",
+      "con"
+    ],
+    "corect": 2,
+    "imagine": "data/imagini/g6-corp_cub.svg",
+    "explicatie": "Toate fețele sunt pătrate."
+  },
+  {
+    "id": "corpuri-6-02",
+    "tip": "simplu",
+    "intrebare": "Cum se numește corpul?",
+    "variante": [
+      "sferă",
+      "cilindru",
+      "con",
+      "prismă"
+    ],
+    "corect": 1,
+    "imagine": "data/imagini/g6-corp_cilindru.svg",
+    "explicatie": "Are două baze în formă de disc."
+  },
+  {
+    "id": "corpuri-6-03",
+    "tip": "simplu",
+    "intrebare": "Cum se numește corpul?",
+    "variante": [
+      "con",
+      "cilindru",
+      "sferă",
+      "piramidă"
+    ],
+    "corect": 0,
+    "imagine": "data/imagini/g6-corp_con.svg",
+    "explicatie": "Are o bază în formă de disc și un vârf."
+  },
+  {
+    "id": "corpuri-6-04",
+    "tip": "simplu",
+    "intrebare": "Cum se numește corpul?",
+    "variante": [
+      "cub",
+      "piramidă",
+      "cilindru",
+      "con"
+    ],
+    "corect": 1,
+    "imagine": "data/imagini/g6-corp_piramida.svg",
+    "explicatie": "Fețele laterale sunt triunghiuri cu vârf comun."
+  },
+  {
+    "id": "corpuri-6-05",
+    "tip": "simplu",
+    "intrebare": "Cum se numește corpul?",
+    "variante": [
+      "cilindru",
+      "con",
+      "sferă",
+      "cub"
+    ],
+    "corect": 2,
+    "imagine": "data/imagini/g6-corp_sfera.svg",
+    "explicatie": "Are forma unei mingi."
+  },
+  {
+    "id": "corpuri-6-06",
+    "tip": "simplu",
+    "intrebare": "Câte fețe are un cub?",
+    "variante": [
+      "$4$",
+      "$8$",
+      "$12$",
+      "$6$"
+    ],
+    "corect": 3,
+    "explicatie": "Sus, jos și patru în jur."
+  },
+  {
+    "id": "corpuri-6-07",
+    "tip": "simplu",
+    "intrebare": "Câte muchii are un cub?",
+    "variante": [
+      "$12$",
+      "$6$",
+      "$4$",
+      "$8$"
+    ],
+    "corect": 0,
+    "explicatie": "$4$ sus, $4$ jos și $4$ laterale."
+  },
+  {
+    "id": "corpuri-6-08",
+    "tip": "simplu",
+    "intrebare": "Câte vârfuri are un cub?",
+    "variante": [
+      "$12$",
+      "$8$",
+      "$4$",
+      "$6$"
+    ],
+    "corect": 1,
+    "explicatie": "$4$ sus și $4$ jos."
+  },
+  {
+    "id": "corpuri-6-09",
+    "tip": "simplu",
+    "intrebare": "Fețele cubului sunt:",
+    "variante": [
+      "pătrate",
+      "discuri",
+      "trapeze",
+      "triunghiuri"
+    ],
+    "corect": 0,
+    "explicatie": "Toate $6$ sunt egale."
+  },
+  {
+    "id": "corpuri-6-10",
+    "tip": "simplu",
+    "intrebare": "Fețele paralelipipedului dreptunghic sunt:",
+    "variante": [
+      "triunghiuri",
+      "trapeze",
+      "dreptunghiuri",
+      "discuri"
+    ],
+    "corect": 2,
+    "explicatie": "Fețele opuse sunt egale."
+  },
+  {
+    "id": "corpuri-6-11",
+    "tip": "simplu",
+    "intrebare": "Baza conului este:",
+    "variante": [
+      "un pătrat",
+      "un disc",
+      "un triunghi",
+      "un dreptunghi"
+    ],
+    "corect": 1,
+    "explicatie": "Conul are o singură bază."
+  },
+  {
+    "id": "corpuri-6-12",
+    "tip": "simplu",
+    "intrebare": "Suprafața laterală desfășurată a cilindrului este:",
+    "variante": [
+      "un trapez",
+      "un disc",
+      "un dreptunghi",
+      "un triunghi"
+    ],
+    "corect": 2,
+    "explicatie": "O tăiem pe înălțime și o întindem."
+  },
+  {
+    "id": "corpuri-6-13",
+    "tip": "simplu",
+    "intrebare": "Câte baze are cilindrul?",
+    "variante": [
+      "$0$",
+      "$1$",
+      "$6$",
+      "$2$"
+    ],
+    "corect": 3,
+    "explicatie": "Una sus și una jos."
+  },
+  {
+    "id": "corpuri-6-14",
+    "tip": "simplu",
+    "intrebare": "Câte vârfuri are piramida cu baza pătrat?",
+    "variante": [
+      "$8$",
+      "$6$",
+      "$4$",
+      "$5$"
+    ],
+    "corect": 3,
+    "explicatie": "$4$ la bază și unul sus."
+  }
+]

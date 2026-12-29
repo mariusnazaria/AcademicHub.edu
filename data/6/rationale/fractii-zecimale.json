@@ -1,0 +1,197 @@
+[
+  {
+    "id": "fractii-zecimale-6-01",
+    "tip": "simplu",
+    "intrebare": "$\\dfrac12=$",
+    "variante": [
+      "$1{,}2$",
+      "$0{,}5$",
+      "$0{,}2$",
+      "$0{,}12$"
+    ],
+    "corect": 1,
+    "explicatie": "$1:2=0{,}5$."
+  },
+  {
+    "id": "fractii-zecimale-6-02",
+    "tip": "simplu",
+    "intrebare": "$\\dfrac14=$",
+    "variante": [
+      "$0{,}14$",
+      "$0{,}25$",
+      "$0{,}4$",
+      "$1{,}4$"
+    ],
+    "corect": 1,
+    "explicatie": "$1:4=0{,}25$."
+  },
+  {
+    "id": "fractii-zecimale-6-03",
+    "tip": "simplu",
+    "intrebare": "$\\dfrac34=$",
+    "variante": [
+      "$0{,}34$",
+      "$0{,}75$",
+      "$0{,}7$",
+      "$3{,}4$"
+    ],
+    "corect": 1,
+    "explicatie": "$3\\cdot0{,}25=0{,}75$."
+  },
+  {
+    "id": "fractii-zecimale-6-04",
+    "tip": "simplu",
+    "intrebare": "$\\dfrac15=$",
+    "variante": [
+      "$0{,}15$",
+      "$0{,}5$",
+      "$0{,}2$",
+      "$1{,}5$"
+    ],
+    "corect": 2,
+    "explicatie": "$\\dfrac15=\\dfrac2{10}$."
+  },
+  {
+    "id": "fractii-zecimale-6-05",
+    "tip": "simplu",
+    "intrebare": "$\\dfrac25=$",
+    "variante": [
+      "$0{,}2$",
+      "$0{,}25$",
+      "$0{,}4$",
+      "$2{,}5$"
+    ],
+    "corect": 2,
+    "explicatie": "$\\dfrac25=\\dfrac4{10}$."
+  },
+  {
+    "id": "fractii-zecimale-6-06",
+    "tip": "simplu",
+    "intrebare": "$\\dfrac7{10}=$",
+    "variante": [
+      "$0{,}07$",
+      "$0{,}17$",
+      "$7{,}1$",
+      "$0{,}7$"
+    ],
+    "corect": 3,
+    "explicatie": "O cifră după virgulă."
+  },
+  {
+    "id": "fractii-zecimale-6-07",
+    "tip": "simplu",
+    "intrebare": "$\\dfrac3{100}=$",
+    "variante": [
+      "$3{,}1$",
+      "$0{,}03$",
+      "$0{,}003$",
+      "$0{,}3$"
+    ],
+    "corect": 1,
+    "explicatie": "Două cifre după virgulă."
+  },
+  {
+    "id": "fractii-zecimale-6-08",
+    "tip": "simplu",
+    "intrebare": "$\\dfrac52=$",
+    "variante": [
+      "$0{,}4$",
+      "$0{,}52$",
+      "$2{,}5$",
+      "$5{,}2$"
+    ],
+    "corect": 2,
+    "explicatie": "$5:2=2{,}5$."
+  },
+  {
+    "id": "fractii-zecimale-6-09",
+    "tip": "simplu",
+    "intrebare": "$0{,}6$, scris ca fracție ireductibilă, este:",
+    "variante": [
+      "$\\dfrac53$",
+      "$\\dfrac16$",
+      "$\\dfrac6{100}$",
+      "$\\dfrac35$"
+    ],
+    "corect": 3,
+    "explicatie": "$\\dfrac6{10}=\\dfrac35$."
+  },
+  {
+    "id": "fractii-zecimale-6-10",
+    "tip": "simplu",
+    "intrebare": "$0{,}25$, scris ca fracție ireductibilă, este:",
+    "variante": [
+      "$\\dfrac52$",
+      "$\\dfrac25$",
+      "$\\dfrac14$",
+      "$\\dfrac12$"
+    ],
+    "corect": 2,
+    "explicatie": "$\\dfrac{25}{100}=\\dfrac14$."
+  },
+  {
+    "id": "fractii-zecimale-6-11",
+    "tip": "simplu",
+    "intrebare": "$1{,}5$, scris ca fracție ireductibilă, este:",
+    "variante": [
+      "$\\dfrac15$",
+      "$\\dfrac32$",
+      "$\\dfrac23$",
+      "$\\dfrac52$"
+    ],
+    "corect": 1,
+    "explicatie": "$\\dfrac{15}{10}=\\dfrac32$."
+  },
+  {
+    "id": "fractii-zecimale-6-12",
+    "tip": "simplu",
+    "intrebare": "$2{,}4\\cdot10=$",
+    "variante": [
+      "$2{,}40$",
+      "$0{,}24$",
+      "$240$",
+      "$24$"
+    ],
+    "corect": 3,
+    "explicatie": "Mutăm virgula cu o cifră la dreapta."
+  },
+  {
+    "id": "fractii-zecimale-6-13",
+    "tip": "simplu",
+    "intrebare": "$35{,}7:100=$",
+    "variante": [
+      "$3570$",
+      "$0{,}357$",
+      "$0{,}0357$",
+      "$3{,}57$"
+    ],
+    "corect": 1,
+    "explicatie": "Mutăm virgula cu două cifre la stânga."
+  },
+  {
+    "id": "fractii-zecimale-6-14",
+    "tip": "simplu",
+    "intrebare": "$\\dfrac13=$",
+    "variante": [
+      "$0{,}13$",
+      "$0{,}3$",
+      "$0{,}(3)$",
+      "$1{,}3$"
+    ],
+    "corect": 2,
+    "explicatie": "$1:3=0{,}333\\dots$"
+  },
+  {
+    "id": "fractii-zecimale-6-15",
+    "tip": "simplu",
+    "intrebare": "O fracție ireductibilă se transformă în număr zecimal finit dacă numitorul are doar factorii:",
+    "variante": [
+      "$3$ și $7$",
+      "$2$ și $5$",
+      "$2$ și $3$",
+      "$3$ și $5$"
+    ],
+    "corect": 1,
+    "explicatie": "De exemplu $\\dfrac18$ și $\\dfrac1{20}$."
+  }
+]

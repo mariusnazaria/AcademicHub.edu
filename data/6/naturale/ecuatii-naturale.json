@@ -1,0 +1,210 @@
+[
+  {
+    "id": "ecuatii-naturale-6-01",
+    "tip": "simplu",
+    "intrebare": "Rezolvă: $x+15=40$.",
+    "variante": [
+      "$x=55$",
+      "$x=15$",
+      "$x=25$",
+      "$x=35$"
+    ],
+    "corect": 2,
+    "explicatie": "Termenul necunoscut este $40-15$."
+  },
+  {
+    "id": "ecuatii-naturale-6-02",
+    "tip": "simplu",
+    "intrebare": "Rezolvă: $x-12=30$.",
+    "variante": [
+      "$x=32$",
+      "$x=28$",
+      "$x=18$",
+      "$x=42$"
+    ],
+    "corect": 3,
+    "explicatie": "Descăzutul este $30+12$."
+  },
+  {
+    "id": "ecuatii-naturale-6-03",
+    "tip": "simplu",
+    "intrebare": "Rezolvă: $50-x=20$.",
+    "variante": [
+      "$x=20$",
+      "$x=70$",
+      "$x=30$",
+      "$x=40$"
+    ],
+    "corect": 2,
+    "explicatie": "Scăzătorul este $50-20$."
+  },
+  {
+    "id": "ecuatii-naturale-6-04",
+    "tip": "simplu",
+    "intrebare": "Rezolvă: $6x=42$.",
+    "variante": [
+      "$x=8$",
+      "$x=36$",
+      "$x=7$",
+      "$x=48$"
+    ],
+    "corect": 2,
+    "explicatie": "Factorul necunoscut este $42:6$."
+  },
+  {
+    "id": "ecuatii-naturale-6-05",
+    "tip": "simplu",
+    "intrebare": "Rezolvă: $x:5=8$.",
+    "variante": [
+      "$x=45$",
+      "$x=3$",
+      "$x=40$",
+      "$x=13$"
+    ],
+    "corect": 2,
+    "explicatie": "Deîmpărțitul este $8\\cdot5$."
+  },
+  {
+    "id": "ecuatii-naturale-6-06",
+    "tip": "simplu",
+    "intrebare": "Rezolvă: $36:x=4$.",
+    "variante": [
+      "$x=144$",
+      "$x=9$",
+      "$x=32$",
+      "$x=8$"
+    ],
+    "corect": 1,
+    "explicatie": "Împărțitorul este $36:4$."
+  },
+  {
+    "id": "ecuatii-naturale-6-07",
+    "tip": "simplu",
+    "intrebare": "Rezolvă: $2x+1=11$.",
+    "variante": [
+      "$x=5$",
+      "$x=4$",
+      "$x=10$",
+      "$x=6$"
+    ],
+    "corect": 0,
+    "explicatie": "$2x=10$, deci $x=5$."
+  },
+  {
+    "id": "ecuatii-naturale-6-08",
+    "tip": "simplu",
+    "intrebare": "Rezolvă: $3x-6=0$.",
+    "variante": [
+      "$x=2$",
+      "$x=3$",
+      "$x=6$",
+      "$x=0$"
+    ],
+    "corect": 0,
+    "explicatie": "$3x=6$, deci $x=2$."
+  },
+  {
+    "id": "ecuatii-naturale-6-09",
+    "tip": "simplu",
+    "intrebare": "Rezolvă: $4x+3=23$.",
+    "variante": [
+      "$x=4$",
+      "$x=5$",
+      "$x=20$",
+      "$x=6$"
+    ],
+    "corect": 1,
+    "explicatie": "$4x=20$, deci $x=5$."
+  },
+  {
+    "id": "ecuatii-naturale-6-10",
+    "tip": "simplu",
+    "intrebare": "Rezolvă: $5(x+1)=20$.",
+    "variante": [
+      "$x=4$",
+      "$x=15$",
+      "$x=3$",
+      "$x=5$"
+    ],
+    "corect": 2,
+    "explicatie": "$x+1=4$, deci $x=3$."
+  },
+  {
+    "id": "ecuatii-naturale-6-11",
+    "tip": "simplu",
+    "intrebare": "Pentru $x=3$, cât este $4x+2$?",
+    "variante": [
+      "$45$",
+      "$9$",
+      "$14$",
+      "$20$"
+    ],
+    "corect": 2,
+    "explicatie": "$4\\cdot3+2=14$."
+  },
+  {
+    "id": "ecuatii-naturale-6-12",
+    "tip": "simplu",
+    "intrebare": "Pentru $a=5$, cât este $a^2-1$?",
+    "variante": [
+      "$9$",
+      "$16$",
+      "$26$",
+      "$24$"
+    ],
+    "corect": 3,
+    "explicatie": "$25-1=24$."
+  },
+  {
+    "id": "ecuatii-naturale-6-13",
+    "tip": "simplu",
+    "intrebare": "Ce soluție are în $\\mathbb{N}$ ecuația $2x=7$?",
+    "variante": [
+      "$x=5$",
+      "$x=3$",
+      "$x=14$",
+      "nu are soluții"
+    ],
+    "corect": 3,
+    "explicatie": "$7$ nu se împarte exact la $2$."
+  },
+  {
+    "id": "ecuatii-naturale-6-14",
+    "tip": "simplu",
+    "intrebare": "Primul pas la $3x+5=20$ este:",
+    "variante": [
+      "scădem $5$",
+      "împărțim la $5$",
+      "adunăm $5$",
+      "înmulțim cu $3$"
+    ],
+    "corect": 0,
+    "explicatie": "$3x=20-5$."
+  },
+  {
+    "id": "ecuatii-naturale-6-15",
+    "tip": "simplu",
+    "intrebare": "„Un număr mărit cu $7$ este $19$” se scrie:",
+    "variante": [
+      "$x+7=19$",
+      "$x+19=7$",
+      "$x-7=19$",
+      "$7x=19$"
+    ],
+    "corect": 0,
+    "explicatie": "„Mărit cu” înseamnă adunare."
+  },
+  {
+    "id": "ecuatii-naturale-6-16",
+    "tip": "simplu",
+    "intrebare": "„Dublul unui număr este $18$” se scrie:",
+    "variante": [
+      "$x:2=18$",
+      "$2x=18$",
+      "$x^2=18$",
+      "$x+2=18$"
+    ],
+    "corect": 1,
+    "explicatie": "„Dublul” înseamnă înmulțit cu $2$."
+  }
+]

@@ -1,0 +1,190 @@
+[
+  {
+    "id": "media-diagrame-6-01",
+    "tip": "simplu",
+    "intrebare": "Media aritmetică se află așa:",
+    "variante": [
+      "suma împărțită la câte numere sunt",
+      "suma înmulțită cu câte numere sunt",
+      "numărul din mijloc",
+      "cel mai mare minus cel mai mic"
+    ],
+    "corect": 0,
+    "explicatie": "De exemplu media lui $4$ și $6$ este $10:2$."
+  },
+  {
+    "id": "media-diagrame-6-02",
+    "tip": "simplu",
+    "intrebare": "Media numerelor $4$ și $10$ este:",
+    "variante": [
+      "$6$",
+      "$7$",
+      "$5$",
+      "$14$"
+    ],
+    "corect": 1,
+    "explicatie": "$(4+10):2$."
+  },
+  {
+    "id": "media-diagrame-6-03",
+    "tip": "simplu",
+    "intrebare": "Media numerelor $7,\\ 8,\\ 9$ este:",
+    "variante": [
+      "$12$",
+      "$24$",
+      "$8$",
+      "$7$"
+    ],
+    "corect": 2,
+    "explicatie": "$24:3=8$."
+  },
+  {
+    "id": "media-diagrame-6-04",
+    "tip": "simplu",
+    "intrebare": "Media numerelor $2,\\ 4,\\ 6,\\ 8$ este:",
+    "variante": [
+      "$5$",
+      "$6$",
+      "$20$",
+      "$4$"
+    ],
+    "corect": 0,
+    "explicatie": "$20:4=5$."
+  },
+  {
+    "id": "media-diagrame-6-05",
+    "tip": "simplu",
+    "intrebare": "Notele $9,\\ 8,\\ 10$. Media este:",
+    "variante": [
+      "$10$",
+      "$8$",
+      "$27$",
+      "$9$"
+    ],
+    "corect": 3,
+    "explicatie": "$27:3=9$."
+  },
+  {
+    "id": "media-diagrame-6-06",
+    "tip": "simplu",
+    "intrebare": "Media a două numere este $6$. Suma lor este:",
+    "variante": [
+      "$8$",
+      "$6$",
+      "$3$",
+      "$12$"
+    ],
+    "corect": 3,
+    "explicatie": "$6\\cdot2=12$."
+  },
+  {
+    "id": "media-diagrame-6-07",
+    "tip": "simplu",
+    "intrebare": "Media lui $-3$ și $3$ este:",
+    "variante": [
+      "$3$",
+      "$0$",
+      "$6$",
+      "$-3$"
+    ],
+    "corect": 1,
+    "explicatie": "$0:2=0$."
+  },
+  {
+    "id": "media-diagrame-6-08",
+    "tip": "simplu",
+    "intrebare": "Diagrama arată câte cărți s-au vândut pe zi. În ce zi s-au vândut cele mai multe cărți?",
+    "variante": [
+      "luni",
+      "marți",
+      "joi",
+      "miercuri"
+    ],
+    "corect": 2,
+    "imagine": "data/imagini/g6-bare_luni4_marti6_miercuri3_joi7.svg",
+    "explicatie": "Coloana cea mai înaltă."
+  },
+  {
+    "id": "media-diagrame-6-09",
+    "tip": "simplu",
+    "intrebare": "Diagrama arată câte cărți s-au vândut pe zi. Câte s-au vândut marți?",
+    "variante": [
+      "$6$",
+      "$7$",
+      "$3$",
+      "$4$"
+    ],
+    "corect": 0,
+    "imagine": "data/imagini/g6-bare_luni4_marti6_miercuri3_joi7.svg",
+    "explicatie": "Citim înălțimea coloanei."
+  },
+  {
+    "id": "media-diagrame-6-10",
+    "tip": "simplu",
+    "intrebare": "Diagrama arată câte cărți s-au vândut pe zi. Câte s-au vândut în total?",
+    "variante": [
+      "$4$",
+      "$18$",
+      "$20$",
+      "$7$"
+    ],
+    "corect": 2,
+    "imagine": "data/imagini/g6-bare_luni4_marti6_miercuri3_joi7.svg",
+    "explicatie": "$4+6+3+7=20$."
+  },
+  {
+    "id": "media-diagrame-6-11",
+    "tip": "simplu",
+    "intrebare": "Diagrama arată câte cărți s-au vândut pe zi. Câte s-au vândut în medie pe zi?",
+    "variante": [
+      "$4$",
+      "$6$",
+      "$5$",
+      "$20$"
+    ],
+    "corect": 2,
+    "imagine": "data/imagini/g6-bare_luni4_marti6_miercuri3_joi7.svg",
+    "explicatie": "$20:4=5$."
+  },
+  {
+    "id": "media-diagrame-6-12",
+    "tip": "simplu",
+    "intrebare": "Diagrama arată cărțile unei biblioteci. În ce limbă sunt cele mai multe?",
+    "variante": [
+      "engleză",
+      "germană",
+      "franceză",
+      "română"
+    ],
+    "corect": 3,
+    "imagine": "data/imagini/g6-pie_romana50_engleza25_franceza15_german.svg",
+    "explicatie": "Sectorul cel mai mare."
+  },
+  {
+    "id": "media-diagrame-6-13",
+    "tip": "simplu",
+    "intrebare": "Diagrama arată cărțile unei biblioteci. Ce parte din cărți sunt în engleză?",
+    "variante": [
+      "$\\dfrac1{10}$",
+      "$\\dfrac12$",
+      "$\\dfrac25$",
+      "$\\dfrac14$"
+    ],
+    "corect": 3,
+    "imagine": "data/imagini/g6-pie_romana50_engleza25_franceza15_german.svg",
+    "explicatie": "$25\\%=\\dfrac14$."
+  },
+  {
+    "id": "media-diagrame-6-14",
+    "tip": "simplu",
+    "intrebare": "Câte procente are toată diagrama circulară?",
+    "variante": [
+      "$360\\%$",
+      "$100\\%$",
+      "$10\\%$",
+      "$50\\%$"
+    ],
+    "corect": 1,
+    "explicatie": "Cercul întreg este întregul."
+  }
+]

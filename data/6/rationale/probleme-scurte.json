@@ -1,0 +1,171 @@
+[
+  {
+    "id": "probleme-scurte-6-01",
+    "tip": "simplu",
+    "intrebare": "$5$ caiete costă $60$ lei. Cât costă un caiet?",
+    "variante": [
+      "$55$ lei",
+      "$300$ lei",
+      "$15$ lei",
+      "$12$ lei"
+    ],
+    "corect": 3,
+    "explicatie": "$60:5=12$."
+  },
+  {
+    "id": "probleme-scurte-6-02",
+    "tip": "simplu",
+    "intrebare": "$3$ kg de mere costă $45$ lei. Cât costă $4$ kg?",
+    "variante": [
+      "$46$ lei",
+      "$60$ lei",
+      "$90$ lei",
+      "$180$ lei"
+    ],
+    "corect": 1,
+    "explicatie": "Un kilogram costă $15$ lei."
+  },
+  {
+    "id": "probleme-scurte-6-03",
+    "tip": "simplu",
+    "intrebare": "$12$ cutii costă $432$ lei. Primul pas ca să aflăm prețul a $8$ cutii este:",
+    "variante": [
+      "$432\\cdot8$",
+      "$432:12$",
+      "$432:8$",
+      "$12-8$"
+    ],
+    "corect": 1,
+    "explicatie": "Întâi aflăm cât costă o cutie."
+  },
+  {
+    "id": "probleme-scurte-6-04",
+    "tip": "simplu",
+    "intrebare": "Ion are $x$ lei, Ana de $3$ ori mai mult. Ana are:",
+    "variante": [
+      "$x:3$",
+      "$x-3$",
+      "$x+3$",
+      "$3x$"
+    ],
+    "corect": 3,
+    "explicatie": "„De $3$ ori mai mult” înseamnă înmulțire."
+  },
+  {
+    "id": "probleme-scurte-6-05",
+    "tip": "simplu",
+    "intrebare": "Ion are $x$ lei, Ana cu $3$ lei mai mult. Ana are:",
+    "variante": [
+      "$x+3$",
+      "$3x$",
+      "$x:3$",
+      "$x-3$"
+    ],
+    "corect": 0,
+    "explicatie": "„Cu $3$ mai mult” înseamnă adunare."
+  },
+  {
+    "id": "probleme-scurte-6-06",
+    "tip": "simplu",
+    "intrebare": "Suma a două numere este $20$, iar unul este de $3$ ori mai mare. Numărul mai mic este:",
+    "variante": [
+      "$15$",
+      "$10$",
+      "$5$",
+      "$4$"
+    ],
+    "corect": 2,
+    "explicatie": "$x+3x=20$, deci $4x=20$."
+  },
+  {
+    "id": "probleme-scurte-6-07",
+    "tip": "simplu",
+    "intrebare": "Suma a două numere este $20$, iar diferența $4$. Numărul mai mare este:",
+    "variante": [
+      "$16$",
+      "$12$",
+      "$8$",
+      "$24$"
+    ],
+    "corect": 1,
+    "explicatie": "$(20+4):2=12$."
+  },
+  {
+    "id": "probleme-scurte-6-08",
+    "tip": "simplu",
+    "intrebare": "Suma a două numere este $30$, iar diferența $6$. Numărul mai mic este:",
+    "variante": [
+      "$18$",
+      "$24$",
+      "$12$",
+      "$15$"
+    ],
+    "corect": 2,
+    "explicatie": "$(30-6):2=12$."
+  },
+  {
+    "id": "probleme-scurte-6-09",
+    "tip": "simplu",
+    "intrebare": "M-am gândit la un număr, l-am înmulțit cu $2$, am adunat $3$ și am obținut $11$. Numărul este:",
+    "variante": [
+      "$25$",
+      "$7$",
+      "$4$",
+      "$8$"
+    ],
+    "corect": 2,
+    "explicatie": "Mergem invers: $11-3=8$, apoi $8:2$."
+  },
+  {
+    "id": "probleme-scurte-6-10",
+    "tip": "simplu",
+    "intrebare": "M-am gândit la un număr, am scăzut $5$ și am obținut $9$. Numărul este:",
+    "variante": [
+      "$4$",
+      "$45$",
+      "$9$",
+      "$14$"
+    ],
+    "corect": 3,
+    "explicatie": "Mergem invers: $9+5$."
+  },
+  {
+    "id": "probleme-scurte-6-11",
+    "tip": "simplu",
+    "intrebare": "La metoda mersului invers, înmulțirea se desface prin:",
+    "variante": [
+      "înmulțire",
+      "scădere",
+      "împărțire",
+      "adunare"
+    ],
+    "corect": 2,
+    "explicatie": "Facem operația inversă."
+  },
+  {
+    "id": "probleme-scurte-6-12",
+    "tip": "simplu",
+    "intrebare": "O mașină parcurge $180$ km în $3$ ore. Viteza ei este:",
+    "variante": [
+      "$177$ km/h",
+      "$60$ km/h",
+      "$90$ km/h",
+      "$540$ km/h"
+    ],
+    "corect": 1,
+    "explicatie": "$v=s:t$."
+  },
+  {
+    "id": "probleme-scurte-6-13",
+    "tip": "simplu",
+    "intrebare": "Cu $70$ km/h, în $2$ ore parcurgem:",
+    "variante": [
+      "$72$ km",
+      "$35$ km",
+      "$68$ km",
+      "$140$ km"
+    ],
+    "corect": 3,
+    "explicatie": "$s=v\\cdot t$."
+  }
+]

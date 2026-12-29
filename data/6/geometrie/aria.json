@@ -1,0 +1,186 @@
+[
+  {
+    "id": "aria-6-01",
+    "tip": "simplu",
+    "intrebare": "Aria pătratului cu latura $a$ este:",
+    "variante": [
+      "$a^3$",
+      "$a^2$",
+      "$2a$",
+      "$4a$"
+    ],
+    "corect": 1,
+    "explicatie": "Latura înmulțită cu latura."
+  },
+  {
+    "id": "aria-6-02",
+    "tip": "simplu",
+    "intrebare": "Aria dreptunghiului cu laturile $L$ și $l$ este:",
+    "variante": [
+      "$L\\cdot l$",
+      "$L+l$",
+      "$L^2$",
+      "$2(L+l)$"
+    ],
+    "corect": 0,
+    "explicatie": "Lungimea înmulțită cu lățimea."
+  },
+  {
+    "id": "aria-6-03",
+    "tip": "simplu",
+    "intrebare": "Aria pătratului este:",
+    "variante": [
+      "$36$",
+      "$12$",
+      "$30$",
+      "$24$"
+    ],
+    "corect": 0,
+    "imagine": "data/imagini/g6-poli_patrat_6.svg",
+    "explicatie": "$6^2$."
+  },
+  {
+    "id": "aria-6-04",
+    "tip": "simplu",
+    "intrebare": "Aria dreptunghiului este:",
+    "variante": [
+      "$45$",
+      "$26$",
+      "$13$",
+      "$40$"
+    ],
+    "corect": 3,
+    "imagine": "data/imagini/g6-poli_dreptunghi_8_5.svg",
+    "explicatie": "$8\\cdot5$."
+  },
+  {
+    "id": "aria-6-05",
+    "tip": "simplu",
+    "intrebare": "Pătratul are latura de $10$ cm. Aria este:",
+    "variante": [
+      "$1000\\text{ cm}^2$",
+      "$100\\text{ cm}^2$",
+      "$20\\text{ cm}^2$",
+      "$40\\text{ cm}^2$"
+    ],
+    "corect": 1,
+    "explicatie": "$10^2$."
+  },
+  {
+    "id": "aria-6-06",
+    "tip": "simplu",
+    "intrebare": "Dreptunghiul are laturile de $20$ m și $16$ m. Aria este:",
+    "variante": [
+      "$72\\text{ m}^2$",
+      "$300\\text{ m}^2$",
+      "$320\\text{ m}^2$",
+      "$36\\text{ m}^2$"
+    ],
+    "corect": 2,
+    "explicatie": "$20\\cdot16$."
+  },
+  {
+    "id": "aria-6-07",
+    "tip": "simplu",
+    "intrebare": "Pătratul are aria de $49\\text{ cm}^2$. Latura este:",
+    "variante": [
+      "$24{,}5$ cm",
+      "$14$ cm",
+      "$7$ cm",
+      "$12$ cm"
+    ],
+    "corect": 2,
+    "explicatie": "$7^2=49$."
+  },
+  {
+    "id": "aria-6-08",
+    "tip": "simplu",
+    "intrebare": "Dreptunghiul are aria de $30$ și lungimea de $6$. Lățimea este:",
+    "variante": [
+      "$9$",
+      "$5$",
+      "$180$",
+      "$24$"
+    ],
+    "corect": 1,
+    "explicatie": "$30:6$."
+  },
+  {
+    "id": "aria-6-09",
+    "tip": "simplu",
+    "intrebare": "Aria se măsoară în:",
+    "variante": [
+      "$\\text{cm}$",
+      "$\\text{cm}^2$",
+      "grade",
+      "$\\text{cm}^3$"
+    ],
+    "corect": 1,
+    "explicatie": "Numărăm pătrățele cu latura de $1$ cm."
+  },
+  {
+    "id": "aria-6-10",
+    "tip": "simplu",
+    "intrebare": "$1\\text{ m}^2=$",
+    "variante": [
+      "$100\\text{ dm}^2$",
+      "$1000\\text{ dm}^2$",
+      "$4\\text{ dm}^2$",
+      "$10\\text{ dm}^2$"
+    ],
+    "corect": 0,
+    "explicatie": "$10\\cdot10$."
+  },
+  {
+    "id": "aria-6-11",
+    "tip": "simplu",
+    "intrebare": "$1\\text{ dm}^2=$",
+    "variante": [
+      "$40\\text{ cm}^2$",
+      "$10\\text{ cm}^2$",
+      "$100\\text{ cm}^2$",
+      "$1000\\text{ cm}^2$"
+    ],
+    "corect": 2,
+    "explicatie": "$10\\cdot10$."
+  },
+  {
+    "id": "aria-6-12",
+    "tip": "simplu",
+    "intrebare": "$1$ ha $=$",
+    "variante": [
+      "$10000\\text{ m}^2$",
+      "$1000\\text{ m}^2$",
+      "$10\\text{ m}^2$",
+      "$100\\text{ m}^2$"
+    ],
+    "corect": 0,
+    "explicatie": "Un pătrat cu latura de $100$ m."
+  },
+  {
+    "id": "aria-6-13",
+    "tip": "simplu",
+    "intrebare": "Pătratul are perimetrul de $12$ cm. Aria este:",
+    "variante": [
+      "$144\\text{ cm}^2$",
+      "$36\\text{ cm}^2$",
+      "$9\\text{ cm}^2$",
+      "$16\\text{ cm}^2$"
+    ],
+    "corect": 2,
+    "explicatie": "Latura este $12:4=3$."
+  },
+  {
+    "id": "aria-6-14",
+    "tip": "simplu",
+    "intrebare": "Dacă dublăm latura pătratului, aria crește de:",
+    "variante": [
+      "$3$ ori",
+      "$8$ ori",
+      "$4$ ori",
+      "$2$ ori"
+    ],
+    "corect": 2,
+    "explicatie": "$(2a)^2=4a^2$."
+  }
+]

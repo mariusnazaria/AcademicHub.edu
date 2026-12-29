@@ -1,0 +1,199 @@
+[
+  {
+    "id": "procente-6-01",
+    "tip": "simplu",
+    "intrebare": "$1\\%$ înseamnă:",
+    "variante": [
+      "$\\dfrac1{10}$",
+      "$1$",
+      "$\\dfrac1{100}$",
+      "$\\dfrac1{1000}$"
+    ],
+    "corect": 2,
+    "explicatie": "Procent înseamnă „la sută”."
+  },
+  {
+    "id": "procente-6-02",
+    "tip": "simplu",
+    "intrebare": "$50\\%=$",
+    "variante": [
+      "$\\dfrac14$",
+      "$\\dfrac15$",
+      "$5$",
+      "$\\dfrac12$"
+    ],
+    "corect": 3,
+    "explicatie": "$\\dfrac{50}{100}=\\dfrac12$."
+  },
+  {
+    "id": "procente-6-03",
+    "tip": "simplu",
+    "intrebare": "$25\\%=$",
+    "variante": [
+      "$\\dfrac12$",
+      "$\\dfrac14$",
+      "$\\dfrac34$",
+      "$\\dfrac25$"
+    ],
+    "corect": 1,
+    "explicatie": "$\\dfrac{25}{100}=\\dfrac14$."
+  },
+  {
+    "id": "procente-6-04",
+    "tip": "simplu",
+    "intrebare": "$75\\%=$",
+    "variante": [
+      "$\\dfrac57$",
+      "$\\dfrac34$",
+      "$\\dfrac14$",
+      "$\\dfrac7{10}$"
+    ],
+    "corect": 1,
+    "explicatie": "$\\dfrac{75}{100}=\\dfrac34$."
+  },
+  {
+    "id": "procente-6-05",
+    "tip": "simplu",
+    "intrebare": "$20\\%=$",
+    "variante": [
+      "$\\dfrac1{20}$",
+      "$\\dfrac15$",
+      "$\\dfrac12$",
+      "$\\dfrac25$"
+    ],
+    "corect": 1,
+    "explicatie": "$\\dfrac{20}{100}=\\dfrac15$."
+  },
+  {
+    "id": "procente-6-06",
+    "tip": "simplu",
+    "intrebare": "$10\\%=$",
+    "variante": [
+      "$10$",
+      "$0{,}01$",
+      "$0{,}1$",
+      "$1$"
+    ],
+    "corect": 2,
+    "explicatie": "$10:100=0{,}1$."
+  },
+  {
+    "id": "procente-6-07",
+    "tip": "simplu",
+    "intrebare": "$7\\%=$",
+    "variante": [
+      "$7$",
+      "$0{,}007$",
+      "$0{,}7$",
+      "$0{,}07$"
+    ],
+    "corect": 3,
+    "explicatie": "$7:100=0{,}07$."
+  },
+  {
+    "id": "procente-6-08",
+    "tip": "simplu",
+    "intrebare": "$100\\%=$",
+    "variante": [
+      "$100$",
+      "$0{,}1$",
+      "$1$",
+      "$10$"
+    ],
+    "corect": 2,
+    "explicatie": "$\\dfrac{100}{100}=1$, adică întregul."
+  },
+  {
+    "id": "procente-6-09",
+    "tip": "simplu",
+    "intrebare": "$150\\%=$",
+    "variante": [
+      "$1{,}5$",
+      "$0{,}15$",
+      "$15$",
+      "$150$"
+    ],
+    "corect": 0,
+    "explicatie": "$150:100=1{,}5$."
+  },
+  {
+    "id": "procente-6-10",
+    "tip": "simplu",
+    "intrebare": "$0{,}3$, scris în procente, este:",
+    "variante": [
+      "$30\\%$",
+      "$0{,}3\\%$",
+      "$3\\%$",
+      "$300\\%$"
+    ],
+    "corect": 0,
+    "explicatie": "Înmulțim cu $100$."
+  },
+  {
+    "id": "procente-6-11",
+    "tip": "simplu",
+    "intrebare": "$0{,}08$, scris în procente, este:",
+    "variante": [
+      "$0{,}08\\%$",
+      "$8\\%$",
+      "$0{,}8\\%$",
+      "$80\\%$"
+    ],
+    "corect": 1,
+    "explicatie": "Înmulțim cu $100$."
+  },
+  {
+    "id": "procente-6-12",
+    "tip": "simplu",
+    "intrebare": "$\\dfrac25$, scris în procente, este:",
+    "variante": [
+      "$4\\%$",
+      "$20\\%$",
+      "$25\\%$",
+      "$40\\%$"
+    ],
+    "corect": 3,
+    "explicatie": "$\\dfrac25=\\dfrac{40}{100}$."
+  },
+  {
+    "id": "procente-6-13",
+    "tip": "simplu",
+    "intrebare": "$\\dfrac34$, scris în procente, este:",
+    "variante": [
+      "$70\\%$",
+      "$75\\%$",
+      "$34\\%$",
+      "$25\\%$"
+    ],
+    "corect": 1,
+    "explicatie": "$\\dfrac34=\\dfrac{75}{100}$."
+  },
+  {
+    "id": "procente-6-14",
+    "tip": "simplu",
+    "intrebare": "Ce procent din figură este colorat?",
+    "variante": [
+      "$30\\%$",
+      "$3\\%$",
+      "$70\\%$",
+      "$33\\%$"
+    ],
+    "corect": 0,
+    "imagine": "data/imagini/g6-bara_10_3.svg",
+    "explicatie": "$\\dfrac3{10}=\\dfrac{30}{100}$."
+  },
+  {
+    "id": "procente-6-15",
+    "tip": "simplu",
+    "intrebare": "Ce procent din figură este colorat?",
+    "variante": [
+      "$75\\%$",
+      "$14\\%$",
+      "$25\\%$",
+      "$40\\%$"
+    ],
+    "corect": 2,
+    "imagine": "data/imagini/g6-disc_4_1.svg",
+    "explicatie": "$\\dfrac14=25\\%$."
+  }
+]

@@ -1,0 +1,170 @@
+[
+  {
+    "id": "invers-proportionale-6-01",
+    "tip": "simplu",
+    "intrebare": "Două mărimi sunt invers proporționale dacă, atunci când una se dublează, cealaltă:",
+    "variante": [
+      "rămâne la fel",
+      "se înjumătățește",
+      "scade cu $2$",
+      "se dublează"
+    ],
+    "corect": 1,
+    "explicatie": "Una crește, cealaltă scade de același număr de ori."
+  },
+  {
+    "id": "invers-proportionale-6-02",
+    "tip": "simplu",
+    "intrebare": "La mărimi invers proporționale, constant este:",
+    "variante": [
+      "raportul",
+      "diferența",
+      "produsul",
+      "suma"
+    ],
+    "corect": 2,
+    "explicatie": "$x\\cdot y=k$."
+  },
+  {
+    "id": "invers-proportionale-6-03",
+    "tip": "simplu",
+    "intrebare": "Care mărimi sunt invers proporționale?",
+    "variante": [
+      "latura pătratului și perimetrul",
+      "numărul de muncitori și timpul",
+      "numărul de caiete și prețul",
+      "masa merelor și prețul"
+    ],
+    "corect": 1,
+    "explicatie": "Mai mulți muncitori termină mai repede."
+  },
+  {
+    "id": "invers-proportionale-6-04",
+    "tip": "simplu",
+    "intrebare": "$2$ muncitori termină în $6$ zile. $4$ muncitori termină în:",
+    "variante": [
+      "$12$ zile",
+      "$8$ zile",
+      "$2$ zile",
+      "$3$ zile"
+    ],
+    "corect": 3,
+    "explicatie": "De două ori mai mulți, deci de două ori mai repede."
+  },
+  {
+    "id": "invers-proportionale-6-05",
+    "tip": "simplu",
+    "intrebare": "$15$ mașini fac o lucrare în $8$ zile. $10$ mașini o fac în:",
+    "variante": [
+      "$10$ zile",
+      "$5$ zile",
+      "$6$ zile",
+      "$12$ zile"
+    ],
+    "corect": 3,
+    "explicatie": "$15\\cdot8:10=12$."
+  },
+  {
+    "id": "invers-proportionale-6-06",
+    "tip": "simplu",
+    "intrebare": "Cu $60$ km/h ajungem în $2$ ore. Cu $40$ km/h ajungem în:",
+    "variante": [
+      "$1$ oră",
+      "$4$ ore",
+      "$2$ ore",
+      "$3$ ore"
+    ],
+    "corect": 3,
+    "explicatie": "Distanța este $120$ km, iar $120:40=3$."
+  },
+  {
+    "id": "invers-proportionale-6-07",
+    "tip": "simplu",
+    "intrebare": "$3$ robinete umplu bazinul în $4$ ore. Un robinet îl umple în:",
+    "variante": [
+      "$4$ ore",
+      "$7$ ore",
+      "$12$ ore",
+      "$1$ oră"
+    ],
+    "corect": 2,
+    "explicatie": "$3\\cdot4=12$."
+  },
+  {
+    "id": "invers-proportionale-6-08",
+    "tip": "simplu",
+    "intrebare": "$x$ și $y$ sunt invers proporționale. Pentru $x=2$, $y=12$. Pentru $x=6$, $y=$",
+    "variante": [
+      "$36$",
+      "$8$",
+      "$4$",
+      "$16$"
+    ],
+    "corect": 2,
+    "explicatie": "Produsul este $24$, iar $24:6=4$."
+  },
+  {
+    "id": "invers-proportionale-6-09",
+    "tip": "simplu",
+    "intrebare": "$x$ și $y$ sunt invers proporționale cu $2$ și $3$. Atunci:",
+    "variante": [
+      "$\\dfrac x2=\\dfrac y3$",
+      "$2x=3y$",
+      "$x+2=y+3$",
+      "$x\\cdot y=6$"
+    ],
+    "corect": 1,
+    "explicatie": "Înmulțim fiecare număr cu numărul lui."
+  },
+  {
+    "id": "invers-proportionale-6-10",
+    "tip": "simplu",
+    "intrebare": "La mărimi direct proporționale scriem:",
+    "variante": [
+      "$\\dfrac{x_1}{x_2}=\\dfrac{y_1}{y_2}$",
+      "$x_1\\cdot x_2=y_1\\cdot y_2$",
+      "$x_1+y_1=x_2+y_2$",
+      "$x_1\\cdot y_1=x_2\\cdot y_2$"
+    ],
+    "corect": 0,
+    "explicatie": "Rapoartele sunt egale."
+  },
+  {
+    "id": "invers-proportionale-6-11",
+    "tip": "simplu",
+    "intrebare": "La mărimi invers proporționale scriem:",
+    "variante": [
+      "$x_1\\cdot y_1=x_2\\cdot y_2$",
+      "$x_1\\cdot x_2=y_1\\cdot y_2$",
+      "$x_1-y_1=x_2-y_2$",
+      "$\\dfrac{x_1}{x_2}=\\dfrac{y_1}{y_2}$"
+    ],
+    "corect": 0,
+    "explicatie": "Produsele sunt egale."
+  },
+  {
+    "id": "invers-proportionale-6-12",
+    "tip": "simplu",
+    "intrebare": "Aria unui dreptunghi este $24\\text{ cm}^2$. Dacă lungimea este $8$ cm, lățimea este:",
+    "variante": [
+      "$3$ cm",
+      "$6$ cm",
+      "$16$ cm",
+      "$4$ cm"
+    ],
+    "corect": 0,
+    "explicatie": "$24:8=3$."
+  },
+  {
+    "id": "invers-proportionale-6-13",
+    "tip": "simplu",
+    "intrebare": "Viteza și timpul, pe aceeași distanță, sunt:",
+    "variante": [
+      "egale",
+      "direct proporționale",
+      "invers proporționale"
+    ],
+    "corect": 2,
+    "explicatie": "Cu viteză mai mare ajungem mai repede."
+  }
+]

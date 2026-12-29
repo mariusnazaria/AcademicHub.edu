@@ -1,0 +1,189 @@
+[
+  {
+    "id": "poligoane-6-01",
+    "tip": "simplu",
+    "intrebare": "Cum se numește figura?",
+    "variante": [
+      "pentagon",
+      "trapez",
+      "triunghi",
+      "pătrat"
+    ],
+    "corect": 2,
+    "imagine": "data/imagini/g6-poli_triunghi.svg",
+    "explicatie": "Are $3$ laturi."
+  },
+  {
+    "id": "poligoane-6-02",
+    "tip": "simplu",
+    "intrebare": "Cum se numește figura?",
+    "variante": [
+      "romb",
+      "dreptunghi",
+      "paralelogram",
+      "trapez"
+    ],
+    "corect": 3,
+    "imagine": "data/imagini/g6-poli_trapez.svg",
+    "explicatie": "Are doar două laturi paralele."
+  },
+  {
+    "id": "poligoane-6-03",
+    "tip": "simplu",
+    "intrebare": "Figura are toate laturile egale. Cum se numește?",
+    "variante": [
+      "triunghi",
+      "trapez",
+      "romb",
+      "dreptunghi"
+    ],
+    "corect": 2,
+    "imagine": "data/imagini/g6-poli_romb.svg",
+    "explicatie": "Rombul are toate laturile egale."
+  },
+  {
+    "id": "poligoane-6-04",
+    "tip": "simplu",
+    "intrebare": "Cum se numește figura?",
+    "variante": [
+      "pentagon",
+      "paralelogram",
+      "trapez",
+      "pătrat"
+    ],
+    "corect": 1,
+    "imagine": "data/imagini/g6-poli_paralelogram.svg",
+    "explicatie": "Laturile opuse sunt paralele."
+  },
+  {
+    "id": "poligoane-6-05",
+    "tip": "simplu",
+    "intrebare": "Câte vârfuri are figura?",
+    "variante": [
+      "$5$",
+      "$4$",
+      "$6$",
+      "$10$"
+    ],
+    "corect": 0,
+    "imagine": "data/imagini/g6-poli_pentagon.svg",
+    "explicatie": "Este un pentagon."
+  },
+  {
+    "id": "poligoane-6-06",
+    "tip": "simplu",
+    "intrebare": "Cum se numește figura?",
+    "variante": [
+      "hexagon",
+      "patrulater",
+      "octogon",
+      "pentagon"
+    ],
+    "corect": 0,
+    "imagine": "data/imagini/g6-poli_hexagon.svg",
+    "explicatie": "Are $6$ laturi."
+  },
+  {
+    "id": "poligoane-6-07",
+    "tip": "simplu",
+    "intrebare": "Un patrulater are:",
+    "variante": [
+      "$6$ laturi",
+      "$5$ laturi",
+      "$3$ laturi",
+      "$4$ laturi"
+    ],
+    "corect": 3,
+    "explicatie": "„Patru” laturi și patru unghiuri."
+  },
+  {
+    "id": "poligoane-6-08",
+    "tip": "simplu",
+    "intrebare": "Câte diagonale are un patrulater?",
+    "variante": [
+      "$0$",
+      "$2$",
+      "$1$",
+      "$4$"
+    ],
+    "corect": 1,
+    "explicatie": "Unesc vârfurile opuse."
+  },
+  {
+    "id": "poligoane-6-09",
+    "tip": "simplu",
+    "intrebare": "Câte diagonale are un triunghi?",
+    "variante": [
+      "$0$",
+      "$3$",
+      "$1$",
+      "$2$"
+    ],
+    "corect": 0,
+    "explicatie": "Toate vârfurile sunt vecine."
+  },
+  {
+    "id": "poligoane-6-10",
+    "tip": "simplu",
+    "intrebare": "Dreptunghiul are toate unghiurile:",
+    "variante": [
+      "diferite",
+      "drepte",
+      "ascuțite",
+      "obtuze"
+    ],
+    "corect": 1,
+    "explicatie": "Fiecare are $90^\\circ$."
+  },
+  {
+    "id": "poligoane-6-11",
+    "tip": "simplu",
+    "intrebare": "Pătratul are toate laturile egale și toate unghiurile:",
+    "variante": [
+      "drepte",
+      "obtuze",
+      "ascuțite"
+    ],
+    "corect": 0,
+    "explicatie": "Fiecare are $90^\\circ$."
+  },
+  {
+    "id": "poligoane-6-12",
+    "tip": "simplu",
+    "intrebare": "Triunghiul cu toate laturile egale se numește:",
+    "variante": [
+      "echilateral",
+      "isoscel",
+      "dreptunghic",
+      "oarecare"
+    ],
+    "corect": 0,
+    "explicatie": "„Echi” înseamnă egal."
+  },
+  {
+    "id": "poligoane-6-13",
+    "tip": "simplu",
+    "intrebare": "Triunghiul cu două laturi egale se numește:",
+    "variante": [
+      "isoscel",
+      "obtuzunghic",
+      "oarecare",
+      "dreptunghic"
+    ],
+    "corect": 0,
+    "explicatie": "De exemplu cu laturile $5,\\ 5,\\ 3$."
+  },
+  {
+    "id": "poligoane-6-14",
+    "tip": "simplu",
+    "intrebare": "Triunghiul cu un unghi de $90^\\circ$ se numește:",
+    "variante": [
+      "obtuzunghic",
+      "ascuțitunghic",
+      "echilateral",
+      "dreptunghic"
+    ],
+    "corect": 3,
+    "explicatie": "Are un unghi drept."
+  }
+]

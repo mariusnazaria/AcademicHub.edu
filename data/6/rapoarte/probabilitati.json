@@ -1,0 +1,182 @@
+[
+  {
+    "id": "probabilitati-6-01",
+    "tip": "simplu",
+    "intrebare": "Formula probabilității ($m$ cazuri favorabile, $n$ cazuri posibile) este:",
+    "variante": [
+      "$P=m\\cdot n$",
+      "$P=\\dfrac mn$",
+      "$P=\\dfrac nm$",
+      "$P=n-m$"
+    ],
+    "corect": 1,
+    "explicatie": "Favorabile împărțit la posibile."
+  },
+  {
+    "id": "probabilitati-6-02",
+    "tip": "simplu",
+    "intrebare": "Probabilitatea unui eveniment sigur este:",
+    "variante": [
+      "$\\dfrac12$",
+      "$100$",
+      "$1$",
+      "$0$"
+    ],
+    "corect": 2,
+    "explicatie": "Se întâmplă mereu."
+  },
+  {
+    "id": "probabilitati-6-03",
+    "tip": "simplu",
+    "intrebare": "Probabilitatea unui eveniment imposibil este:",
+    "variante": [
+      "$-1$",
+      "$1$",
+      "$\\dfrac12$",
+      "$0$"
+    ],
+    "corect": 3,
+    "explicatie": "Nu se întâmplă niciodată."
+  },
+  {
+    "id": "probabilitati-6-04",
+    "tip": "simplu",
+    "intrebare": "Aruncăm o monedă. Probabilitatea să cadă stema este:",
+    "variante": [
+      "$\\dfrac14$",
+      "$2$",
+      "$\\dfrac12$",
+      "$1$"
+    ],
+    "corect": 2,
+    "explicatie": "$1$ caz din $2$."
+  },
+  {
+    "id": "probabilitati-6-05",
+    "tip": "simplu",
+    "intrebare": "Aruncăm un zar. Câte cazuri posibile sunt?",
+    "variante": [
+      "$1$",
+      "$12$",
+      "$6$",
+      "$3$"
+    ],
+    "corect": 2,
+    "explicatie": "Zarul are $6$ fețe."
+  },
+  {
+    "id": "probabilitati-6-06",
+    "tip": "simplu",
+    "intrebare": "Aruncăm un zar. Probabilitatea să cadă $5$ este:",
+    "variante": [
+      "$5$",
+      "$\\dfrac56$",
+      "$\\dfrac16$",
+      "$\\dfrac15$"
+    ],
+    "corect": 2,
+    "explicatie": "$1$ caz din $6$."
+  },
+  {
+    "id": "probabilitati-6-07",
+    "tip": "simplu",
+    "intrebare": "Aruncăm un zar. Probabilitatea să cadă un număr par este:",
+    "variante": [
+      "$\\dfrac16$",
+      "$\\dfrac12$",
+      "$\\dfrac13$",
+      "$\\dfrac23$"
+    ],
+    "corect": 1,
+    "explicatie": "$2,\\ 4,\\ 6$: $3$ cazuri din $6$."
+  },
+  {
+    "id": "probabilitati-6-08",
+    "tip": "simplu",
+    "intrebare": "Aruncăm un zar. Evenimentul „cade $7$” este:",
+    "variante": [
+      "sigur",
+      "imposibil",
+      "aleatoriu"
+    ],
+    "corect": 1,
+    "explicatie": "Pe zar sunt numere de la $1$ la $6$."
+  },
+  {
+    "id": "probabilitati-6-09",
+    "tip": "simplu",
+    "intrebare": "Aruncăm un zar. Evenimentul „cade un număr mai mic decât $7$” este:",
+    "variante": [
+      "imposibil",
+      "aleatoriu",
+      "sigur"
+    ],
+    "corect": 2,
+    "explicatie": "Toate numerele de pe zar sunt mai mici decât $7$."
+  },
+  {
+    "id": "probabilitati-6-10",
+    "tip": "simplu",
+    "intrebare": "În urnă sunt $3$ bile roșii și $7$ albe. Câte cazuri posibile sunt?",
+    "variante": [
+      "$3$",
+      "$7$",
+      "$10$",
+      "$21$"
+    ],
+    "corect": 2,
+    "explicatie": "$3+7=10$."
+  },
+  {
+    "id": "probabilitati-6-11",
+    "tip": "simplu",
+    "intrebare": "În urnă sunt $3$ bile roșii și $7$ albe. Probabilitatea să luăm una roșie este:",
+    "variante": [
+      "$\\dfrac7{10}$",
+      "$\\dfrac3{10}$",
+      "$\\dfrac13$",
+      "$\\dfrac37$"
+    ],
+    "corect": 1,
+    "explicatie": "$3$ roșii din $10$ bile."
+  },
+  {
+    "id": "probabilitati-6-12",
+    "tip": "simplu",
+    "intrebare": "În urnă sunt $4$ bile verzi și $4$ albastre. Probabilitatea să luăm una verde este:",
+    "variante": [
+      "$\\dfrac14$",
+      "$\\dfrac18$",
+      "$1$",
+      "$\\dfrac12$"
+    ],
+    "corect": 3,
+    "explicatie": "$\\dfrac48=\\dfrac12$."
+  },
+  {
+    "id": "probabilitati-6-13",
+    "tip": "simplu",
+    "intrebare": "Alegem un număr de la $1$ la $10$. Probabilitatea să fie $10$ este:",
+    "variante": [
+      "$\\dfrac9{10}$",
+      "$\\dfrac1{10}$",
+      "$10$",
+      "$1$"
+    ],
+    "corect": 1,
+    "explicatie": "$1$ caz din $10$."
+  },
+  {
+    "id": "probabilitati-6-14",
+    "tip": "simplu",
+    "intrebare": "Care număr NU poate fi o probabilitate?",
+    "variante": [
+      "$0$",
+      "$\\dfrac32$",
+      "$\\dfrac23$",
+      "$1$"
+    ],
+    "corect": 1,
+    "explicatie": "Probabilitatea este între $0$ și $1$."
+  }
+]

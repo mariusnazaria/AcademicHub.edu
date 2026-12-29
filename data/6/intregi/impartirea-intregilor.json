@@ -1,0 +1,182 @@
+[
+  {
+    "id": "impartirea-intregilor-6-01",
+    "tip": "simplu",
+    "intrebare": "Minus împărțit la minus dă:",
+    "variante": [
+      "minus",
+      "zero",
+      "plus"
+    ],
+    "corect": 2,
+    "explicatie": "Semnele merg ca la înmulțire."
+  },
+  {
+    "id": "impartirea-intregilor-6-02",
+    "tip": "simplu",
+    "intrebare": "Plus împărțit la minus dă:",
+    "variante": [
+      "plus",
+      "zero",
+      "minus"
+    ],
+    "corect": 2,
+    "explicatie": "Semne diferite: minus."
+  },
+  {
+    "id": "impartirea-intregilor-6-03",
+    "tip": "simplu",
+    "intrebare": "$-12:3=$",
+    "variante": [
+      "$-9$",
+      "$4$",
+      "$-36$",
+      "$-4$"
+    ],
+    "corect": 3,
+    "explicatie": "Semne diferite: minus."
+  },
+  {
+    "id": "impartirea-intregilor-6-04",
+    "tip": "simplu",
+    "intrebare": "$-20:(-5)=$",
+    "variante": [
+      "$4$",
+      "$-4$",
+      "$-15$",
+      "$-25$"
+    ],
+    "corect": 0,
+    "explicatie": "Semne la fel: plus."
+  },
+  {
+    "id": "impartirea-intregilor-6-05",
+    "tip": "simplu",
+    "intrebare": "$18:(-6)=$",
+    "variante": [
+      "$-3$",
+      "$12$",
+      "$3$",
+      "$-12$"
+    ],
+    "corect": 0,
+    "explicatie": "Semne diferite: minus."
+  },
+  {
+    "id": "impartirea-intregilor-6-06",
+    "tip": "simplu",
+    "intrebare": "$-7:(-7)=$",
+    "variante": [
+      "$-1$",
+      "$0$",
+      "$1$",
+      "$-14$"
+    ],
+    "corect": 2,
+    "explicatie": "Un număr nenul împărțit la el însuși dă $1$."
+  },
+  {
+    "id": "impartirea-intregilor-6-07",
+    "tip": "simplu",
+    "intrebare": "$-15:1=$",
+    "variante": [
+      "$15$",
+      "$1$",
+      "$-1$",
+      "$-15$"
+    ],
+    "corect": 3,
+    "explicatie": "Împărțirea la $1$ nu schimbă numărul."
+  },
+  {
+    "id": "impartirea-intregilor-6-08",
+    "tip": "simplu",
+    "intrebare": "$9:(-1)=$",
+    "variante": [
+      "$-1$",
+      "$9$",
+      "$-9$",
+      "$8$"
+    ],
+    "corect": 2,
+    "explicatie": "Împărțirea la $-1$ schimbă semnul."
+  },
+  {
+    "id": "impartirea-intregilor-6-09",
+    "tip": "simplu",
+    "intrebare": "$0:(-8)=$",
+    "variante": [
+      "$0$",
+      "$-8$",
+      "$8$",
+      "nu există"
+    ],
+    "corect": 0,
+    "explicatie": "$0$ împărțit la un număr nenul este $0$."
+  },
+  {
+    "id": "impartirea-intregilor-6-10",
+    "tip": "simplu",
+    "intrebare": "$-8:0$",
+    "variante": [
+      "$8$",
+      "nu are sens",
+      "$-8$",
+      "$0$"
+    ],
+    "corect": 1,
+    "explicatie": "La $0$ nu se împarte."
+  },
+  {
+    "id": "impartirea-intregilor-6-11",
+    "tip": "simplu",
+    "intrebare": "$-108:4=$",
+    "variante": [
+      "$-104$",
+      "$-26$",
+      "$27$",
+      "$-27$"
+    ],
+    "corect": 3,
+    "explicatie": "$108:4=27$, cu minus."
+  },
+  {
+    "id": "impartirea-intregilor-6-12",
+    "tip": "simplu",
+    "intrebare": "$-100:(-25)=$",
+    "variante": [
+      "$-4$",
+      "$4$",
+      "$-75$",
+      "$5$"
+    ],
+    "corect": 1,
+    "explicatie": "$100:25=4$, cu plus."
+  },
+  {
+    "id": "impartirea-intregilor-6-13",
+    "tip": "simplu",
+    "intrebare": "$-6:2\\cdot(-5)=$",
+    "variante": [
+      "$8$",
+      "$-8$",
+      "$-15$",
+      "$15$"
+    ],
+    "corect": 3,
+    "explicatie": "$-3\\cdot(-5)=15$."
+  },
+  {
+    "id": "impartirea-intregilor-6-14",
+    "tip": "simplu",
+    "intrebare": "$x\\cdot(-4)=20$. Atunci $x=$",
+    "variante": [
+      "$-5$",
+      "$5$",
+      "$24$",
+      "$-80$"
+    ],
+    "corect": 0,
+    "explicatie": "$20:(-4)=-5$."
+  }
+]

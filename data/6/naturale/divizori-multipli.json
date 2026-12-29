@@ -1,0 +1,183 @@
+[
+  {
+    "id": "divizori-multipli-6-01",
+    "tip": "simplu",
+    "intrebare": "Care număr este divizor al lui $12$?",
+    "variante": [
+      "$4$",
+      "$24$",
+      "$8$",
+      "$5$"
+    ],
+    "corect": 0,
+    "explicatie": "$12:4=3$, fără rest."
+  },
+  {
+    "id": "divizori-multipli-6-02",
+    "tip": "simplu",
+    "intrebare": "Care număr este multiplu al lui $6$?",
+    "variante": [
+      "$18$",
+      "$3$",
+      "$20$",
+      "$16$"
+    ],
+    "corect": 0,
+    "explicatie": "$18=6\\cdot3$."
+  },
+  {
+    "id": "divizori-multipli-6-03",
+    "tip": "simplu",
+    "intrebare": "Divizorii lui $10$ sunt:",
+    "variante": [
+      "$1,\\ 2,\\ 5,\\ 10$",
+      "$10,\\ 20,\\ 30$",
+      "$2,\\ 5$",
+      "$1,\\ 10$"
+    ],
+    "corect": 0,
+    "explicatie": "La ei se împarte exact $10$."
+  },
+  {
+    "id": "divizori-multipli-6-04",
+    "tip": "simplu",
+    "intrebare": "Câți divizori are $6$?",
+    "variante": [
+      "$4$",
+      "$2$",
+      "$6$",
+      "$3$"
+    ],
+    "corect": 0,
+    "explicatie": "$1,\\ 2,\\ 3,\\ 6$."
+  },
+  {
+    "id": "divizori-multipli-6-05",
+    "tip": "simplu",
+    "intrebare": "Cel mai mic divizor al oricărui număr natural este:",
+    "variante": [
+      "$2$",
+      "$1$",
+      "$0$",
+      "numărul însuși"
+    ],
+    "corect": 1,
+    "explicatie": "Orice număr se împarte la $1$."
+  },
+  {
+    "id": "divizori-multipli-6-06",
+    "tip": "simplu",
+    "intrebare": "Cel mai mare divizor al lui $15$ este:",
+    "variante": [
+      "$15$",
+      "$3$",
+      "$5$",
+      "$30$"
+    ],
+    "corect": 0,
+    "explicatie": "Orice număr nenul se împarte la el însuși."
+  },
+  {
+    "id": "divizori-multipli-6-07",
+    "tip": "simplu",
+    "intrebare": "$3\\mid21$ se citește:",
+    "variante": [
+      "$3$ divide $21$",
+      "$3$ este egal cu $21$",
+      "$21$ divide $3$",
+      "$3$ este multiplu al lui $21$"
+    ],
+    "corect": 0,
+    "explicatie": "Semnul $\\mid$ înseamnă „divide”."
+  },
+  {
+    "id": "divizori-multipli-6-08",
+    "tip": "simplu",
+    "intrebare": "Notația $D_8$ înseamnă:",
+    "variante": [
+      "divizorii lui $8$",
+      "puterile lui $8$",
+      "cifrele lui $8$",
+      "multiplii lui $8$"
+    ],
+    "corect": 0,
+    "explicatie": "$D_8=\\{1,2,4,8\\}$."
+  },
+  {
+    "id": "divizori-multipli-6-09",
+    "tip": "simplu",
+    "intrebare": "$M_5=$",
+    "variante": [
+      "$\\{0,5,10,15,\\dots\\}$",
+      "$\\{1,5,25\\}$",
+      "$\\{1,5\\}$",
+      "$\\{5,6,7,8,\\dots\\}$"
+    ],
+    "corect": 0,
+    "explicatie": "Înmulțim $5$ cu $0,1,2,3,\\dots$"
+  },
+  {
+    "id": "divizori-multipli-6-10",
+    "tip": "simplu",
+    "intrebare": "Câți multipli are un număr natural nenul?",
+    "variante": [
+      "unul",
+      "o infinitate",
+      "doi",
+      "zece"
+    ],
+    "corect": 1,
+    "explicatie": "Îl putem înmulți cu orice număr natural."
+  },
+  {
+    "id": "divizori-multipli-6-11",
+    "tip": "simplu",
+    "intrebare": "Care număr NU este divizor al lui $20$?",
+    "variante": [
+      "$4$",
+      "$6$",
+      "$10$",
+      "$5$"
+    ],
+    "corect": 1,
+    "explicatie": "$20:6$ dă rest $2$."
+  },
+  {
+    "id": "divizori-multipli-6-12",
+    "tip": "simplu",
+    "intrebare": "Care număr NU este multiplu al lui $7$?",
+    "variante": [
+      "$14$",
+      "$35$",
+      "$27$",
+      "$42$"
+    ],
+    "corect": 2,
+    "explicatie": "$27=7\\cdot3+6$."
+  },
+  {
+    "id": "divizori-multipli-6-13",
+    "tip": "simplu",
+    "intrebare": "Numărul $0$ este multiplu al lui $9$?",
+    "variante": [
+      "nu",
+      "doar dacă e scris $90$",
+      "da"
+    ],
+    "corect": 2,
+    "explicatie": "$0=9\\cdot0$."
+  },
+  {
+    "id": "divizori-multipli-6-14",
+    "tip": "simplu",
+    "intrebare": "$D_9=$",
+    "variante": [
+      "$\\{1,3,9\\}$",
+      "$\\{1,9\\}$",
+      "$\\{3,9\\}$",
+      "$\\{0,9,18\\}$"
+    ],
+    "corect": 0,
+    "explicatie": "$9$ se împarte exact la $1$, $3$ și $9$."
+  }
+]

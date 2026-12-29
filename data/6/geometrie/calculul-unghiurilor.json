@@ -1,0 +1,214 @@
+[
+  {
+    "id": "calculul-unghiurilor-6-01",
+    "tip": "simplu",
+    "intrebare": "Complementul unghiului de $40^\\circ$ este:",
+    "variante": [
+      "$60^\\circ$",
+      "$50^\\circ$",
+      "$140^\\circ$",
+      "$40^\\circ$"
+    ],
+    "corect": 1,
+    "explicatie": "$90^\\circ-40^\\circ$."
+  },
+  {
+    "id": "calculul-unghiurilor-6-02",
+    "tip": "simplu",
+    "intrebare": "Complementul unghiului de $75^\\circ$ este:",
+    "variante": [
+      "$15^\\circ$",
+      "$75^\\circ$",
+      "$105^\\circ$",
+      "$25^\\circ$"
+    ],
+    "corect": 0,
+    "explicatie": "$90^\\circ-75^\\circ$."
+  },
+  {
+    "id": "calculul-unghiurilor-6-03",
+    "tip": "simplu",
+    "intrebare": "Suplementul unghiului de $130^\\circ$ este:",
+    "variante": [
+      "$60^\\circ$",
+      "$230^\\circ$",
+      "$50^\\circ$",
+      "$40^\\circ$"
+    ],
+    "corect": 2,
+    "explicatie": "$180^\\circ-130^\\circ$."
+  },
+  {
+    "id": "calculul-unghiurilor-6-04",
+    "tip": "simplu",
+    "intrebare": "Suplementul unghiului de $90^\\circ$ este:",
+    "variante": [
+      "$180^\\circ$",
+      "$0^\\circ$",
+      "$270^\\circ$",
+      "$90^\\circ$"
+    ],
+    "corect": 3,
+    "explicatie": "$180^\\circ-90^\\circ$."
+  },
+  {
+    "id": "calculul-unghiurilor-6-05",
+    "tip": "simplu",
+    "intrebare": "Cât este $x$?",
+    "variante": [
+      "$20^\\circ$",
+      "$80^\\circ$",
+      "$110^\\circ$",
+      "$70^\\circ$"
+    ],
+    "corect": 3,
+    "imagine": "data/imagini/g6-supl_110.svg",
+    "explicatie": "Împreună fac $180^\\circ$."
+  },
+  {
+    "id": "calculul-unghiurilor-6-06",
+    "tip": "simplu",
+    "intrebare": "Cât este $x$?",
+    "variante": [
+      "$145^\\circ$",
+      "$135^\\circ$",
+      "$55^\\circ$",
+      "$45^\\circ$"
+    ],
+    "corect": 1,
+    "imagine": "data/imagini/g6-supl_45.svg",
+    "explicatie": "Împreună fac $180^\\circ$."
+  },
+  {
+    "id": "calculul-unghiurilor-6-07",
+    "tip": "simplu",
+    "intrebare": "Cât este $x$?",
+    "variante": [
+      "$65^\\circ$",
+      "$145^\\circ$",
+      "$55^\\circ$",
+      "$35^\\circ$"
+    ],
+    "corect": 2,
+    "imagine": "data/imagini/g6-compl_35.svg",
+    "explicatie": "Împreună fac $90^\\circ$."
+  },
+  {
+    "id": "calculul-unghiurilor-6-08",
+    "tip": "simplu",
+    "intrebare": "Cât este $x$?",
+    "variante": [
+      "$30^\\circ$",
+      "$120^\\circ$",
+      "$90^\\circ$",
+      "$60^\\circ$"
+    ],
+    "corect": 3,
+    "imagine": "data/imagini/g6-opuse_60.svg",
+    "explicatie": "Unghiurile opuse la vârf sunt egale."
+  },
+  {
+    "id": "calculul-unghiurilor-6-09",
+    "tip": "simplu",
+    "intrebare": "Bisectoarea unui unghi de $80^\\circ$ formează două unghiuri de:",
+    "variante": [
+      "$160^\\circ$",
+      "$40^\\circ$",
+      "$20^\\circ$",
+      "$80^\\circ$"
+    ],
+    "corect": 1,
+    "explicatie": "$80^\\circ:2$."
+  },
+  {
+    "id": "calculul-unghiurilor-6-10",
+    "tip": "simplu",
+    "intrebare": "Jumătate din unghiul drept este:",
+    "variante": [
+      "$50^\\circ$",
+      "$45^\\circ$",
+      "$30^\\circ$",
+      "$90^\\circ$"
+    ],
+    "corect": 1,
+    "explicatie": "$90^\\circ:2$."
+  },
+  {
+    "id": "calculul-unghiurilor-6-11",
+    "tip": "simplu",
+    "intrebare": "$1^\\circ=$",
+    "variante": [
+      "$10'$",
+      "$360'$",
+      "$60'$",
+      "$100'$"
+    ],
+    "corect": 2,
+    "explicatie": "Un grad are $60$ de minute."
+  },
+  {
+    "id": "calculul-unghiurilor-6-12",
+    "tip": "simplu",
+    "intrebare": "$1'=$",
+    "variante": [
+      "$60''$",
+      "$100''$",
+      "$10''$",
+      "$360''$"
+    ],
+    "corect": 0,
+    "explicatie": "Un minut are $60$ de secunde."
+  },
+  {
+    "id": "calculul-unghiurilor-6-13",
+    "tip": "simplu",
+    "intrebare": "$2^\\circ30'=$",
+    "variante": [
+      "$120'$",
+      "$230'$",
+      "$32'$",
+      "$150'$"
+    ],
+    "corect": 3,
+    "explicatie": "$2\\cdot60+30$."
+  },
+  {
+    "id": "calculul-unghiurilor-6-14",
+    "tip": "simplu",
+    "intrebare": "$20^\\circ40'+10^\\circ30'=$",
+    "variante": [
+      "$30^\\circ10'$",
+      "$30^\\circ7'$",
+      "$31^\\circ$",
+      "$31^\\circ10'$"
+    ],
+    "corect": 3,
+    "explicatie": "$70'=1^\\circ10'$."
+  },
+  {
+    "id": "calculul-unghiurilor-6-15",
+    "tip": "simplu",
+    "intrebare": "$90^\\circ-30^\\circ20'=$",
+    "variante": [
+      "$59^\\circ80'$",
+      "$60^\\circ40'$",
+      "$60^\\circ20'$",
+      "$59^\\circ40'$"
+    ],
+    "corect": 3,
+    "explicatie": "$90^\\circ=89^\\circ60'$."
+  },
+  {
+    "id": "calculul-unghiurilor-6-16",
+    "tip": "simplu",
+    "intrebare": "Două unghiuri egale sunt suplementare. Fiecare are:",
+    "variante": [
+      "$45^\\circ$",
+      "$180^\\circ$",
+      "$90^\\circ$",
+      "$60^\\circ$"
+    ],
+    "corect": 2,
+    "explicatie": "$180^\\circ:2$."
+  }
+]

@@ -1,0 +1,193 @@
+[
+  {
+    "id": "inmultirea-intregilor-6-01",
+    "tip": "simplu",
+    "intrebare": "Minus înmulțit cu minus dă:",
+    "variante": [
+      "minus",
+      "plus",
+      "zero"
+    ],
+    "corect": 1,
+    "explicatie": "Semne la fel: produsul este pozitiv."
+  },
+  {
+    "id": "inmultirea-intregilor-6-02",
+    "tip": "simplu",
+    "intrebare": "Minus înmulțit cu plus dă:",
+    "variante": [
+      "zero",
+      "plus",
+      "minus"
+    ],
+    "corect": 2,
+    "explicatie": "Semne diferite: produsul este negativ."
+  },
+  {
+    "id": "inmultirea-intregilor-6-03",
+    "tip": "simplu",
+    "intrebare": "$-3\\cdot4=$",
+    "variante": [
+      "$12$",
+      "$-7$",
+      "$-12$",
+      "$1$"
+    ],
+    "corect": 2,
+    "explicatie": "Semne diferite: minus."
+  },
+  {
+    "id": "inmultirea-intregilor-6-04",
+    "tip": "simplu",
+    "intrebare": "$-5\\cdot(-6)=$",
+    "variante": [
+      "$30$",
+      "$-30$",
+      "$11$",
+      "$-11$"
+    ],
+    "corect": 0,
+    "explicatie": "Semne la fel: plus."
+  },
+  {
+    "id": "inmultirea-intregilor-6-05",
+    "tip": "simplu",
+    "intrebare": "$7\\cdot(-2)=$",
+    "variante": [
+      "$-14$",
+      "$-9$",
+      "$14$",
+      "$5$"
+    ],
+    "corect": 0,
+    "explicatie": "Semne diferite: minus."
+  },
+  {
+    "id": "inmultirea-intregilor-6-06",
+    "tip": "simplu",
+    "intrebare": "$-9\\cdot0=$",
+    "variante": [
+      "$-9$",
+      "$-90$",
+      "$9$",
+      "$0$"
+    ],
+    "corect": 3,
+    "explicatie": "Orice număr înmulțit cu $0$ dă $0$."
+  },
+  {
+    "id": "inmultirea-intregilor-6-07",
+    "tip": "simplu",
+    "intrebare": "$-1\\cdot13=$",
+    "variante": [
+      "$-13$",
+      "$-12$",
+      "$13$",
+      "$12$"
+    ],
+    "corect": 0,
+    "explicatie": "Înmulțirea cu $-1$ schimbă semnul."
+  },
+  {
+    "id": "inmultirea-intregilor-6-08",
+    "tip": "simplu",
+    "intrebare": "$-8\\cdot(-1)=$",
+    "variante": [
+      "$7$",
+      "$8$",
+      "$-8$",
+      "$-9$"
+    ],
+    "corect": 1,
+    "explicatie": "Înmulțirea cu $-1$ schimbă semnul."
+  },
+  {
+    "id": "inmultirea-intregilor-6-09",
+    "tip": "simplu",
+    "intrebare": "$-2\\cdot(-3)\\cdot(-4)=$",
+    "variante": [
+      "$-9$",
+      "$24$",
+      "$12$",
+      "$-24$"
+    ],
+    "corect": 3,
+    "explicatie": "Trei factori negativi: produsul este negativ."
+  },
+  {
+    "id": "inmultirea-intregilor-6-10",
+    "tip": "simplu",
+    "intrebare": "$-25\\cdot4=$",
+    "variante": [
+      "$-21$",
+      "$-125$",
+      "$-100$",
+      "$100$"
+    ],
+    "corect": 2,
+    "explicatie": "$25\\cdot4=100$, cu minus."
+  },
+  {
+    "id": "inmultirea-intregilor-6-11",
+    "tip": "simplu",
+    "intrebare": "$-2\\cdot5\\cdot(-7)=$",
+    "variante": [
+      "$-4$",
+      "$-70$",
+      "$14$",
+      "$70$"
+    ],
+    "corect": 3,
+    "explicatie": "Doi factori negativi: produsul este pozitiv."
+  },
+  {
+    "id": "inmultirea-intregilor-6-12",
+    "tip": "simplu",
+    "intrebare": "Produsul a $4$ numere negative este:",
+    "variante": [
+      "negativ",
+      "$0$",
+      "pozitiv"
+    ],
+    "corect": 2,
+    "explicatie": "Număr par de factori negativi."
+  },
+  {
+    "id": "inmultirea-intregilor-6-13",
+    "tip": "simplu",
+    "intrebare": "Produsul a $5$ numere negative este:",
+    "variante": [
+      "$0$",
+      "pozitiv",
+      "negativ"
+    ],
+    "corect": 2,
+    "explicatie": "Număr impar de factori negativi."
+  },
+  {
+    "id": "inmultirea-intregilor-6-14",
+    "tip": "simplu",
+    "intrebare": "$-3\\cdot(x+2)=$",
+    "variante": [
+      "$3x-6$",
+      "$-3x-6$",
+      "$-3x+6$",
+      "$-3x+2$"
+    ],
+    "corect": 1,
+    "explicatie": "Înmulțim $-3$ cu fiecare termen."
+  },
+  {
+    "id": "inmultirea-intregilor-6-15",
+    "tip": "simplu",
+    "intrebare": "$7\\cdot(-93)+7\\cdot92=$",
+    "variante": [
+      "$-1295$",
+      "$7$",
+      "$-1$",
+      "$-7$"
+    ],
+    "corect": 3,
+    "explicatie": "Factorul comun: $7\\cdot(-93+92)$."
+  }
+]

@@ -1,0 +1,200 @@
+[
+  {
+    "id": "tipuri-unghiuri-6-01",
+    "tip": "simplu",
+    "intrebare": "Ce fel de unghi este în figură?",
+    "variante": [
+      "alungit",
+      "ascuțit",
+      "obtuz",
+      "drept"
+    ],
+    "corect": 1,
+    "imagine": "data/imagini/g6-unghi_50.svg",
+    "explicatie": "Este mai mic de $90^\\circ$."
+  },
+  {
+    "id": "tipuri-unghiuri-6-02",
+    "tip": "simplu",
+    "intrebare": "Ce fel de unghi este în figură?",
+    "variante": [
+      "drept",
+      "obtuz",
+      "ascuțit",
+      "alungit"
+    ],
+    "corect": 0,
+    "imagine": "data/imagini/g6-unghi_90.svg",
+    "explicatie": "Are $90^\\circ$."
+  },
+  {
+    "id": "tipuri-unghiuri-6-03",
+    "tip": "simplu",
+    "intrebare": "Ce fel de unghi este în figură?",
+    "variante": [
+      "drept",
+      "obtuz",
+      "alungit",
+      "ascuțit"
+    ],
+    "corect": 1,
+    "imagine": "data/imagini/g6-unghi_130.svg",
+    "explicatie": "Este între $90^\\circ$ și $180^\\circ$."
+  },
+  {
+    "id": "tipuri-unghiuri-6-04",
+    "tip": "simplu",
+    "intrebare": "Ce fel de unghi este în figură?",
+    "variante": [
+      "ascuțit",
+      "obtuz",
+      "drept",
+      "alungit"
+    ],
+    "corect": 3,
+    "imagine": "data/imagini/g6-unghi_180.svg",
+    "explicatie": "Laturile sunt pe aceeași dreaptă."
+  },
+  {
+    "id": "tipuri-unghiuri-6-05",
+    "tip": "simplu",
+    "intrebare": "Unghiul drept are:",
+    "variante": [
+      "$90^\\circ$",
+      "$45^\\circ$",
+      "$100^\\circ$",
+      "$180^\\circ$"
+    ],
+    "corect": 0,
+    "explicatie": "Ca un colț de caiet."
+  },
+  {
+    "id": "tipuri-unghiuri-6-06",
+    "tip": "simplu",
+    "intrebare": "Unghiul alungit are:",
+    "variante": [
+      "$90^\\circ$",
+      "$360^\\circ$",
+      "$180^\\circ$",
+      "$100^\\circ$"
+    ],
+    "corect": 2,
+    "explicatie": "Este cât două unghiuri drepte."
+  },
+  {
+    "id": "tipuri-unghiuri-6-07",
+    "tip": "simplu",
+    "intrebare": "Cercul complet are:",
+    "variante": [
+      "$90^\\circ$",
+      "$360^\\circ$",
+      "$100^\\circ$",
+      "$180^\\circ$"
+    ],
+    "corect": 1,
+    "explicatie": "Patru unghiuri drepte."
+  },
+  {
+    "id": "tipuri-unghiuri-6-08",
+    "tip": "simplu",
+    "intrebare": "Unghiul de $89^\\circ$ este:",
+    "variante": [
+      "drept",
+      "ascuțit",
+      "alungit",
+      "obtuz"
+    ],
+    "corect": 1,
+    "explicatie": "$89^\\circ<90^\\circ$."
+  },
+  {
+    "id": "tipuri-unghiuri-6-09",
+    "tip": "simplu",
+    "intrebare": "Unghiul de $120^\\circ$ este:",
+    "variante": [
+      "obtuz",
+      "ascuțit",
+      "drept",
+      "alungit"
+    ],
+    "corect": 0,
+    "explicatie": "$90^\\circ<120^\\circ<180^\\circ$."
+  },
+  {
+    "id": "tipuri-unghiuri-6-10",
+    "tip": "simplu",
+    "intrebare": "Care este vârful unghiului $\\angle ABC$?",
+    "variante": [
+      "$C$",
+      "$ABC$",
+      "$B$",
+      "$A$"
+    ],
+    "corect": 2,
+    "explicatie": "Vârful este litera din mijloc."
+  },
+  {
+    "id": "tipuri-unghiuri-6-11",
+    "tip": "simplu",
+    "intrebare": "Cu ce măsurăm unghiurile?",
+    "variante": [
+      "cu rigla",
+      "cu compasul",
+      "cu raportorul",
+      "cu cântarul"
+    ],
+    "corect": 2,
+    "explicatie": "Raportorul arată gradele."
+  },
+  {
+    "id": "tipuri-unghiuri-6-12",
+    "tip": "simplu",
+    "intrebare": "Bisectoarea împarte unghiul în:",
+    "variante": [
+      "două părți egale",
+      "două părți diferite",
+      "trei părți egale"
+    ],
+    "corect": 0,
+    "explicatie": "Pornește din vârful unghiului."
+  },
+  {
+    "id": "tipuri-unghiuri-6-13",
+    "tip": "simplu",
+    "intrebare": "Două unghiuri complementare au suma:",
+    "variante": [
+      "$180^\\circ$",
+      "$45^\\circ$",
+      "$360^\\circ$",
+      "$90^\\circ$"
+    ],
+    "corect": 3,
+    "explicatie": "De exemplu $30^\\circ$ și $60^\\circ$."
+  },
+  {
+    "id": "tipuri-unghiuri-6-14",
+    "tip": "simplu",
+    "intrebare": "Două unghiuri suplementare au suma:",
+    "variante": [
+      "$180^\\circ$",
+      "$90^\\circ$",
+      "$360^\\circ$",
+      "$100^\\circ$"
+    ],
+    "corect": 0,
+    "explicatie": "De exemplu $110^\\circ$ și $70^\\circ$."
+  },
+  {
+    "id": "tipuri-unghiuri-6-15",
+    "tip": "simplu",
+    "intrebare": "Unghiurile opuse la vârf sunt:",
+    "variante": [
+      "suplementare",
+      "drepte",
+      "egale",
+      "complementare"
+    ],
+    "corect": 2,
+    "explicatie": "Se formează la intersecția a două drepte."
+  }
+]

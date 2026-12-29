@@ -16,14 +16,342 @@
       "nume": "Clasa 6",
       "materii": [
         {
-          "id": "algebra",
-          "nume": "Algebră",
-          "colectii": []
+          "id": "naturale",
+          "nume": "Numere naturale",
+          "colectii": [
+            {
+              "id": "operatii-6",
+              "nume": "1. Operații cu numere naturale",
+              "fisier": "data/6/naturale/operatii.json",
+              "nr": 16,
+              "culoare": "verde"
+            },
+            {
+              "id": "puteri-6",
+              "nume": "2. Puteri",
+              "fisier": "data/6/naturale/puteri.json",
+              "nr": 18,
+              "culoare": "verde"
+            },
+            {
+              "id": "divizori-multipli-6",
+              "nume": "3. Divizori și multipli",
+              "fisier": "data/6/naturale/divizori-multipli.json",
+              "nr": 14,
+              "culoare": "verde"
+            },
+            {
+              "id": "criterii-6",
+              "nume": "4. Criterii de divizibilitate",
+              "fisier": "data/6/naturale/criterii.json",
+              "nr": 16,
+              "culoare": "verde"
+            },
+            {
+              "id": "numere-prime-6",
+              "nume": "5. Numere prime",
+              "fisier": "data/6/naturale/numere-prime.json",
+              "nr": 15,
+              "culoare": "verde"
+            },
+            {
+              "id": "cmmdc-6",
+              "nume": "6. Cel mai mare divizor comun",
+              "fisier": "data/6/naturale/cmmdc.json",
+              "nr": 15,
+              "culoare": "verde"
+            },
+            {
+              "id": "cmmmc-6",
+              "nume": "7. Cel mai mic multiplu comun",
+              "fisier": "data/6/naturale/cmmmc.json",
+              "nr": 15,
+              "culoare": "verde"
+            },
+            {
+              "id": "ecuatii-naturale-6",
+              "nume": "8. Ecuații",
+              "fisier": "data/6/naturale/ecuatii-naturale.json",
+              "nr": 16,
+              "culoare": "verde"
+            }
+          ]
+        },
+        {
+          "id": "intregi",
+          "nume": "Numere întregi",
+          "colectii": [
+            {
+              "id": "numere-intregi-6",
+              "nume": "1. Numere întregi",
+              "fisier": "data/6/intregi/numere-intregi.json",
+              "nr": 16,
+              "culoare": "verde"
+            },
+            {
+              "id": "compararea-intregilor-6",
+              "nume": "2. Compararea numerelor întregi",
+              "fisier": "data/6/intregi/compararea-intregilor.json",
+              "nr": 15,
+              "culoare": "verde"
+            },
+            {
+              "id": "adunarea-intregilor-6",
+              "nume": "3. Adunarea numerelor întregi",
+              "fisier": "data/6/intregi/adunarea-intregilor.json",
+              "nr": 15,
+              "culoare": "verde"
+            },
+            {
+              "id": "scaderea-intregilor-6",
+              "nume": "4. Scăderea numerelor întregi",
+              "fisier": "data/6/intregi/scaderea-intregilor.json",
+              "nr": 15,
+              "culoare": "verde"
+            },
+            {
+              "id": "inmultirea-intregilor-6",
+              "nume": "5. Înmulțirea numerelor întregi",
+              "fisier": "data/6/intregi/inmultirea-intregilor.json",
+              "nr": 15,
+              "culoare": "verde"
+            },
+            {
+              "id": "impartirea-intregilor-6",
+              "nume": "6. Împărțirea numerelor întregi",
+              "fisier": "data/6/intregi/impartirea-intregilor.json",
+              "nr": 14,
+              "culoare": "verde"
+            },
+            {
+              "id": "puteri-intregi-6",
+              "nume": "7. Puteri cu bază negativă",
+              "fisier": "data/6/intregi/puteri-intregi.json",
+              "nr": 15,
+              "culoare": "verde"
+            },
+            {
+              "id": "ordinea-operatiilor-6",
+              "nume": "8. Ordinea operațiilor",
+              "fisier": "data/6/intregi/ordinea-operatiilor.json",
+              "nr": 15,
+              "culoare": "verde"
+            },
+            {
+              "id": "ecuatii-intregi-6",
+              "nume": "9. Ecuații",
+              "fisier": "data/6/intregi/ecuatii-intregi.json",
+              "nr": 15,
+              "culoare": "verde"
+            }
+          ]
+        },
+        {
+          "id": "rationale",
+          "nume": "Numere raționale",
+          "colectii": [
+            {
+              "id": "fractii-6",
+              "nume": "1. Fracții",
+              "fisier": "data/6/rationale/fractii.json",
+              "nr": 15,
+              "culoare": "verde"
+            },
+            {
+              "id": "fractii-zecimale-6",
+              "nume": "2. Fracții și numere zecimale",
+              "fisier": "data/6/rationale/fractii-zecimale.json",
+              "nr": 15,
+              "culoare": "verde"
+            },
+            {
+              "id": "compararea-rationale-6",
+              "nume": "3. Compararea și rotunjirea",
+              "fisier": "data/6/rationale/compararea-rationale.json",
+              "nr": 16,
+              "culoare": "verde"
+            },
+            {
+              "id": "adunarea-rationale-6",
+              "nume": "4. Adunarea și scăderea",
+              "fisier": "data/6/rationale/adunarea-rationale.json",
+              "nr": 16,
+              "culoare": "verde"
+            },
+            {
+              "id": "inmultirea-rationale-6",
+              "nume": "5. Înmulțirea și împărțirea",
+              "fisier": "data/6/rationale/inmultirea-rationale.json",
+              "nr": 16,
+              "culoare": "verde"
+            },
+            {
+              "id": "puteri-rationale-6",
+              "nume": "6. Puteri",
+              "fisier": "data/6/rationale/puteri-rationale.json",
+              "nr": 14,
+              "culoare": "verde"
+            },
+            {
+              "id": "fractie-din-numar-6",
+              "nume": "7. Fracția unui număr",
+              "fisier": "data/6/rationale/fractie-din-numar.json",
+              "nr": 14,
+              "culoare": "verde"
+            },
+            {
+              "id": "probleme-scurte-6",
+              "nume": "8. Probleme scurte",
+              "fisier": "data/6/rationale/probleme-scurte.json",
+              "nr": 13,
+              "culoare": "verde"
+            },
+            {
+              "id": "multimi-6",
+              "nume": "9. Mulțimi",
+              "fisier": "data/6/rationale/multimi.json",
+              "nr": 14,
+              "culoare": "verde"
+            },
+            {
+              "id": "operatii-multimi-6",
+              "nume": "10. Operații cu mulțimi",
+              "fisier": "data/6/rationale/operatii-multimi.json",
+              "nr": 14,
+              "culoare": "verde"
+            }
+          ]
+        },
+        {
+          "id": "rapoarte",
+          "nume": "Rapoarte și procente",
+          "colectii": [
+            {
+              "id": "rapoarte-6",
+              "nume": "1. Rapoarte",
+              "fisier": "data/6/rapoarte/rapoarte.json",
+              "nr": 13,
+              "culoare": "verde"
+            },
+            {
+              "id": "proportii-6",
+              "nume": "2. Proporții",
+              "fisier": "data/6/rapoarte/proportii.json",
+              "nr": 13,
+              "culoare": "verde"
+            },
+            {
+              "id": "direct-proportionale-6",
+              "nume": "3. Mărimi direct proporționale",
+              "fisier": "data/6/rapoarte/direct-proportionale.json",
+              "nr": 13,
+              "culoare": "verde"
+            },
+            {
+              "id": "invers-proportionale-6",
+              "nume": "4. Mărimi invers proporționale",
+              "fisier": "data/6/rapoarte/invers-proportionale.json",
+              "nr": 13,
+              "culoare": "verde"
+            },
+            {
+              "id": "procente-6",
+              "nume": "5. Procente",
+              "fisier": "data/6/rapoarte/procente.json",
+              "nr": 15,
+              "culoare": "verde"
+            },
+            {
+              "id": "probleme-procente-6",
+              "nume": "6. Probleme cu procente",
+              "fisier": "data/6/rapoarte/probleme-procente.json",
+              "nr": 17,
+              "culoare": "verde"
+            },
+            {
+              "id": "probabilitati-6",
+              "nume": "7. Probabilități",
+              "fisier": "data/6/rapoarte/probabilitati.json",
+              "nr": 14,
+              "culoare": "verde"
+            },
+            {
+              "id": "media-diagrame-6",
+              "nume": "8. Media și diagrame",
+              "fisier": "data/6/rapoarte/media-diagrame.json",
+              "nr": 14,
+              "culoare": "verde"
+            }
+          ]
         },
         {
           "id": "geometrie",
           "nume": "Geometrie",
-          "colectii": []
+          "colectii": [
+            {
+              "id": "drepte-segmente-6",
+              "nume": "1. Puncte, drepte, segmente",
+              "fisier": "data/6/geometrie/drepte-segmente.json",
+              "nr": 16,
+              "culoare": "verde"
+            },
+            {
+              "id": "tipuri-unghiuri-6",
+              "nume": "2. Tipuri de unghiuri",
+              "fisier": "data/6/geometrie/tipuri-unghiuri.json",
+              "nr": 15,
+              "culoare": "verde"
+            },
+            {
+              "id": "calculul-unghiurilor-6",
+              "nume": "3. Calculul unghiurilor",
+              "fisier": "data/6/geometrie/calculul-unghiurilor.json",
+              "nr": 16,
+              "culoare": "verde"
+            },
+            {
+              "id": "poligoane-6",
+              "nume": "4. Poligoane",
+              "fisier": "data/6/geometrie/poligoane.json",
+              "nr": 14,
+              "culoare": "verde"
+            },
+            {
+              "id": "perimetrul-6",
+              "nume": "5. Perimetrul",
+              "fisier": "data/6/geometrie/perimetrul.json",
+              "nr": 14,
+              "culoare": "verde"
+            },
+            {
+              "id": "aria-6",
+              "nume": "6. Aria",
+              "fisier": "data/6/geometrie/aria.json",
+              "nr": 14,
+              "culoare": "verde"
+            },
+            {
+              "id": "cercul-6",
+              "nume": "7. Cercul",
+              "fisier": "data/6/geometrie/cercul.json",
+              "nr": 15,
+              "culoare": "verde"
+            },
+            {
+              "id": "corpuri-6",
+              "nume": "8. Corpuri geometrice",
+              "fisier": "data/6/geometrie/corpuri.json",
+              "nr": 14,
+              "culoare": "verde"
+            },
+            {
+              "id": "volumul-6",
+              "nume": "9. Volumul",
+              "fisier": "data/6/geometrie/volumul.json",
+              "nr": 14,
+              "culoare": "verde"
+            }
+          ]
         }
       ]
     },

@@ -1,0 +1,171 @@
+[
+  {
+    "id": "proportii-6-01",
+    "tip": "simplu",
+    "intrebare": "O proporție este:",
+    "variante": [
+      "egalitatea a două rapoarte",
+      "produsul a două rapoarte",
+      "suma a două rapoarte",
+      "un raport simplificat"
+    ],
+    "corect": 0,
+    "explicatie": "De exemplu $\\dfrac12=\\dfrac36$."
+  },
+  {
+    "id": "proportii-6-02",
+    "tip": "simplu",
+    "intrebare": "$\\dfrac ab=\\dfrac cd$. Atunci:",
+    "variante": [
+      "$a\\cdot b=c\\cdot d$",
+      "$a\\cdot d=b\\cdot c$",
+      "$a+d=b+c$",
+      "$a\\cdot c=b\\cdot d$"
+    ],
+    "corect": 1,
+    "explicatie": "Produsul extremilor este egal cu produsul mezilor."
+  },
+  {
+    "id": "proportii-6-03",
+    "tip": "simplu",
+    "intrebare": "În $\\dfrac ab=\\dfrac cd$, extremii sunt:",
+    "variante": [
+      "$a$ și $b$",
+      "$c$ și $d$",
+      "$a$ și $d$",
+      "$b$ și $c$"
+    ],
+    "corect": 2,
+    "explicatie": "Mezii sunt $b$ și $c$."
+  },
+  {
+    "id": "proportii-6-04",
+    "tip": "simplu",
+    "intrebare": "În $\\dfrac ab=\\dfrac cd$, mezii sunt:",
+    "variante": [
+      "$a$ și $c$",
+      "$a$ și $d$",
+      "$b$ și $c$",
+      "$b$ și $d$"
+    ],
+    "corect": 2,
+    "explicatie": "Extremii sunt $a$ și $d$."
+  },
+  {
+    "id": "proportii-6-05",
+    "tip": "simplu",
+    "intrebare": "Care este o proporție?",
+    "variante": [
+      "$\\dfrac23=\\dfrac34$",
+      "$\\dfrac23=\\dfrac69$",
+      "$\\dfrac23=\\dfrac32$",
+      "$\\dfrac23=\\dfrac58$"
+    ],
+    "corect": 1,
+    "explicatie": "$2\\cdot9=3\\cdot6$."
+  },
+  {
+    "id": "proportii-6-06",
+    "tip": "simplu",
+    "intrebare": "$\\dfrac x4=\\dfrac{10}8$. Atunci $x=$",
+    "variante": [
+      "$6$",
+      "$5$",
+      "$20$",
+      "$3{,}2$"
+    ],
+    "corect": 1,
+    "explicatie": "$x=\\dfrac{4\\cdot10}8$."
+  },
+  {
+    "id": "proportii-6-07",
+    "tip": "simplu",
+    "intrebare": "$\\dfrac3x=\\dfrac6{10}$. Atunci $x=$",
+    "variante": [
+      "$1{,}8$",
+      "$20$",
+      "$5$",
+      "$7$"
+    ],
+    "corect": 2,
+    "explicatie": "$x=\\dfrac{3\\cdot10}6$."
+  },
+  {
+    "id": "proportii-6-08",
+    "tip": "simplu",
+    "intrebare": "$\\dfrac25=\\dfrac x{15}$. Atunci $x=$",
+    "variante": [
+      "$6$",
+      "$3$",
+      "$37{,}5$",
+      "$12$"
+    ],
+    "corect": 0,
+    "explicatie": "$x=\\dfrac{2\\cdot15}5$."
+  },
+  {
+    "id": "proportii-6-09",
+    "tip": "simplu",
+    "intrebare": "$\\dfrac79=\\dfrac{14}x$. Atunci $x=$",
+    "variante": [
+      "$16$",
+      "$18$",
+      "$11$",
+      "$7$"
+    ],
+    "corect": 1,
+    "explicatie": "$x=\\dfrac{9\\cdot14}7$."
+  },
+  {
+    "id": "proportii-6-10",
+    "tip": "simplu",
+    "intrebare": "$\\dfrac ab=\\dfrac cd$. Atunci $a=$",
+    "variante": [
+      "$\\dfrac{b\\cdot d}c$",
+      "$\\dfrac{b\\cdot c}d$",
+      "$\\dfrac{c\\cdot d}b$",
+      "$b\\cdot c\\cdot d$"
+    ],
+    "corect": 1,
+    "explicatie": "Un extrem este produsul mezilor împărțit la celălalt extrem."
+  },
+  {
+    "id": "proportii-6-11",
+    "tip": "simplu",
+    "intrebare": "$\\dfrac xy=\\dfrac25$. Atunci:",
+    "variante": [
+      "$2x=5y$",
+      "$5x=2y$",
+      "$xy=10$",
+      "$x+5=y+2$"
+    ],
+    "corect": 1,
+    "explicatie": "Înmulțim pe diagonală."
+  },
+  {
+    "id": "proportii-6-12",
+    "tip": "simplu",
+    "intrebare": "Harta are scara $1:1000$. $1$ cm pe hartă înseamnă în realitate:",
+    "variante": [
+      "$10$ m",
+      "$1$ km",
+      "$1$ m",
+      "$100$ m"
+    ],
+    "corect": 0,
+    "explicatie": "$1000$ cm $=10$ m."
+  },
+  {
+    "id": "proportii-6-13",
+    "tip": "simplu",
+    "intrebare": "Harta are scara $1:100000$. $3$ cm pe hartă înseamnă în realitate:",
+    "variante": [
+      "$30$ km",
+      "$30$ m",
+      "$3$ km",
+      "$300$ m"
+    ],
+    "corect": 2,
+    "explicatie": "$300000$ cm $=3000$ m $=3$ km."
+  }
+]

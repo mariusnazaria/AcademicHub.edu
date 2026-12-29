@@ -1,0 +1,236 @@
+[
+  {
+    "id": "puteri-6-01",
+    "tip": "simplu",
+    "intrebare": "$2^3=$",
+    "variante": [
+      "$5$",
+      "$6$",
+      "$9$",
+      "$8$"
+    ],
+    "corect": 3,
+    "explicatie": "$2\\cdot2\\cdot2=8$."
+  },
+  {
+    "id": "puteri-6-02",
+    "tip": "simplu",
+    "intrebare": "$3^2=$",
+    "variante": [
+      "$6$",
+      "$9$",
+      "$5$",
+      "$8$"
+    ],
+    "corect": 1,
+    "explicatie": "$3\\cdot3=9$."
+  },
+  {
+    "id": "puteri-6-03",
+    "tip": "simplu",
+    "intrebare": "$2^5=$",
+    "variante": [
+      "$25$",
+      "$32$",
+      "$10$",
+      "$16$"
+    ],
+    "corect": 1,
+    "explicatie": "$2\\cdot2\\cdot2\\cdot2\\cdot2=32$."
+  },
+  {
+    "id": "puteri-6-04",
+    "tip": "simplu",
+    "intrebare": "$5^3=$",
+    "variante": [
+      "$75$",
+      "$125$",
+      "$25$",
+      "$15$"
+    ],
+    "corect": 1,
+    "explicatie": "$5\\cdot5\\cdot5=125$."
+  },
+  {
+    "id": "puteri-6-05",
+    "tip": "simplu",
+    "intrebare": "$3^4=$",
+    "variante": [
+      "$12$",
+      "$27$",
+      "$64$",
+      "$81$"
+    ],
+    "corect": 3,
+    "explicatie": "$9\\cdot9=81$."
+  },
+  {
+    "id": "puteri-6-06",
+    "tip": "simplu",
+    "intrebare": "$10^4=$",
+    "variante": [
+      "$100000$",
+      "$1000$",
+      "$40$",
+      "$10000$"
+    ],
+    "corect": 3,
+    "explicatie": "$1$ urmat de $4$ zerouri."
+  },
+  {
+    "id": "puteri-6-07",
+    "tip": "simplu",
+    "intrebare": "$12^2=$",
+    "variante": [
+      "$144$",
+      "$122$",
+      "$24$",
+      "$124$"
+    ],
+    "corect": 0,
+    "explicatie": "$12\\cdot12=144$."
+  },
+  {
+    "id": "puteri-6-08",
+    "tip": "simplu",
+    "intrebare": "$7^0=$",
+    "variante": [
+      "$7$",
+      "$1$",
+      "$0$",
+      "$70$"
+    ],
+    "corect": 1,
+    "explicatie": "Orice număr nenul la puterea $0$ este $1$."
+  },
+  {
+    "id": "puteri-6-09",
+    "tip": "simplu",
+    "intrebare": "$1^{20}=$",
+    "variante": [
+      "$20$",
+      "$0$",
+      "$1$",
+      "$120$"
+    ],
+    "corect": 2,
+    "explicatie": "$1$ înmulțit cu el însuși rămâne $1$."
+  },
+  {
+    "id": "puteri-6-10",
+    "tip": "simplu",
+    "intrebare": "$a^m\\cdot a^n=$",
+    "variante": [
+      "$a^{m+n}$",
+      "$a^{m\\cdot n}$",
+      "$a^{m-n}$",
+      "$(2a)^{m+n}$"
+    ],
+    "corect": 0,
+    "explicatie": "Aceeași bază: adunăm exponenții."
+  },
+  {
+    "id": "puteri-6-11",
+    "tip": "simplu",
+    "intrebare": "$a^m:a^n=$",
+    "variante": [
+      "$a^{m:n}$",
+      "$a^{m\\cdot n}$",
+      "$a^{m+n}$",
+      "$a^{m-n}$"
+    ],
+    "corect": 3,
+    "explicatie": "Aceeași bază: scădem exponenții."
+  },
+  {
+    "id": "puteri-6-12",
+    "tip": "simplu",
+    "intrebare": "$(a^m)^n=$",
+    "variante": [
+      "$m\\cdot a^n$",
+      "$a^{m+n}$",
+      "$a^{m-n}$",
+      "$a^{m\\cdot n}$"
+    ],
+    "corect": 3,
+    "explicatie": "Putere la putere: înmulțim exponenții."
+  },
+  {
+    "id": "puteri-6-13",
+    "tip": "simplu",
+    "intrebare": "$2^3\\cdot2^4=$",
+    "variante": [
+      "$4^7$",
+      "$2^7$",
+      "$2^{12}$",
+      "$2^1$"
+    ],
+    "corect": 1,
+    "explicatie": "Adunăm exponenții: $3+4=7$."
+  },
+  {
+    "id": "puteri-6-14",
+    "tip": "simplu",
+    "intrebare": "$5^9:5^7=$",
+    "variante": [
+      "$25$",
+      "$10$",
+      "$5$",
+      "$1$"
+    ],
+    "corect": 0,
+    "explicatie": "Scădem exponenții: $5^2=25$."
+  },
+  {
+    "id": "puteri-6-15",
+    "tip": "simplu",
+    "intrebare": "$(3^2)^4=$",
+    "variante": [
+      "$3^6$",
+      "$3^{16}$",
+      "$3^8$",
+      "$9^8$"
+    ],
+    "corect": 2,
+    "explicatie": "Înmulțim exponenții: $2\\cdot4=8$."
+  },
+  {
+    "id": "puteri-6-16",
+    "tip": "simplu",
+    "intrebare": "$2^4\\cdot5^4=$",
+    "variante": [
+      "$10^4$",
+      "$10^{16}$",
+      "$10^8$",
+      "$7^4$"
+    ],
+    "corect": 0,
+    "explicatie": "Exponenți egali: înmulțim bazele."
+  },
+  {
+    "id": "puteri-6-17",
+    "tip": "simplu",
+    "intrebare": "$6\\cdot6\\cdot6\\cdot6\\cdot6=$",
+    "variante": [
+      "$6^4$",
+      "$6\\cdot5$",
+      "$6^5$",
+      "$5^6$"
+    ],
+    "corect": 2,
+    "explicatie": "Factorul $6$ se repetă de $5$ ori."
+  },
+  {
+    "id": "puteri-6-18",
+    "tip": "simplu",
+    "intrebare": "În puterea $4^7$, numărul $7$ se numește:",
+    "variante": [
+      "produs",
+      "factor",
+      "bază",
+      "exponent"
+    ],
+    "corect": 3,
+    "explicatie": "$4$ este baza, $7$ este exponentul."
+  }
+]

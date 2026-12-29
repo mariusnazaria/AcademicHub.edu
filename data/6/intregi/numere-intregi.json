@@ -1,0 +1,213 @@
+[
+  {
+    "id": "numere-intregi-6-01",
+    "tip": "simplu",
+    "intrebare": "Care număr este întreg negativ?",
+    "variante": [
+      "$-7$",
+      "$0{,}7$",
+      "$7$",
+      "$0$"
+    ],
+    "corect": 0,
+    "explicatie": "Are semnul minus în față."
+  },
+  {
+    "id": "numere-intregi-6-02",
+    "tip": "simplu",
+    "intrebare": "Mulțimea numerelor întregi se notează cu:",
+    "variante": [
+      "$\\mathbb{R}$",
+      "$\\mathbb{N}$",
+      "$\\mathbb{Z}$",
+      "$\\mathbb{Q}$"
+    ],
+    "corect": 2,
+    "explicatie": "$\\mathbb{Z}=\\{\\dots,-2,-1,0,1,2,\\dots\\}$."
+  },
+  {
+    "id": "numere-intregi-6-03",
+    "tip": "simplu",
+    "intrebare": "Numărul $0$ este:",
+    "variante": [
+      "nici pozitiv, nici negativ",
+      "pozitiv",
+      "pozitiv și negativ",
+      "negativ"
+    ],
+    "corect": 0,
+    "explicatie": "$0$ desparte numerele negative de cele pozitive."
+  },
+  {
+    "id": "numere-intregi-6-04",
+    "tip": "simplu",
+    "intrebare": "Opusul lui $5$ este:",
+    "variante": [
+      "$\\dfrac15$",
+      "$0$",
+      "$-5$",
+      "$5$"
+    ],
+    "corect": 2,
+    "explicatie": "Schimbăm semnul."
+  },
+  {
+    "id": "numere-intregi-6-05",
+    "tip": "simplu",
+    "intrebare": "Opusul lui $-8$ este:",
+    "variante": [
+      "$0$",
+      "$-\\dfrac18$",
+      "$8$",
+      "$-8$"
+    ],
+    "corect": 2,
+    "explicatie": "Schimbăm semnul."
+  },
+  {
+    "id": "numere-intregi-6-06",
+    "tip": "simplu",
+    "intrebare": "Opusul lui $0$ este:",
+    "variante": [
+      "$10$",
+      "$0$",
+      "$-1$",
+      "$1$"
+    ],
+    "corect": 1,
+    "explicatie": "$0$ este singurul număr egal cu opusul său."
+  },
+  {
+    "id": "numere-intregi-6-07",
+    "tip": "simplu",
+    "intrebare": "$-(-4)=$",
+    "variante": [
+      "$4$",
+      "$0$",
+      "$8$",
+      "$-4$"
+    ],
+    "corect": 0,
+    "explicatie": "Opusul lui $-4$ este $4$."
+  },
+  {
+    "id": "numere-intregi-6-08",
+    "tip": "simplu",
+    "intrebare": "$|-6|=$",
+    "variante": [
+      "$12$",
+      "$0$",
+      "$6$",
+      "$-6$"
+    ],
+    "corect": 2,
+    "explicatie": "Modulul este distanța până la $0$."
+  },
+  {
+    "id": "numere-intregi-6-09",
+    "tip": "simplu",
+    "intrebare": "$|9|=$",
+    "variante": [
+      "$9$",
+      "$0$",
+      "$-9$",
+      "$18$"
+    ],
+    "corect": 0,
+    "explicatie": "Modulul unui număr pozitiv este numărul însuși."
+  },
+  {
+    "id": "numere-intregi-6-10",
+    "tip": "simplu",
+    "intrebare": "$|0|=$",
+    "variante": [
+      "$-1$",
+      "$0$",
+      "$1$",
+      "nu există"
+    ],
+    "corect": 1,
+    "explicatie": "Distanța de la $0$ la $0$ este $0$."
+  },
+  {
+    "id": "numere-intregi-6-11",
+    "tip": "simplu",
+    "intrebare": "$|-3|+|2|=$",
+    "variante": [
+      "$-1$",
+      "$-5$",
+      "$5$",
+      "$1$"
+    ],
+    "corect": 2,
+    "explicatie": "$3+2=5$."
+  },
+  {
+    "id": "numere-intregi-6-12",
+    "tip": "simplu",
+    "intrebare": "$|x|=4$. Atunci $x$ poate fi:",
+    "variante": [
+      "doar $4$",
+      "$0$ sau $4$",
+      "doar $-4$",
+      "$4$ sau $-4$"
+    ],
+    "corect": 3,
+    "explicatie": "Ambele sunt la distanța $4$ de $0$."
+  },
+  {
+    "id": "numere-intregi-6-13",
+    "tip": "simplu",
+    "intrebare": "Ce număr corespunde punctului $A$?",
+    "variante": [
+      "$3$",
+      "$-4$",
+      "$-2$",
+      "$-3$"
+    ],
+    "corect": 3,
+    "imagine": "data/imagini/g6-axa_a_m3.svg",
+    "explicatie": "$A$ este la $3$ unități în stânga lui $0$."
+  },
+  {
+    "id": "numere-intregi-6-14",
+    "tip": "simplu",
+    "intrebare": "Ce număr corespunde punctului $C$?",
+    "variante": [
+      "$4$",
+      "$-4$",
+      "$1$",
+      "$-1$"
+    ],
+    "corect": 3,
+    "imagine": "data/imagini/g6-axa_b_4_c_m1.svg",
+    "explicatie": "$C$ este la o unitate în stânga lui $0$."
+  },
+  {
+    "id": "numere-intregi-6-15",
+    "tip": "simplu",
+    "intrebare": "Punctele $M$ și $N$ din figură corespund unor numere:",
+    "variante": [
+      "opuse",
+      "pozitive",
+      "negative",
+      "egale"
+    ],
+    "corect": 0,
+    "imagine": "data/imagini/g6-axa_m_m2_n_2.svg",
+    "explicatie": "$-2$ și $2$ sunt la aceeași distanță de $0$."
+  },
+  {
+    "id": "numere-intregi-6-16",
+    "tip": "simplu",
+    "intrebare": "$5$ grade sub zero se scrie:",
+    "variante": [
+      "$-0{,}5^\\circ$C",
+      "$-5^\\circ$C",
+      "$0{,}5^\\circ$C",
+      "$5^\\circ$C"
+    ],
+    "corect": 1,
+    "explicatie": "„Sub zero” înseamnă număr negativ."
+  }
+]

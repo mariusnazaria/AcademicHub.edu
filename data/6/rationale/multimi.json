@@ -1,0 +1,184 @@
+[
+  {
+    "id": "multimi-6-01",
+    "tip": "simplu",
+    "intrebare": "$3\\in\\{1,2,3\\}$ se citește:",
+    "variante": [
+      "$3$ este inclus în mulțime",
+      "$3$ nu aparține mulțimii",
+      "$3$ este egal cu mulțimea",
+      "$3$ aparține mulțimii"
+    ],
+    "corect": 3,
+    "explicatie": "Semnul $\\in$ înseamnă „aparține”."
+  },
+  {
+    "id": "multimi-6-02",
+    "tip": "simplu",
+    "intrebare": "Care afirmație este adevărată?",
+    "variante": [
+      "$1\\notin\\{1,2,3\\}$",
+      "$4\\in\\{1,2,3\\}$",
+      "$5\\in\\{1,2,3\\}$",
+      "$5\\notin\\{1,2,3\\}$"
+    ],
+    "corect": 3,
+    "explicatie": "$5$ nu se află în mulțime."
+  },
+  {
+    "id": "multimi-6-03",
+    "tip": "simplu",
+    "intrebare": "Mulțimea vidă se notează cu:",
+    "variante": [
+      "$\\in$",
+      "$\\varnothing$",
+      "$\\{0\\}$",
+      "$0$"
+    ],
+    "corect": 1,
+    "explicatie": "Nu are niciun element."
+  },
+  {
+    "id": "multimi-6-04",
+    "tip": "simplu",
+    "intrebare": "Câte elemente are mulțimea $\\{2,4,6,8\\}$?",
+    "variante": [
+      "$20$",
+      "$4$",
+      "$8$",
+      "$2$"
+    ],
+    "corect": 1,
+    "explicatie": "Numărăm elementele."
+  },
+  {
+    "id": "multimi-6-05",
+    "tip": "simplu",
+    "intrebare": "Câte elemente are mulțimea vidă?",
+    "variante": [
+      "$1$",
+      "o infinitate",
+      "$0$",
+      "$2$"
+    ],
+    "corect": 2,
+    "explicatie": "Este mulțimea fără elemente."
+  },
+  {
+    "id": "multimi-6-06",
+    "tip": "simplu",
+    "intrebare": "Mulțimea cifrelor numărului $2022$ este:",
+    "variante": [
+      "$\\{2\\}$",
+      "$\\{2,0,2,2\\}$",
+      "$\\{0,2\\}$",
+      "$\\{2022\\}$"
+    ],
+    "corect": 2,
+    "explicatie": "Fiecare element se scrie o singură dată."
+  },
+  {
+    "id": "multimi-6-07",
+    "tip": "simplu",
+    "intrebare": "Mulțimea literelor cuvântului „mama” are:",
+    "variante": [
+      "$4$ elemente",
+      "$1$ element",
+      "$3$ elemente",
+      "$2$ elemente"
+    ],
+    "corect": 3,
+    "explicatie": "$\\{m,a\\}$."
+  },
+  {
+    "id": "multimi-6-08",
+    "tip": "simplu",
+    "intrebare": "Care mulțime este infinită?",
+    "variante": [
+      "$D_{12}$",
+      "$\\varnothing$",
+      "$\\{1,2,3\\}$",
+      "$\\mathbb{N}$"
+    ],
+    "corect": 3,
+    "explicatie": "Numerele naturale nu se termină."
+  },
+  {
+    "id": "multimi-6-09",
+    "tip": "simplu",
+    "intrebare": "$\\{x\\in\\mathbb{N}\\mid x<4\\}=$",
+    "variante": [
+      "$\\{0,1,2,3,4\\}$",
+      "$\\{4\\}$",
+      "$\\{1,2,3\\}$",
+      "$\\{0,1,2,3\\}$"
+    ],
+    "corect": 3,
+    "explicatie": "$4$ nu intră, iar $0$ este natural."
+  },
+  {
+    "id": "multimi-6-10",
+    "tip": "simplu",
+    "intrebare": "$\\{x\\in\\mathbb{N}\\mid x\\leq2\\}=$",
+    "variante": [
+      "$\\{0,1\\}$",
+      "$\\{0,1,2\\}$",
+      "$\\{1,2\\}$",
+      "$\\{2\\}$"
+    ],
+    "corect": 1,
+    "explicatie": "$2$ intră, pentru că semnul este $\\leq$."
+  },
+  {
+    "id": "multimi-6-11",
+    "tip": "simplu",
+    "intrebare": "$A\\subset B$ înseamnă:",
+    "variante": [
+      "$A$ este inclusă în $B$",
+      "$A$ aparține lui $B$",
+      "$A$ este vidă",
+      "$B$ este inclusă în $A$"
+    ],
+    "corect": 0,
+    "explicatie": "Toate elementele lui $A$ sunt și în $B$."
+  },
+  {
+    "id": "multimi-6-12",
+    "tip": "simplu",
+    "intrebare": "Care este o submulțime a lui $\\{1,2,3\\}$?",
+    "variante": [
+      "$\\{3,5\\}$",
+      "$\\{0\\}$",
+      "$\\{1,3\\}$",
+      "$\\{1,4\\}$"
+    ],
+    "corect": 2,
+    "explicatie": "$1$ și $3$ sunt în mulțime."
+  },
+  {
+    "id": "multimi-6-13",
+    "tip": "simplu",
+    "intrebare": "Care șir de incluziuni este corect?",
+    "variante": [
+      "$\\mathbb{Q}\\subset\\mathbb{Z}\\subset\\mathbb{N}$",
+      "$\\mathbb{Z}\\subset\\mathbb{N}\\subset\\mathbb{Q}$",
+      "$\\mathbb{N}\\subset\\mathbb{Q}\\subset\\mathbb{Z}$",
+      "$\\mathbb{N}\\subset\\mathbb{Z}\\subset\\mathbb{Q}$"
+    ],
+    "corect": 3,
+    "explicatie": "Orice număr natural este întreg, orice întreg este rațional."
+  },
+  {
+    "id": "multimi-6-14",
+    "tip": "simplu",
+    "intrebare": "Care afirmație este adevărată?",
+    "variante": [
+      "$-3\\in\\mathbb{Z}$",
+      "$\\dfrac12\\in\\mathbb{Z}$",
+      "$0{,}5\\in\\mathbb{N}$",
+      "$-3\\in\\mathbb{N}$"
+    ],
+    "corect": 0,
+    "explicatie": "$-3$ este număr întreg."
+  }
+]

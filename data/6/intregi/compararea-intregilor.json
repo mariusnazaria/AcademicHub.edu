@@ -1,0 +1,197 @@
+[
+  {
+    "id": "compararea-intregilor-6-01",
+    "tip": "simplu",
+    "intrebare": "Care număr este mai mare?",
+    "variante": [
+      "$-10$",
+      "$-7$",
+      "$-2$",
+      "$-5$"
+    ],
+    "corect": 2,
+    "explicatie": "Este cel mai aproape de $0$ dintre cele negative."
+  },
+  {
+    "id": "compararea-intregilor-6-02",
+    "tip": "simplu",
+    "intrebare": "Care număr este cel mai mic?",
+    "variante": [
+      "$-9$",
+      "$0$",
+      "$3$",
+      "$-1$"
+    ],
+    "corect": 0,
+    "explicatie": "Este cel mai în stânga pe axă."
+  },
+  {
+    "id": "compararea-intregilor-6-03",
+    "tip": "simplu",
+    "intrebare": "Care relație este adevărată?",
+    "variante": [
+      "$-8>-3$",
+      "$-3=-8$",
+      "$-3<-8$",
+      "$-8<-3$"
+    ],
+    "corect": 3,
+    "explicatie": "$-8$ este mai în stânga pe axă."
+  },
+  {
+    "id": "compararea-intregilor-6-04",
+    "tip": "simplu",
+    "intrebare": "Care relație este adevărată?",
+    "variante": [
+      "$0<-4$",
+      "$-4>1$",
+      "$-4<1$",
+      "$1<0$"
+    ],
+    "corect": 2,
+    "explicatie": "Orice număr negativ este mai mic decât unul pozitiv."
+  },
+  {
+    "id": "compararea-intregilor-6-05",
+    "tip": "simplu",
+    "intrebare": "Care relație este adevărată?",
+    "variante": [
+      "$0>-6$",
+      "$0=-6$",
+      "$-6>0$",
+      "$0<-6$"
+    ],
+    "corect": 0,
+    "explicatie": "$0$ este mai mare decât orice număr negativ."
+  },
+  {
+    "id": "compararea-intregilor-6-06",
+    "tip": "simplu",
+    "intrebare": "Dintre două numere negative, mai mare este cel cu modulul:",
+    "variante": [
+      "egal cu $0$",
+      "par",
+      "mai mare",
+      "mai mic"
+    ],
+    "corect": 3,
+    "explicatie": "De exemplu $-2>-5$."
+  },
+  {
+    "id": "compararea-intregilor-6-07",
+    "tip": "simplu",
+    "intrebare": "Pe axa numerelor, numărul mai mare se află:",
+    "variante": [
+      "la stânga",
+      "în origine",
+      "la mijloc",
+      "la dreapta"
+    ],
+    "corect": 3,
+    "explicatie": "Axa crește de la stânga la dreapta."
+  },
+  {
+    "id": "compararea-intregilor-6-08",
+    "tip": "simplu",
+    "intrebare": "Ordinea crescătoare este:",
+    "variante": [
+      "$-5,\\ -2,\\ 0,\\ 3$",
+      "$0,\\ -2,\\ 3,\\ -5$",
+      "$-2,\\ -5,\\ 0,\\ 3$",
+      "$3,\\ 0,\\ -2,\\ -5$"
+    ],
+    "corect": 0,
+    "explicatie": "De la cel mai mic la cel mai mare."
+  },
+  {
+    "id": "compararea-intregilor-6-09",
+    "tip": "simplu",
+    "intrebare": "Ordinea descrescătoare este:",
+    "variante": [
+      "$-6,\\ -1,\\ 1,\\ 4$",
+      "$-6,\\ 4,\\ -1,\\ 1$",
+      "$4,\\ 1,\\ -1,\\ -6$",
+      "$4,\\ 1,\\ -6,\\ -1$"
+    ],
+    "corect": 2,
+    "explicatie": "De la cel mai mare la cel mai mic."
+  },
+  {
+    "id": "compararea-intregilor-6-10",
+    "tip": "simplu",
+    "intrebare": "Ce număr întreg vine imediat după $-4$?",
+    "variante": [
+      "$-5$",
+      "$-3$",
+      "$0$",
+      "$4$"
+    ],
+    "corect": 1,
+    "explicatie": "Mergem cu o unitate la dreapta."
+  },
+  {
+    "id": "compararea-intregilor-6-11",
+    "tip": "simplu",
+    "intrebare": "Ce număr întreg vine imediat înainte de $-1$?",
+    "variante": [
+      "$-2$",
+      "$0$",
+      "$1$",
+      "$2$"
+    ],
+    "corect": 0,
+    "explicatie": "Mergem cu o unitate la stânga."
+  },
+  {
+    "id": "compararea-intregilor-6-12",
+    "tip": "simplu",
+    "intrebare": "Ce număr întreg se află între $-3$ și $-1$?",
+    "variante": [
+      "$-4$",
+      "$2$",
+      "$0$",
+      "$-2$"
+    ],
+    "corect": 3,
+    "explicatie": "$-3<-2<-1$."
+  },
+  {
+    "id": "compararea-intregilor-6-13",
+    "tip": "simplu",
+    "intrebare": "Câte numere întregi sunt între $-3$ și $2$, fără capete?",
+    "variante": [
+      "$6$",
+      "$3$",
+      "$4$",
+      "$5$"
+    ],
+    "corect": 2,
+    "explicatie": "$-2,\\ -1,\\ 0,\\ 1$."
+  },
+  {
+    "id": "compararea-intregilor-6-14",
+    "tip": "simplu",
+    "intrebare": "Care punct corespunde celui mai mic număr?",
+    "variante": [
+      "$A$",
+      "$B$",
+      "$C$",
+      "originea"
+    ],
+    "corect": 0,
+    "imagine": "data/imagini/g6-axa_a_m4_b_1_c_3.svg",
+    "explicatie": "$A$ este cel mai în stânga."
+  },
+  {
+    "id": "compararea-intregilor-6-15",
+    "tip": "simplu",
+    "intrebare": "Dimineața erau $-6^\\circ$C, la prânz $-1^\\circ$C. Când a fost mai cald?",
+    "variante": [
+      "dimineața",
+      "la fel",
+      "la prânz"
+    ],
+    "corect": 2,
+    "explicatie": "$-1>-6$."
+  }
+]

@@ -1,0 +1,197 @@
+[
+  {
+    "id": "scaderea-intregilor-6-01",
+    "tip": "simplu",
+    "intrebare": "$a-b=$",
+    "variante": [
+      "$-a-b$",
+      "$-a+b$",
+      "$b-a$",
+      "$a+(-b)$"
+    ],
+    "corect": 3,
+    "explicatie": "La scădere adunăm opusul."
+  },
+  {
+    "id": "scaderea-intregilor-6-02",
+    "tip": "simplu",
+    "intrebare": "$4-7=$",
+    "variante": [
+      "$11$",
+      "$-3$",
+      "$-11$",
+      "$3$"
+    ],
+    "corect": 1,
+    "explicatie": "$4+(-7)=-3$."
+  },
+  {
+    "id": "scaderea-intregilor-6-03",
+    "tip": "simplu",
+    "intrebare": "$6-11=$",
+    "variante": [
+      "$5$",
+      "$-5$",
+      "$17$",
+      "$-17$"
+    ],
+    "corect": 1,
+    "explicatie": "$11-6=5$, cu minus."
+  },
+  {
+    "id": "scaderea-intregilor-6-04",
+    "tip": "simplu",
+    "intrebare": "$-3-4=$",
+    "variante": [
+      "$-7$",
+      "$-1$",
+      "$1$",
+      "$7$"
+    ],
+    "corect": 0,
+    "explicatie": "$-3+(-4)=-7$."
+  },
+  {
+    "id": "scaderea-intregilor-6-05",
+    "tip": "simplu",
+    "intrebare": "$5-(-2)=$",
+    "variante": [
+      "$3$",
+      "$-7$",
+      "$-3$",
+      "$7$"
+    ],
+    "corect": 3,
+    "explicatie": "Minus și minus fac plus: $5+2$."
+  },
+  {
+    "id": "scaderea-intregilor-6-06",
+    "tip": "simplu",
+    "intrebare": "$-6-(-6)=$",
+    "variante": [
+      "$-12$",
+      "$12$",
+      "$0$",
+      "$-6$"
+    ],
+    "corect": 2,
+    "explicatie": "$-6+6=0$."
+  },
+  {
+    "id": "scaderea-intregilor-6-07",
+    "tip": "simplu",
+    "intrebare": "$-8-(-3)=$",
+    "variante": [
+      "$5$",
+      "$-5$",
+      "$-11$",
+      "$11$"
+    ],
+    "corect": 1,
+    "explicatie": "$-8+3=-5$."
+  },
+  {
+    "id": "scaderea-intregilor-6-08",
+    "tip": "simplu",
+    "intrebare": "$0-9=$",
+    "variante": [
+      "$-10$",
+      "$0$",
+      "$9$",
+      "$-9$"
+    ],
+    "corect": 3,
+    "explicatie": "$0+(-9)=-9$."
+  },
+  {
+    "id": "scaderea-intregilor-6-09",
+    "tip": "simplu",
+    "intrebare": "$0-(-9)=$",
+    "variante": [
+      "$9$",
+      "$-9$",
+      "$-90$",
+      "$0$"
+    ],
+    "corect": 0,
+    "explicatie": "$0+9=9$."
+  },
+  {
+    "id": "scaderea-intregilor-6-10",
+    "tip": "simplu",
+    "intrebare": "$-10-10=$",
+    "variante": [
+      "$-20$",
+      "$-100$",
+      "$0$",
+      "$20$"
+    ],
+    "corect": 0,
+    "explicatie": "$-10+(-10)=-20$."
+  },
+  {
+    "id": "scaderea-intregilor-6-11",
+    "tip": "simplu",
+    "intrebare": "$3-8+5=$",
+    "variante": [
+      "$10$",
+      "$-10$",
+      "$16$",
+      "$0$"
+    ],
+    "corect": 3,
+    "explicatie": "$-5+5=0$."
+  },
+  {
+    "id": "scaderea-intregilor-6-12",
+    "tip": "simplu",
+    "intrebare": "$-2-3-5=$",
+    "variante": [
+      "$-6$",
+      "$-10$",
+      "$10$",
+      "$0$"
+    ],
+    "corect": 1,
+    "explicatie": "Adunăm numerele și păstrăm minusul."
+  },
+  {
+    "id": "scaderea-intregilor-6-13",
+    "tip": "simplu",
+    "intrebare": "$-(3-10)=$",
+    "variante": [
+      "$-7$",
+      "$7$",
+      "$-13$",
+      "$13$"
+    ],
+    "corect": 1,
+    "explicatie": "$3-10=-7$, iar opusul este $7$."
+  },
+  {
+    "id": "scaderea-intregilor-6-14",
+    "tip": "simplu",
+    "intrebare": "$-(a-b)=$",
+    "variante": [
+      "$-a-b$",
+      "$a+b$",
+      "$a-b$",
+      "$-a+b$"
+    ],
+    "corect": 3,
+    "explicatie": "Minusul din fața parantezei schimbă toate semnele."
+  },
+  {
+    "id": "scaderea-intregilor-6-15",
+    "tip": "simplu",
+    "intrebare": "Ziua au fost $4^\\circ$C, noaptea $-6^\\circ$C. Diferența este de:",
+    "variante": [
+      "$24^\\circ$C",
+      "$-2^\\circ$C",
+      "$2^\\circ$C",
+      "$10^\\circ$C"
+    ],
+    "corect": 3,
+    "explicatie": "$4-(-6)=10$."
+  }
+]

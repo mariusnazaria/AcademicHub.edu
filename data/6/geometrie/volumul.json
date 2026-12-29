@@ -1,0 +1,188 @@
+[
+  {
+    "id": "volumul-6-01",
+    "tip": "simplu",
+    "intrebare": "Volumul cubului cu muchia $a$ este:",
+    "variante": [
+      "$a^2$",
+      "$12a$",
+      "$6a^2$",
+      "$a^3$"
+    ],
+    "corect": 3,
+    "explicatie": "$a\\cdot a\\cdot a$."
+  },
+  {
+    "id": "volumul-6-02",
+    "tip": "simplu",
+    "intrebare": "Volumul paralelipipedului dreptunghic este:",
+    "variante": [
+      "$L\\cdot l\\cdot h$",
+      "$2(L+l+h)$",
+      "$L\\cdot l$",
+      "$L+l+h$"
+    ],
+    "corect": 0,
+    "explicatie": "Înmulțim cele trei dimensiuni."
+  },
+  {
+    "id": "volumul-6-03",
+    "tip": "simplu",
+    "intrebare": "Aria totală a cubului cu muchia $a$ este:",
+    "variante": [
+      "$12a$",
+      "$6a^2$",
+      "$a^3$",
+      "$4a^2$"
+    ],
+    "corect": 1,
+    "explicatie": "$6$ fețe cu aria $a^2$."
+  },
+  {
+    "id": "volumul-6-04",
+    "tip": "simplu",
+    "intrebare": "Aria totală a paralelipipedului dreptunghic este:",
+    "variante": [
+      "$Ll+Lh+lh$",
+      "$L\\cdot l\\cdot h$",
+      "$2(Ll+Lh+lh)$",
+      "$4(L+l+h)$"
+    ],
+    "corect": 2,
+    "explicatie": "Fiecare față apare de două ori."
+  },
+  {
+    "id": "volumul-6-05",
+    "tip": "simplu",
+    "intrebare": "Volumul cubului este:",
+    "variante": [
+      "$27$",
+      "$9$",
+      "$54$",
+      "$12$"
+    ],
+    "corect": 0,
+    "imagine": "data/imagini/g6-corp_cub_3.svg",
+    "explicatie": "$3^3$."
+  },
+  {
+    "id": "volumul-6-06",
+    "tip": "simplu",
+    "intrebare": "Aria totală a cubului este:",
+    "variante": [
+      "$16$",
+      "$12$",
+      "$24$",
+      "$8$"
+    ],
+    "corect": 2,
+    "imagine": "data/imagini/g6-corp_cub_2.svg",
+    "explicatie": "$6\\cdot2^2$."
+  },
+  {
+    "id": "volumul-6-07",
+    "tip": "simplu",
+    "intrebare": "Volumul corpului este:",
+    "variante": [
+      "$10$",
+      "$62$",
+      "$30$",
+      "$25$"
+    ],
+    "corect": 2,
+    "imagine": "data/imagini/g6-corp_cuboid_5_3_2.svg",
+    "explicatie": "$5\\cdot3\\cdot2$."
+  },
+  {
+    "id": "volumul-6-08",
+    "tip": "simplu",
+    "intrebare": "Volumul corpului este:",
+    "variante": [
+      "$9$",
+      "$18$",
+      "$52$",
+      "$24$"
+    ],
+    "corect": 3,
+    "imagine": "data/imagini/g6-corp_cuboid_4_2_3.svg",
+    "explicatie": "$4\\cdot2\\cdot3$."
+  },
+  {
+    "id": "volumul-6-09",
+    "tip": "simplu",
+    "intrebare": "Cubul are muchia de $10$ cm. Volumul este:",
+    "variante": [
+      "$1000\\text{ cm}^3$",
+      "$600\\text{ cm}^3$",
+      "$30\\text{ cm}^3$",
+      "$100\\text{ cm}^3$"
+    ],
+    "corect": 0,
+    "explicatie": "$10^3$."
+  },
+  {
+    "id": "volumul-6-10",
+    "tip": "simplu",
+    "intrebare": "Dimensiunile sunt $8$ cm, $10$ cm și $15$ cm. Volumul este:",
+    "variante": [
+      "$120\\text{ cm}^3$",
+      "$33\\text{ cm}^3$",
+      "$700\\text{ cm}^3$",
+      "$1200\\text{ cm}^3$"
+    ],
+    "corect": 3,
+    "explicatie": "$8\\cdot10\\cdot15$."
+  },
+  {
+    "id": "volumul-6-11",
+    "tip": "simplu",
+    "intrebare": "Cubul are volumul de $64\\text{ cm}^3$. Muchia este:",
+    "variante": [
+      "$16$ cm",
+      "$32$ cm",
+      "$8$ cm",
+      "$4$ cm"
+    ],
+    "corect": 3,
+    "explicatie": "$4^3=64$."
+  },
+  {
+    "id": "volumul-6-12",
+    "tip": "simplu",
+    "intrebare": "Volumul se măsoară în:",
+    "variante": [
+      "grade",
+      "$\\text{cm}^2$",
+      "$\\text{cm}^3$",
+      "$\\text{cm}$"
+    ],
+    "corect": 2,
+    "explicatie": "Numărăm cuburi cu muchia de $1$ cm."
+  },
+  {
+    "id": "volumul-6-13",
+    "tip": "simplu",
+    "intrebare": "$1\\text{ dm}^3=$",
+    "variante": [
+      "$1$ litru",
+      "$100$ litri",
+      "$1000$ litri",
+      "$10$ litri"
+    ],
+    "corect": 0,
+    "explicatie": "Un cub cu muchia de $1$ dm conține $1$ litru."
+  },
+  {
+    "id": "volumul-6-14",
+    "tip": "simplu",
+    "intrebare": "$1\\text{ m}^3=$",
+    "variante": [
+      "$1000\\text{ dm}^3$",
+      "$10\\text{ dm}^3$",
+      "$3\\text{ dm}^3$",
+      "$100\\text{ dm}^3$"
+    ],
+    "corect": 0,
+    "explicatie": "$10\\cdot10\\cdot10$."
+  }
+]

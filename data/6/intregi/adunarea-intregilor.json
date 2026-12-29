@@ -1,0 +1,197 @@
+[
+  {
+    "id": "adunarea-intregilor-6-01",
+    "tip": "simplu",
+    "intrebare": "$-3+(-5)=$",
+    "variante": [
+      "$-2$",
+      "$2$",
+      "$8$",
+      "$-8$"
+    ],
+    "corect": 3,
+    "explicatie": "Semne la fel: adunăm și păstrăm semnul."
+  },
+  {
+    "id": "adunarea-intregilor-6-02",
+    "tip": "simplu",
+    "intrebare": "$-7+(-2)=$",
+    "variante": [
+      "$-5$",
+      "$9$",
+      "$5$",
+      "$-9$"
+    ],
+    "corect": 3,
+    "explicatie": "Semne la fel: $7+2=9$, cu minus."
+  },
+  {
+    "id": "adunarea-intregilor-6-03",
+    "tip": "simplu",
+    "intrebare": "$-4+9=$",
+    "variante": [
+      "$-13$",
+      "$-5$",
+      "$5$",
+      "$13$"
+    ],
+    "corect": 2,
+    "explicatie": "Semne diferite: $9-4=5$, semnul lui $9$."
+  },
+  {
+    "id": "adunarea-intregilor-6-04",
+    "tip": "simplu",
+    "intrebare": "$-10+3=$",
+    "variante": [
+      "$-13$",
+      "$13$",
+      "$7$",
+      "$-7$"
+    ],
+    "corect": 3,
+    "explicatie": "Semne diferite: $10-3=7$, semnul lui $-10$."
+  },
+  {
+    "id": "adunarea-intregilor-6-05",
+    "tip": "simplu",
+    "intrebare": "$6+(-6)=$",
+    "variante": [
+      "$0$",
+      "$-12$",
+      "$6$",
+      "$12$"
+    ],
+    "corect": 0,
+    "explicatie": "Suma a două numere opuse este $0$."
+  },
+  {
+    "id": "adunarea-intregilor-6-06",
+    "tip": "simplu",
+    "intrebare": "$8+(-12)=$",
+    "variante": [
+      "$-4$",
+      "$4$",
+      "$-20$",
+      "$20$"
+    ],
+    "corect": 0,
+    "explicatie": "$12-8=4$, semnul lui $-12$."
+  },
+  {
+    "id": "adunarea-intregilor-6-07",
+    "tip": "simplu",
+    "intrebare": "$-15+15=$",
+    "variante": [
+      "$0$",
+      "$30$",
+      "$1$",
+      "$-30$"
+    ],
+    "corect": 0,
+    "explicatie": "Numerele sunt opuse."
+  },
+  {
+    "id": "adunarea-intregilor-6-08",
+    "tip": "simplu",
+    "intrebare": "$-20+(-30)=$",
+    "variante": [
+      "$50$",
+      "$-50$",
+      "$10$",
+      "$-10$"
+    ],
+    "corect": 1,
+    "explicatie": "Semne la fel: adunăm și păstrăm minusul."
+  },
+  {
+    "id": "adunarea-intregilor-6-09",
+    "tip": "simplu",
+    "intrebare": "$0+(-11)=$",
+    "variante": [
+      "$-10$",
+      "$-11$",
+      "$0$",
+      "$11$"
+    ],
+    "corect": 1,
+    "explicatie": "$0$ nu schimbă suma."
+  },
+  {
+    "id": "adunarea-intregilor-6-10",
+    "tip": "simplu",
+    "intrebare": "$-5+7+5=$",
+    "variante": [
+      "$7$",
+      "$-7$",
+      "$17$",
+      "$3$"
+    ],
+    "corect": 0,
+    "explicatie": "$-5$ și $5$ dau $0$."
+  },
+  {
+    "id": "adunarea-intregilor-6-11",
+    "tip": "simplu",
+    "intrebare": "$-2+(-3)+10=$",
+    "variante": [
+      "$-5$",
+      "$9$",
+      "$5$",
+      "$15$"
+    ],
+    "corect": 2,
+    "explicatie": "$-5+10=5$."
+  },
+  {
+    "id": "adunarea-intregilor-6-12",
+    "tip": "simplu",
+    "intrebare": "$-1+(-1)+(-1)=$",
+    "variante": [
+      "$-1$",
+      "$3$",
+      "$1$",
+      "$-3$"
+    ],
+    "corect": 3,
+    "explicatie": "Adunăm trei numere negative."
+  },
+  {
+    "id": "adunarea-intregilor-6-13",
+    "tip": "simplu",
+    "intrebare": "Suma a două numere negative este:",
+    "variante": [
+      "$0$",
+      "uneori pozitivă",
+      "negativă",
+      "pozitivă"
+    ],
+    "corect": 2,
+    "explicatie": "De exemplu $-2+(-3)=-5$."
+  },
+  {
+    "id": "adunarea-intregilor-6-14",
+    "tip": "simplu",
+    "intrebare": "La semne diferite, suma are semnul numărului cu modulul:",
+    "variante": [
+      "pozitiv",
+      "par",
+      "mai mic",
+      "mai mare"
+    ],
+    "corect": 3,
+    "explicatie": "De exemplu $-9+4=-5$."
+  },
+  {
+    "id": "adunarea-intregilor-6-15",
+    "tip": "simplu",
+    "intrebare": "Erau $-3^\\circ$C și s-a încălzit cu $5^\\circ$C. Acum sunt:",
+    "variante": [
+      "$-8^\\circ$C",
+      "$-2^\\circ$C",
+      "$2^\\circ$C",
+      "$8^\\circ$C"
+    ],
+    "corect": 2,
+    "explicatie": "$-3+5=2$."
+  }
+]

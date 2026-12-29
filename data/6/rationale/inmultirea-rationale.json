@@ -1,0 +1,210 @@
+[
+  {
+    "id": "inmultirea-rationale-6-01",
+    "tip": "simplu",
+    "intrebare": "$\\dfrac ab\\cdot\\dfrac cd=$",
+    "variante": [
+      "$\\dfrac{a\\cdot b}{c\\cdot d}$",
+      "$\\dfrac{a\\cdot d}{b\\cdot c}$",
+      "$\\dfrac{a+c}{b+d}$",
+      "$\\dfrac{a\\cdot c}{b\\cdot d}$"
+    ],
+    "corect": 3,
+    "explicatie": "Înmulțim sus cu sus și jos cu jos."
+  },
+  {
+    "id": "inmultirea-rationale-6-02",
+    "tip": "simplu",
+    "intrebare": "$\\dfrac ab:\\dfrac cd=$",
+    "variante": [
+      "$\\dfrac ab\\cdot\\dfrac cd$",
+      "$\\dfrac ba\\cdot\\dfrac dc$",
+      "$\\dfrac ab\\cdot\\dfrac dc$",
+      "$\\dfrac ba\\cdot\\dfrac cd$"
+    ],
+    "corect": 2,
+    "explicatie": "Înmulțim cu fracția a doua răsturnată."
+  },
+  {
+    "id": "inmultirea-rationale-6-03",
+    "tip": "simplu",
+    "intrebare": "$\\dfrac23\\cdot\\dfrac45=$",
+    "variante": [
+      "$\\dfrac68$",
+      "$\\dfrac8{15}$",
+      "$\\dfrac8{35}$",
+      "$\\dfrac{10}{12}$"
+    ],
+    "corect": 1,
+    "explicatie": "$2\\cdot4=8$, iar $3\\cdot5=15$."
+  },
+  {
+    "id": "inmultirea-rationale-6-04",
+    "tip": "simplu",
+    "intrebare": "$\\dfrac12\\cdot\\dfrac12=$",
+    "variante": [
+      "$1$",
+      "$\\dfrac24$",
+      "$\\dfrac12$",
+      "$\\dfrac14$"
+    ],
+    "corect": 3,
+    "explicatie": "Jumătate din jumătate este un sfert."
+  },
+  {
+    "id": "inmultirea-rationale-6-05",
+    "tip": "simplu",
+    "intrebare": "$\\dfrac34\\cdot\\dfrac43=$",
+    "variante": [
+      "$\\dfrac9{16}$",
+      "$\\dfrac{12}7$",
+      "$1$",
+      "$\\dfrac7{12}$"
+    ],
+    "corect": 2,
+    "explicatie": "Un număr înmulțit cu inversul său dă $1$."
+  },
+  {
+    "id": "inmultirea-rationale-6-06",
+    "tip": "simplu",
+    "intrebare": "$5\\cdot\\dfrac23=$",
+    "variante": [
+      "$\\dfrac73$",
+      "$\\dfrac2{15}$",
+      "$\\dfrac{10}{15}$",
+      "$\\dfrac{10}3$"
+    ],
+    "corect": 3,
+    "explicatie": "Înmulțim doar numărătorul."
+  },
+  {
+    "id": "inmultirea-rationale-6-07",
+    "tip": "simplu",
+    "intrebare": "$\\dfrac12:\\dfrac14=$",
+    "variante": [
+      "$4$",
+      "$\\dfrac12$",
+      "$2$",
+      "$\\dfrac18$"
+    ],
+    "corect": 2,
+    "explicatie": "$\\dfrac12\\cdot4=2$."
+  },
+  {
+    "id": "inmultirea-rationale-6-08",
+    "tip": "simplu",
+    "intrebare": "$\\dfrac35:3=$",
+    "variante": [
+      "$5$",
+      "$\\dfrac3{8}$",
+      "$\\dfrac95$",
+      "$\\dfrac15$"
+    ],
+    "corect": 3,
+    "explicatie": "$\\dfrac35\\cdot\\dfrac13=\\dfrac15$."
+  },
+  {
+    "id": "inmultirea-rationale-6-09",
+    "tip": "simplu",
+    "intrebare": "$6:\\dfrac12=$",
+    "variante": [
+      "$6{,}5$",
+      "$\\dfrac1{12}$",
+      "$12$",
+      "$3$"
+    ],
+    "corect": 2,
+    "explicatie": "$6\\cdot2=12$."
+  },
+  {
+    "id": "inmultirea-rationale-6-10",
+    "tip": "simplu",
+    "intrebare": "$-\\dfrac23\\cdot\\dfrac12=$",
+    "variante": [
+      "$-\\dfrac43$",
+      "$-\\dfrac13$",
+      "$-\\dfrac35$",
+      "$\\dfrac13$"
+    ],
+    "corect": 1,
+    "explicatie": "Semne diferite: minus."
+  },
+  {
+    "id": "inmultirea-rationale-6-11",
+    "tip": "simplu",
+    "intrebare": "$-\\dfrac14\\cdot(-8)=$",
+    "variante": [
+      "$2$",
+      "$-2$",
+      "$32$",
+      "$-32$"
+    ],
+    "corect": 0,
+    "explicatie": "Semne la fel: plus."
+  },
+  {
+    "id": "inmultirea-rationale-6-12",
+    "tip": "simplu",
+    "intrebare": "$0{,}3\\cdot0{,}2=$",
+    "variante": [
+      "$6$",
+      "$0{,}6$",
+      "$0{,}5$",
+      "$0{,}06$"
+    ],
+    "corect": 3,
+    "explicatie": "Două cifre după virgulă."
+  },
+  {
+    "id": "inmultirea-rationale-6-13",
+    "tip": "simplu",
+    "intrebare": "$1{,}2\\cdot5=$",
+    "variante": [
+      "$60$",
+      "$6$",
+      "$5{,}2$",
+      "$0{,}6$"
+    ],
+    "corect": 1,
+    "explicatie": "$12\\cdot5=60$, apoi punem virgula."
+  },
+  {
+    "id": "inmultirea-rationale-6-14",
+    "tip": "simplu",
+    "intrebare": "$4{,}8:2=$",
+    "variante": [
+      "$0{,}24$",
+      "$2{,}4$",
+      "$24$",
+      "$2{,}8$"
+    ],
+    "corect": 1,
+    "explicatie": "$48:2=24$, apoi punem virgula."
+  },
+  {
+    "id": "inmultirea-rationale-6-15",
+    "tip": "simplu",
+    "intrebare": "$3:0{,}5=$",
+    "variante": [
+      "$6$",
+      "$0{,}6$",
+      "$1{,}5$",
+      "$2{,}5$"
+    ],
+    "corect": 0,
+    "explicatie": "$0{,}5=\\dfrac12$, iar $3\\cdot2=6$."
+  },
+  {
+    "id": "inmultirea-rationale-6-16",
+    "tip": "simplu",
+    "intrebare": "$-0{,}4:(-0{,}1)=$",
+    "variante": [
+      "$-0{,}04$",
+      "$-4$",
+      "$0{,}4$",
+      "$4$"
+    ],
+    "corect": 3,
+    "explicatie": "$4:1=4$, semne la fel."
+  }
+]

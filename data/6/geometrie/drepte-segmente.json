@@ -1,0 +1,212 @@
+[
+  {
+    "id": "drepte-segmente-6-01",
+    "tip": "simplu",
+    "intrebare": "Prin două puncte distincte trec:",
+    "variante": [
+      "două drepte",
+      "nicio dreaptă",
+      "o infinitate de drepte",
+      "o singură dreaptă"
+    ],
+    "corect": 3,
+    "explicatie": "Două puncte determină o dreaptă."
+  },
+  {
+    "id": "drepte-segmente-6-02",
+    "tip": "simplu",
+    "intrebare": "Printr-un punct trec:",
+    "variante": [
+      "două drepte",
+      "nicio dreaptă",
+      "o singură dreaptă",
+      "o infinitate de drepte"
+    ],
+    "corect": 3,
+    "explicatie": "Putem roti dreapta în jurul punctului."
+  },
+  {
+    "id": "drepte-segmente-6-03",
+    "tip": "simplu",
+    "intrebare": "Partea de dreaptă dintre două puncte se numește:",
+    "variante": [
+      "semidreaptă",
+      "plan",
+      "unghi",
+      "segment"
+    ],
+    "corect": 3,
+    "explicatie": "Segmentul are două capete."
+  },
+  {
+    "id": "drepte-segmente-6-04",
+    "tip": "simplu",
+    "intrebare": "Partea de dreaptă cu un singur capăt se numește:",
+    "variante": [
+      "segment",
+      "coardă",
+      "semidreaptă",
+      "dreaptă"
+    ],
+    "corect": 2,
+    "explicatie": "Are început, dar nu are sfârșit."
+  },
+  {
+    "id": "drepte-segmente-6-05",
+    "tip": "simplu",
+    "intrebare": "Cum se notează segmentul cu capetele $A$ și $B$?",
+    "variante": [
+      "$(AB)$",
+      "$\\angle AB$",
+      "$[AB$",
+      "$[AB]$"
+    ],
+    "corect": 3,
+    "explicatie": "Parantezele pătrate arată că are ambele capete."
+  },
+  {
+    "id": "drepte-segmente-6-06",
+    "tip": "simplu",
+    "intrebare": "Dreptele din figură sunt:",
+    "variante": [
+      "paralele",
+      "concurente",
+      "perpendiculare"
+    ],
+    "corect": 0,
+    "imagine": "data/imagini/g6-drepte_paralele.svg",
+    "explicatie": "Nu se întâlnesc."
+  },
+  {
+    "id": "drepte-segmente-6-07",
+    "tip": "simplu",
+    "intrebare": "Dreptele din figură sunt:",
+    "variante": [
+      "paralele",
+      "perpendiculare",
+      "confundate"
+    ],
+    "corect": 1,
+    "imagine": "data/imagini/g6-drepte_perpendiculare.svg",
+    "explicatie": "Formează unghi drept."
+  },
+  {
+    "id": "drepte-segmente-6-08",
+    "tip": "simplu",
+    "intrebare": "Câte puncte comune au dreptele din figură?",
+    "variante": [
+      "niciunul",
+      "o infinitate",
+      "unul",
+      "două"
+    ],
+    "corect": 2,
+    "imagine": "data/imagini/g6-drepte_concurente.svg",
+    "explicatie": "Sunt drepte concurente."
+  },
+  {
+    "id": "drepte-segmente-6-09",
+    "tip": "simplu",
+    "intrebare": "Semnul pentru drepte perpendiculare este:",
+    "variante": [
+      "$\\equiv$",
+      "$\\angle$",
+      "$\\parallel$",
+      "$\\perp$"
+    ],
+    "corect": 3,
+    "explicatie": "$a\\perp b$."
+  },
+  {
+    "id": "drepte-segmente-6-10",
+    "tip": "simplu",
+    "intrebare": "Semnul pentru drepte paralele este:",
+    "variante": [
+      "$\\perp$",
+      "$\\parallel$",
+      "$\\in$",
+      "$\\equiv$"
+    ],
+    "corect": 1,
+    "explicatie": "$a\\parallel b$."
+  },
+  {
+    "id": "drepte-segmente-6-11",
+    "tip": "simplu",
+    "intrebare": "Cât este $AC$?",
+    "variante": [
+      "$15$",
+      "$5$",
+      "$2$",
+      "$8$"
+    ],
+    "corect": 3,
+    "imagine": "data/imagini/g6-seg_a_3_b_5_c.svg",
+    "explicatie": "$AB+BC=3+5$."
+  },
+  {
+    "id": "drepte-segmente-6-12",
+    "tip": "simplu",
+    "intrebare": "Punctul $M$ din figură este pentru $[AB]$:",
+    "variante": [
+      "centrul cercului",
+      "vârful",
+      "capătul",
+      "mijlocul"
+    ],
+    "corect": 3,
+    "imagine": "data/imagini/g6-seg_a_6_m_6_b.svg",
+    "explicatie": "$AM=MB$."
+  },
+  {
+    "id": "drepte-segmente-6-13",
+    "tip": "simplu",
+    "intrebare": "$M$ este mijlocul lui $[AB]$, iar $AB=14$ cm. Atunci $AM=$",
+    "variante": [
+      "$7$ cm",
+      "$14$ cm",
+      "$12$ cm",
+      "$28$ cm"
+    ],
+    "corect": 0,
+    "explicatie": "Jumătate din $14$."
+  },
+  {
+    "id": "drepte-segmente-6-14",
+    "tip": "simplu",
+    "intrebare": "$B$ se află între $A$ și $C$, $AC=10$, $AB=4$. Atunci $BC=$",
+    "variante": [
+      "$6$",
+      "$14$",
+      "$40$",
+      "$5$"
+    ],
+    "corect": 0,
+    "explicatie": "$10-4=6$."
+  },
+  {
+    "id": "drepte-segmente-6-15",
+    "tip": "simplu",
+    "intrebare": "Mediatoarea unui segment trece prin mijlocul lui și este:",
+    "variante": [
+      "egală cu el",
+      "perpendiculară pe el",
+      "paralelă cu el"
+    ],
+    "corect": 1,
+    "explicatie": "Mediatoarea face unghi drept cu segmentul."
+  },
+  {
+    "id": "drepte-segmente-6-16",
+    "tip": "simplu",
+    "intrebare": "$1{,}5$ dm $=$",
+    "variante": [
+      "$1{,}5$ cm",
+      "$0{,}15$ cm",
+      "$15$ cm",
+      "$150$ cm"
+    ],
+    "corect": 2,
+    "explicatie": "$1$ dm $=10$ cm."
+  }
+]

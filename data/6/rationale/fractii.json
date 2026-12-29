@@ -1,0 +1,200 @@
+[
+  {
+    "id": "fractii-6-01",
+    "tip": "simplu",
+    "intrebare": "Ce fracție din figură este colorată?",
+    "variante": [
+      "$\\dfrac34$",
+      "$\\dfrac37$",
+      "$\\dfrac14$",
+      "$\\dfrac43$"
+    ],
+    "corect": 0,
+    "imagine": "data/imagini/g6-bara_4_3.svg",
+    "explicatie": "$3$ părți din $4$."
+  },
+  {
+    "id": "fractii-6-02",
+    "tip": "simplu",
+    "intrebare": "Ce fracție din figură este colorată?",
+    "variante": [
+      "$\\dfrac16$",
+      "$\\dfrac56$",
+      "$\\dfrac65$",
+      "$\\dfrac5{11}$"
+    ],
+    "corect": 1,
+    "imagine": "data/imagini/g6-disc_6_5.svg",
+    "explicatie": "$5$ părți din $6$."
+  },
+  {
+    "id": "fractii-6-03",
+    "tip": "simplu",
+    "intrebare": "Ce fracție din figură este colorată?",
+    "variante": [
+      "$\\dfrac14$",
+      "$\\dfrac18$",
+      "$\\dfrac12$",
+      "$\\dfrac34$"
+    ],
+    "corect": 2,
+    "imagine": "data/imagini/g6-disc_8_4.svg",
+    "explicatie": "$\\dfrac48=\\dfrac12$."
+  },
+  {
+    "id": "fractii-6-04",
+    "tip": "simplu",
+    "intrebare": "$\\dfrac68$, simplificată cu $2$, este:",
+    "variante": [
+      "$\\dfrac38$",
+      "$\\dfrac44$",
+      "$\\dfrac34$",
+      "$\\dfrac{12}{16}$"
+    ],
+    "corect": 2,
+    "explicatie": "Împărțim la $2$ și sus, și jos."
+  },
+  {
+    "id": "fractii-6-05",
+    "tip": "simplu",
+    "intrebare": "$\\dfrac{10}{15}$, simplificată, este:",
+    "variante": [
+      "$\\dfrac13$",
+      "$\\dfrac25$",
+      "$\\dfrac23$",
+      "$\\dfrac35$"
+    ],
+    "corect": 2,
+    "explicatie": "Simplificăm cu $5$."
+  },
+  {
+    "id": "fractii-6-06",
+    "tip": "simplu",
+    "intrebare": "$\\dfrac23$, amplificată cu $4$, este:",
+    "variante": [
+      "$\\dfrac8{12}$",
+      "$\\dfrac83$",
+      "$\\dfrac67$",
+      "$\\dfrac2{12}$"
+    ],
+    "corect": 0,
+    "explicatie": "Înmulțim cu $4$ și sus, și jos."
+  },
+  {
+    "id": "fractii-6-07",
+    "tip": "simplu",
+    "intrebare": "Care fracție este ireductibilă?",
+    "variante": [
+      "$\\dfrac79$",
+      "$\\dfrac4{10}$",
+      "$\\dfrac69$",
+      "$\\dfrac5{15}$"
+    ],
+    "corect": 0,
+    "explicatie": "$7$ și $9$ nu au divizori comuni, în afară de $1$."
+  },
+  {
+    "id": "fractii-6-08",
+    "tip": "simplu",
+    "intrebare": "Care fracție este egală cu $\\dfrac12$?",
+    "variante": [
+      "$\\dfrac46$",
+      "$\\dfrac5{10}$",
+      "$\\dfrac23$",
+      "$\\dfrac25$"
+    ],
+    "corect": 1,
+    "explicatie": "$5\\cdot2=10$."
+  },
+  {
+    "id": "fractii-6-09",
+    "tip": "simplu",
+    "intrebare": "Care fracție este supraunitară?",
+    "variante": [
+      "$\\dfrac47$",
+      "$\\dfrac74$",
+      "$\\dfrac14$",
+      "$\\dfrac44$"
+    ],
+    "corect": 1,
+    "explicatie": "Numărătorul este mai mare decât numitorul."
+  },
+  {
+    "id": "fractii-6-10",
+    "tip": "simplu",
+    "intrebare": "$\\dfrac77=$",
+    "variante": [
+      "$7$",
+      "$1$",
+      "$0$",
+      "$49$"
+    ],
+    "corect": 1,
+    "explicatie": "Numărătorul este egal cu numitorul."
+  },
+  {
+    "id": "fractii-6-11",
+    "tip": "simplu",
+    "intrebare": "$\\dfrac{11}4$, cu întregii scoși, este:",
+    "variante": [
+      "$3\\dfrac24$",
+      "$2\\dfrac14$",
+      "$1\\dfrac34$",
+      "$2\\dfrac34$"
+    ],
+    "corect": 3,
+    "explicatie": "$11=4\\cdot2+3$."
+  },
+  {
+    "id": "fractii-6-12",
+    "tip": "simplu",
+    "intrebare": "$3\\dfrac12$, scris ca fracție, este:",
+    "variante": [
+      "$\\dfrac72$",
+      "$\\dfrac{31}2$",
+      "$\\dfrac32$",
+      "$\\dfrac52$"
+    ],
+    "corect": 0,
+    "explicatie": "$3\\cdot2+1=7$."
+  },
+  {
+    "id": "fractii-6-13",
+    "tip": "simplu",
+    "intrebare": "Inversul lui $\\dfrac25$ este:",
+    "variante": [
+      "$-\\dfrac25$",
+      "$\\dfrac52$",
+      "$\\dfrac25$",
+      "$-\\dfrac52$"
+    ],
+    "corect": 1,
+    "explicatie": "Răsturnăm fracția."
+  },
+  {
+    "id": "fractii-6-14",
+    "tip": "simplu",
+    "intrebare": "Inversul lui $4$ este:",
+    "variante": [
+      "$\\dfrac14$",
+      "$-\\dfrac14$",
+      "$4$",
+      "$-4$"
+    ],
+    "corect": 0,
+    "explicatie": "$4=\\dfrac41$, iar răsturnat este $\\dfrac14$."
+  },
+  {
+    "id": "fractii-6-15",
+    "tip": "simplu",
+    "intrebare": "Mulțimea numerelor raționale se notează cu:",
+    "variante": [
+      "$\\mathbb{Z}$",
+      "$\\mathbb{R}$",
+      "$\\mathbb{N}$",
+      "$\\mathbb{Q}$"
+    ],
+    "corect": 3,
+    "explicatie": "Ele se scriu ca fracții $\\dfrac mn$, cu $n\\neq0$."
+  }
+]

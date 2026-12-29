@@ -1,0 +1,184 @@
+[
+  {
+    "id": "fractie-din-numar-6-01",
+    "tip": "simplu",
+    "intrebare": "Cum aflăm $\\dfrac34$ din $20$?",
+    "variante": [
+      "$20:4\\cdot3$",
+      "$20+\\dfrac34$",
+      "$20:\\dfrac34$",
+      "$20:3\\cdot4$"
+    ],
+    "corect": 0,
+    "explicatie": "Împărțim la numitor și înmulțim cu numărătorul."
+  },
+  {
+    "id": "fractie-din-numar-6-02",
+    "tip": "simplu",
+    "intrebare": "Cât este $\\dfrac12$ din $30$?",
+    "variante": [
+      "$60$",
+      "$20$",
+      "$15$",
+      "$10$"
+    ],
+    "corect": 2,
+    "explicatie": "$30:2=15$."
+  },
+  {
+    "id": "fractie-din-numar-6-03",
+    "tip": "simplu",
+    "intrebare": "Cât este $\\dfrac34$ din $20$?",
+    "variante": [
+      "$15$",
+      "$12$",
+      "$16$",
+      "$5$"
+    ],
+    "corect": 0,
+    "explicatie": "$20:4=5$, apoi $5\\cdot3$."
+  },
+  {
+    "id": "fractie-din-numar-6-04",
+    "tip": "simplu",
+    "intrebare": "Cât este $\\dfrac23$ din $18$?",
+    "variante": [
+      "$27$",
+      "$9$",
+      "$12$",
+      "$6$"
+    ],
+    "corect": 2,
+    "explicatie": "$18:3=6$, apoi $6\\cdot2$."
+  },
+  {
+    "id": "fractie-din-numar-6-05",
+    "tip": "simplu",
+    "intrebare": "Cât este $\\dfrac25$ din $50$?",
+    "variante": [
+      "$25$",
+      "$20$",
+      "$125$",
+      "$10$"
+    ],
+    "corect": 1,
+    "explicatie": "$50:5=10$, apoi $10\\cdot2$."
+  },
+  {
+    "id": "fractie-din-numar-6-06",
+    "tip": "simplu",
+    "intrebare": "Cât este $\\dfrac56$ din $60$ de minute?",
+    "variante": [
+      "$50$ min",
+      "$10$ min",
+      "$30$ min",
+      "$72$ min"
+    ],
+    "corect": 0,
+    "explicatie": "$60:6=10$, apoi $10\\cdot5$."
+  },
+  {
+    "id": "fractie-din-numar-6-07",
+    "tip": "simplu",
+    "intrebare": "$\\dfrac12$ dintr-un număr este $8$. Numărul este:",
+    "variante": [
+      "$10$",
+      "$16$",
+      "$4$",
+      "$8{,}5$"
+    ],
+    "corect": 1,
+    "explicatie": "$8\\cdot2=16$."
+  },
+  {
+    "id": "fractie-din-numar-6-08",
+    "tip": "simplu",
+    "intrebare": "$\\dfrac13$ dintr-un număr este $7$. Numărul este:",
+    "variante": [
+      "$14$",
+      "$10$",
+      "$4$",
+      "$21$"
+    ],
+    "corect": 3,
+    "explicatie": "$7\\cdot3=21$."
+  },
+  {
+    "id": "fractie-din-numar-6-09",
+    "tip": "simplu",
+    "intrebare": "$\\dfrac23$ dintr-un număr este $10$. Numărul este:",
+    "variante": [
+      "$5$",
+      "$30$",
+      "$15$",
+      "$20$"
+    ],
+    "corect": 2,
+    "explicatie": "$10:2=5$, apoi $5\\cdot3$."
+  },
+  {
+    "id": "fractie-din-numar-6-10",
+    "tip": "simplu",
+    "intrebare": "$\\dfrac34$ dintr-un număr este $12$. Numărul este:",
+    "variante": [
+      "$36$",
+      "$9$",
+      "$16$",
+      "$48$"
+    ],
+    "corect": 2,
+    "explicatie": "$12:3=4$, apoi $4\\cdot4$."
+  },
+  {
+    "id": "fractie-din-numar-6-11",
+    "tip": "simplu",
+    "intrebare": "$\\dfrac37$ dintr-un teren este $75\\text{ m}^2$. Tot terenul are:",
+    "variante": [
+      "$175\\text{ m}^2$",
+      "$225\\text{ m}^2$",
+      "$105\\text{ m}^2$",
+      "$525\\text{ m}^2$"
+    ],
+    "corect": 0,
+    "explicatie": "$75:3=25$, apoi $25\\cdot7$."
+  },
+  {
+    "id": "fractie-din-numar-6-12",
+    "tip": "simplu",
+    "intrebare": "Dacă știm fracția și căutăm întregul:",
+    "variante": [
+      "adunăm fracția",
+      "împărțim la fracție",
+      "scădem fracția",
+      "înmulțim cu fracția"
+    ],
+    "corect": 1,
+    "explicatie": "De exemplu $10:\\dfrac23=15$."
+  },
+  {
+    "id": "fractie-din-numar-6-13",
+    "tip": "simplu",
+    "intrebare": "Am citit $\\dfrac25$ din carte. Ce parte a rămas?",
+    "variante": [
+      "$\\dfrac15$",
+      "$\\dfrac52$",
+      "$\\dfrac25$",
+      "$\\dfrac35$"
+    ],
+    "corect": 3,
+    "explicatie": "$1-\\dfrac25$."
+  },
+  {
+    "id": "fractie-din-numar-6-14",
+    "tip": "simplu",
+    "intrebare": "Într-o clasă sunt $24$ de elevi, $\\dfrac38$ sunt băieți. Câți băieți sunt?",
+    "variante": [
+      "$15$",
+      "$8$",
+      "$9$",
+      "$3$"
+    ],
+    "corect": 2,
+    "explicatie": "$24:8=3$, apoi $3\\cdot3$."
+  }
+]

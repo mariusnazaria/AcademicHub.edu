@@ -1,0 +1,197 @@
+[
+  {
+    "id": "ecuatii-intregi-6-01",
+    "tip": "simplu",
+    "intrebare": "Rezolvă: $x+9=4$.",
+    "variante": [
+      "$x=-13$",
+      "$x=-5$",
+      "$x=13$",
+      "$x=5$"
+    ],
+    "corect": 1,
+    "explicatie": "$x=4-9$."
+  },
+  {
+    "id": "ecuatii-intregi-6-02",
+    "tip": "simplu",
+    "intrebare": "Rezolvă: $x-3=-7$.",
+    "variante": [
+      "$x=-10$",
+      "$x=10$",
+      "$x=-4$",
+      "$x=4$"
+    ],
+    "corect": 2,
+    "explicatie": "$x=-7+3$."
+  },
+  {
+    "id": "ecuatii-intregi-6-03",
+    "tip": "simplu",
+    "intrebare": "Rezolvă: $2x=-14$.",
+    "variante": [
+      "$x=-12$",
+      "$x=7$",
+      "$x=-16$",
+      "$x=-7$"
+    ],
+    "corect": 3,
+    "explicatie": "$x=-14:2$."
+  },
+  {
+    "id": "ecuatii-intregi-6-04",
+    "tip": "simplu",
+    "intrebare": "Rezolvă: $-5x=30$.",
+    "variante": [
+      "$x=6$",
+      "$x=25$",
+      "$x=35$",
+      "$x=-6$"
+    ],
+    "corect": 3,
+    "explicatie": "$x=30:(-5)$."
+  },
+  {
+    "id": "ecuatii-intregi-6-05",
+    "tip": "simplu",
+    "intrebare": "Rezolvă: $-3x=-12$.",
+    "variante": [
+      "$x=-4$",
+      "$x=-9$",
+      "$x=36$",
+      "$x=4$"
+    ],
+    "corect": 3,
+    "explicatie": "$x=-12:(-3)$."
+  },
+  {
+    "id": "ecuatii-intregi-6-06",
+    "tip": "simplu",
+    "intrebare": "Rezolvă: $4x+12=0$.",
+    "variante": [
+      "$x=0$",
+      "$x=3$",
+      "$x=-8$",
+      "$x=-3$"
+    ],
+    "corect": 3,
+    "explicatie": "$4x=-12$."
+  },
+  {
+    "id": "ecuatii-intregi-6-07",
+    "tip": "simplu",
+    "intrebare": "Rezolvă: $2x+5=1$.",
+    "variante": [
+      "$x=2$",
+      "$x=-2$",
+      "$x=-3$",
+      "$x=3$"
+    ],
+    "corect": 1,
+    "explicatie": "$2x=-4$."
+  },
+  {
+    "id": "ecuatii-intregi-6-08",
+    "tip": "simplu",
+    "intrebare": "Rezolvă: $3x-1=-10$.",
+    "variante": [
+      "$x=3$",
+      "$x=-4$",
+      "$x=-3$",
+      "$x=-9$"
+    ],
+    "corect": 2,
+    "explicatie": "$3x=-9$."
+  },
+  {
+    "id": "ecuatii-intregi-6-09",
+    "tip": "simplu",
+    "intrebare": "Rezolvă: $x:4=-2$.",
+    "variante": [
+      "$x=-6$",
+      "$x=-8$",
+      "$x=2$",
+      "$x=8$"
+    ],
+    "corect": 1,
+    "explicatie": "$x=-2\\cdot4$."
+  },
+  {
+    "id": "ecuatii-intregi-6-10",
+    "tip": "simplu",
+    "intrebare": "Rezolvă: $7-x=10$.",
+    "variante": [
+      "$x=3$",
+      "$x=-17$",
+      "$x=-3$",
+      "$x=17$"
+    ],
+    "corect": 2,
+    "explicatie": "$x=7-10$."
+  },
+  {
+    "id": "ecuatii-intregi-6-11",
+    "tip": "simplu",
+    "intrebare": "Rezolvă: $-x=8$.",
+    "variante": [
+      "$x=0$",
+      "$x=-1$",
+      "$x=8$",
+      "$x=-8$"
+    ],
+    "corect": 3,
+    "explicatie": "Schimbăm semnul în ambele părți."
+  },
+  {
+    "id": "ecuatii-intregi-6-12",
+    "tip": "simplu",
+    "intrebare": "Rezolvă: $5x=2x-6$.",
+    "variante": [
+      "$x=2$",
+      "$x=-2$",
+      "$x=-6$",
+      "$x=-1$"
+    ],
+    "corect": 1,
+    "explicatie": "$3x=-6$."
+  },
+  {
+    "id": "ecuatii-intregi-6-13",
+    "tip": "simplu",
+    "intrebare": "Ce soluții are ecuația $|x|=5$?",
+    "variante": [
+      "$5$ și $-5$",
+      "nu are soluții",
+      "doar $-5$",
+      "doar $5$"
+    ],
+    "corect": 0,
+    "explicatie": "Două numere sunt la distanța $5$ de $0$."
+  },
+  {
+    "id": "ecuatii-intregi-6-14",
+    "tip": "simplu",
+    "intrebare": "Ce soluții are ecuația $|x|=-2$?",
+    "variante": [
+      "doar $-2$",
+      "$2$ și $-2$",
+      "nu are soluții",
+      "doar $2$"
+    ],
+    "corect": 2,
+    "explicatie": "Modulul nu poate fi negativ."
+  },
+  {
+    "id": "ecuatii-intregi-6-15",
+    "tip": "simplu",
+    "intrebare": "Când trecem un termen în cealaltă parte a egalității:",
+    "variante": [
+      "îl răsturnăm",
+      "îl înmulțim cu $2$",
+      "îi schimbăm semnul",
+      "îl lăsăm la fel"
+    ],
+    "corect": 2,
+    "explicatie": "$x+9=4$ devine $x=4-9$."
+  }
+]

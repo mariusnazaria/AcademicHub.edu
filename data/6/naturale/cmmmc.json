@@ -1,0 +1,197 @@
+[
+  {
+    "id": "cmmmc-6-01",
+    "tip": "simplu",
+    "intrebare": "$[4,\\ 6]$ înseamnă:",
+    "variante": [
+      "cel mai mare divizor comun",
+      "suma numerelor",
+      "diferența numerelor",
+      "cel mai mic multiplu comun"
+    ],
+    "corect": 3,
+    "explicatie": "Parantezele pătrate arată c.m.m.m.c."
+  },
+  {
+    "id": "cmmmc-6-02",
+    "tip": "simplu",
+    "intrebare": "$[4,\\ 6]=$",
+    "variante": [
+      "$2$",
+      "$24$",
+      "$12$",
+      "$10$"
+    ],
+    "corect": 2,
+    "explicatie": "$12$ este primul număr care se împarte și la $4$, și la $6$."
+  },
+  {
+    "id": "cmmmc-6-03",
+    "tip": "simplu",
+    "intrebare": "$[2,\\ 3]=$",
+    "variante": [
+      "$5$",
+      "$12$",
+      "$1$",
+      "$6$"
+    ],
+    "corect": 3,
+    "explicatie": "$6$ se împarte și la $2$, și la $3$."
+  },
+  {
+    "id": "cmmmc-6-04",
+    "tip": "simplu",
+    "intrebare": "$[6,\\ 8]=$",
+    "variante": [
+      "$2$",
+      "$48$",
+      "$14$",
+      "$24$"
+    ],
+    "corect": 3,
+    "explicatie": "$24=6\\cdot4=8\\cdot3$."
+  },
+  {
+    "id": "cmmmc-6-05",
+    "tip": "simplu",
+    "intrebare": "$[5,\\ 10]=$",
+    "variante": [
+      "$50$",
+      "$5$",
+      "$15$",
+      "$10$"
+    ],
+    "corect": 3,
+    "explicatie": "$10$ este multiplu al lui $5$."
+  },
+  {
+    "id": "cmmmc-6-06",
+    "tip": "simplu",
+    "intrebare": "$[9,\\ 6]=$",
+    "variante": [
+      "$54$",
+      "$36$",
+      "$3$",
+      "$18$"
+    ],
+    "corect": 3,
+    "explicatie": "$18=9\\cdot2=6\\cdot3$."
+  },
+  {
+    "id": "cmmmc-6-07",
+    "tip": "simplu",
+    "intrebare": "$[4,\\ 5]=$",
+    "variante": [
+      "$20$",
+      "$1$",
+      "$9$",
+      "$40$"
+    ],
+    "corect": 0,
+    "explicatie": "Numerele sunt prime între ele, deci le înmulțim."
+  },
+  {
+    "id": "cmmmc-6-08",
+    "tip": "simplu",
+    "intrebare": "$[10,\\ 15]=$",
+    "variante": [
+      "$60$",
+      "$30$",
+      "$150$",
+      "$5$"
+    ],
+    "corect": 1,
+    "explicatie": "$30=10\\cdot3=15\\cdot2$."
+  },
+  {
+    "id": "cmmmc-6-09",
+    "tip": "simplu",
+    "intrebare": "$[3,\\ 12]=$",
+    "variante": [
+      "$24$",
+      "$12$",
+      "$3$",
+      "$36$"
+    ],
+    "corect": 1,
+    "explicatie": "$12$ este multiplu al lui $3$."
+  },
+  {
+    "id": "cmmmc-6-10",
+    "tip": "simplu",
+    "intrebare": "La c.m.m.m.c. luăm factorii primi:",
+    "variante": [
+      "comuni, la puterea cea mai mică",
+      "toți, la puterea cea mai mare",
+      "toți, la puterea cea mai mică",
+      "comuni, la puterea cea mai mare"
+    ],
+    "corect": 1,
+    "explicatie": "De exemplu din $2^3\\cdot3$ și $2^2\\cdot5$ luăm $2^3\\cdot3\\cdot5$."
+  },
+  {
+    "id": "cmmmc-6-11",
+    "tip": "simplu",
+    "intrebare": "$a=2^2\\cdot3$ și $b=2\\cdot5$. Atunci $[a,\\ b]=$",
+    "variante": [
+      "$2^2\\cdot3\\cdot5$",
+      "$2$",
+      "$2^3\\cdot3\\cdot5$",
+      "$2\\cdot3\\cdot5$"
+    ],
+    "corect": 0,
+    "explicatie": "Toți factorii, la puterea cea mai mare."
+  },
+  {
+    "id": "cmmmc-6-12",
+    "tip": "simplu",
+    "intrebare": "$(a,\\ b)\\cdot[a,\\ b]=$",
+    "variante": [
+      "$a+b$",
+      "$a:b$",
+      "$1$",
+      "$a\\cdot b$"
+    ],
+    "corect": 3,
+    "explicatie": "De exemplu $(4,6)\\cdot[4,6]=2\\cdot12=24=4\\cdot6$."
+  },
+  {
+    "id": "cmmmc-6-13",
+    "tip": "simplu",
+    "intrebare": "Care este numitorul comun pentru $\\dfrac16$ și $\\dfrac14$?",
+    "variante": [
+      "$6$",
+      "$12$",
+      "$10$",
+      "$2$"
+    ],
+    "corect": 1,
+    "explicatie": "$[6,\\ 4]=12$."
+  },
+  {
+    "id": "cmmmc-6-14",
+    "tip": "simplu",
+    "intrebare": "Care este numitorul comun pentru $\\dfrac13$ și $\\dfrac59$?",
+    "variante": [
+      "$3$",
+      "$6$",
+      "$9$",
+      "$12$"
+    ],
+    "corect": 2,
+    "explicatie": "$[3,\\ 9]=9$."
+  },
+  {
+    "id": "cmmmc-6-15",
+    "tip": "simplu",
+    "intrebare": "Un autobuz vine la fiecare $4$ minute, altul la fiecare $6$. Au venit acum împreună. Peste câte minute vin iar împreună?",
+    "variante": [
+      "$2$",
+      "$12$",
+      "$24$",
+      "$10$"
+    ],
+    "corect": 1,
+    "explicatie": "$[4,\\ 6]=12$."
+  }
+]

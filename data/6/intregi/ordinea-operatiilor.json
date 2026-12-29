@@ -1,0 +1,197 @@
+[
+  {
+    "id": "ordinea-operatiilor-6-01",
+    "tip": "simplu",
+    "intrebare": "Ce facem mai întâi în $2+3\\cdot4^2$?",
+    "variante": [
+      "$3\\cdot4$",
+      "$2\\cdot3$",
+      "$2+3$",
+      "$4^2$"
+    ],
+    "corect": 3,
+    "explicatie": "Întâi puterile, apoi înmulțirea, apoi adunarea."
+  },
+  {
+    "id": "ordinea-operatiilor-6-02",
+    "tip": "simplu",
+    "intrebare": "Ce facem mai întâi în $10-(2+3)\\cdot5$?",
+    "variante": [
+      "$2+3$",
+      "$3\\cdot5$",
+      "$10-5$",
+      "$10-2$"
+    ],
+    "corect": 0,
+    "explicatie": "Întâi paranteza."
+  },
+  {
+    "id": "ordinea-operatiilor-6-03",
+    "tip": "simplu",
+    "intrebare": "$2+3\\cdot4=$",
+    "variante": [
+      "$24$",
+      "$14$",
+      "$20$",
+      "$9$"
+    ],
+    "corect": 1,
+    "explicatie": "Întâi $3\\cdot4=12$."
+  },
+  {
+    "id": "ordinea-operatiilor-6-04",
+    "tip": "simplu",
+    "intrebare": "$-5+2\\cdot3=$",
+    "variante": [
+      "$1$",
+      "$11$",
+      "$-9$",
+      "$-1$"
+    ],
+    "corect": 0,
+    "explicatie": "$-5+6=1$."
+  },
+  {
+    "id": "ordinea-operatiilor-6-05",
+    "tip": "simplu",
+    "intrebare": "$10-2\\cdot(-3)=$",
+    "variante": [
+      "$16$",
+      "$-24$",
+      "$-16$",
+      "$4$"
+    ],
+    "corect": 0,
+    "explicatie": "$10+6=16$."
+  },
+  {
+    "id": "ordinea-operatiilor-6-06",
+    "tip": "simplu",
+    "intrebare": "$2\\cdot3^2=$",
+    "variante": [
+      "$36$",
+      "$12$",
+      "$81$",
+      "$18$"
+    ],
+    "corect": 3,
+    "explicatie": "Întâi puterea: $2\\cdot9$."
+  },
+  {
+    "id": "ordinea-operatiilor-6-07",
+    "tip": "simplu",
+    "intrebare": "$(2\\cdot3)^2=$",
+    "variante": [
+      "$18$",
+      "$12$",
+      "$25$",
+      "$36$"
+    ],
+    "corect": 3,
+    "explicatie": "Întâi paranteza: $6^2$."
+  },
+  {
+    "id": "ordinea-operatiilor-6-08",
+    "tip": "simplu",
+    "intrebare": "$(-2)^3+10=$",
+    "variante": [
+      "$18$",
+      "$2$",
+      "$4$",
+      "$-18$"
+    ],
+    "corect": 1,
+    "explicatie": "$-8+10=2$."
+  },
+  {
+    "id": "ordinea-operatiilor-6-09",
+    "tip": "simplu",
+    "intrebare": "$-12:4+5=$",
+    "variante": [
+      "$2$",
+      "$8$",
+      "$-8$",
+      "$-2$"
+    ],
+    "corect": 0,
+    "explicatie": "$-3+5=2$."
+  },
+  {
+    "id": "ordinea-operatiilor-6-10",
+    "tip": "simplu",
+    "intrebare": "$(4-9)\\cdot2=$",
+    "variante": [
+      "$10$",
+      "$-14$",
+      "$-10$",
+      "$26$"
+    ],
+    "corect": 2,
+    "explicatie": "$-5\\cdot2=-10$."
+  },
+  {
+    "id": "ordinea-operatiilor-6-11",
+    "tip": "simplu",
+    "intrebare": "$20:(2-7)=$",
+    "variante": [
+      "$4$",
+      "$-15$",
+      "$-4$",
+      "$3$"
+    ],
+    "corect": 2,
+    "explicatie": "$20:(-5)=-4$."
+  },
+  {
+    "id": "ordinea-operatiilor-6-12",
+    "tip": "simplu",
+    "intrebare": "$5^2-6\\cdot4=$",
+    "variante": [
+      "$49$",
+      "$-14$",
+      "$1$",
+      "$76$"
+    ],
+    "corect": 2,
+    "explicatie": "$25-24=1$."
+  },
+  {
+    "id": "ordinea-operatiilor-6-13",
+    "tip": "simplu",
+    "intrebare": "$8-(3-5)=$",
+    "variante": [
+      "$16$",
+      "$10$",
+      "$6$",
+      "$0$"
+    ],
+    "corect": 1,
+    "explicatie": "$8-(-2)=10$."
+  },
+  {
+    "id": "ordinea-operatiilor-6-14",
+    "tip": "simplu",
+    "intrebare": "$-2\\cdot(-3)-10=$",
+    "variante": [
+      "$-4$",
+      "$4$",
+      "$-16$",
+      "$16$"
+    ],
+    "corect": 0,
+    "explicatie": "$6-10=-4$."
+  },
+  {
+    "id": "ordinea-operatiilor-6-15",
+    "tip": "simplu",
+    "intrebare": "$|3-8|+2=$",
+    "variante": [
+      "$7$",
+      "$3$",
+      "$-7$",
+      "$-3$"
+    ],
+    "corect": 0,
+    "explicatie": "$|-5|+2=5+2$."
+  }
+]

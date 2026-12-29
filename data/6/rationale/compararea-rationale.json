@@ -1,0 +1,211 @@
+[
+  {
+    "id": "compararea-rationale-6-01",
+    "tip": "simplu",
+    "intrebare": "Care fracție este mai mare?",
+    "variante": [
+      "$\\dfrac17$",
+      "$\\dfrac27$",
+      "$\\dfrac57$",
+      "$\\dfrac37$"
+    ],
+    "corect": 2,
+    "explicatie": "La numitori egali comparăm numărătorii."
+  },
+  {
+    "id": "compararea-rationale-6-02",
+    "tip": "simplu",
+    "intrebare": "Care fracție este mai mare?",
+    "variante": [
+      "$\\dfrac14$",
+      "$\\dfrac15$",
+      "$\\dfrac13$",
+      "$\\dfrac18$"
+    ],
+    "corect": 2,
+    "explicatie": "La numărători egali, mai mare este cea cu numitorul mai mic."
+  },
+  {
+    "id": "compararea-rationale-6-03",
+    "tip": "simplu",
+    "intrebare": "Care număr este mai mare?",
+    "variante": [
+      "$0{,}65$",
+      "$0{,}699$",
+      "$0{,}07$",
+      "$0{,}7$"
+    ],
+    "corect": 3,
+    "explicatie": "Comparăm zecimile, apoi sutimile."
+  },
+  {
+    "id": "compararea-rationale-6-04",
+    "tip": "simplu",
+    "intrebare": "Care relație este adevărată?",
+    "variante": [
+      "$\\dfrac12<\\dfrac34$",
+      "$\\dfrac34<\\dfrac14$",
+      "$\\dfrac12>\\dfrac34$",
+      "$\\dfrac12=\\dfrac34$"
+    ],
+    "corect": 0,
+    "explicatie": "$\\dfrac12=\\dfrac24$."
+  },
+  {
+    "id": "compararea-rationale-6-05",
+    "tip": "simplu",
+    "intrebare": "Care relație este adevărată?",
+    "variante": [
+      "$0{,}2<-0{,}5$",
+      "$-0{,}5<-0{,}2$",
+      "$-0{,}5>-0{,}2$",
+      "$-0{,}2<-0{,}5$"
+    ],
+    "corect": 1,
+    "explicatie": "Dintre numerele negative, mai mic este cel cu modulul mai mare."
+  },
+  {
+    "id": "compararea-rationale-6-06",
+    "tip": "simplu",
+    "intrebare": "Care relație este adevărată?",
+    "variante": [
+      "$-\\dfrac12<\\dfrac13$",
+      "$-\\dfrac12>\\dfrac13$",
+      "$\\dfrac13<0$",
+      "$-\\dfrac12>0$"
+    ],
+    "corect": 0,
+    "explicatie": "Orice număr negativ este mai mic decât unul pozitiv."
+  },
+  {
+    "id": "compararea-rationale-6-07",
+    "tip": "simplu",
+    "intrebare": "$0{,}40$ și $0{,}4$ sunt:",
+    "variante": [
+      "egale",
+      "inverse",
+      "opuse"
+    ],
+    "corect": 0,
+    "explicatie": "Zerourile de la sfârșit, după virgulă, nu schimbă numărul."
+  },
+  {
+    "id": "compararea-rationale-6-08",
+    "tip": "simplu",
+    "intrebare": "$|-2{,}5|=$",
+    "variante": [
+      "$-2{,}5$",
+      "$2{,}5$",
+      "$0$",
+      "$5{,}2$"
+    ],
+    "corect": 1,
+    "explicatie": "Modulul este distanța până la $0$."
+  },
+  {
+    "id": "compararea-rationale-6-09",
+    "tip": "simplu",
+    "intrebare": "Opusul lui $-\\dfrac34$ este:",
+    "variante": [
+      "$-\\dfrac43$",
+      "$-\\dfrac34$",
+      "$\\dfrac43$",
+      "$\\dfrac34$"
+    ],
+    "corect": 3,
+    "explicatie": "Schimbăm doar semnul."
+  },
+  {
+    "id": "compararea-rationale-6-10",
+    "tip": "simplu",
+    "intrebare": "$5{,}27$, rotunjit la zecimi, este:",
+    "variante": [
+      "$5{,}3$",
+      "$5{,}2$",
+      "$5$",
+      "$5{,}4$"
+    ],
+    "corect": 0,
+    "explicatie": "A doua zecimală este $7\\geq5$, deci adăugăm."
+  },
+  {
+    "id": "compararea-rationale-6-11",
+    "tip": "simplu",
+    "intrebare": "$4{,}32$, rotunjit la zecimi, este:",
+    "variante": [
+      "$4{,}2$",
+      "$4{,}4$",
+      "$4$",
+      "$4{,}3$"
+    ],
+    "corect": 3,
+    "explicatie": "A doua zecimală este $2<5$, deci zecimile rămân."
+  },
+  {
+    "id": "compararea-rationale-6-12",
+    "tip": "simplu",
+    "intrebare": "$7{,}8$, rotunjit la unități, este:",
+    "variante": [
+      "$7$",
+      "$8$",
+      "$10$",
+      "$7{,}5$"
+    ],
+    "corect": 1,
+    "explicatie": "$8\\geq5$, deci adăugăm $1$."
+  },
+  {
+    "id": "compararea-rationale-6-13",
+    "tip": "simplu",
+    "intrebare": "$3{,}146$, rotunjit la sutimi, este:",
+    "variante": [
+      "$3{,}14$",
+      "$3{,}2$",
+      "$3{,}1$",
+      "$3{,}15$"
+    ],
+    "corect": 3,
+    "explicatie": "A treia zecimală este $6\\geq5$."
+  },
+  {
+    "id": "compararea-rationale-6-14",
+    "tip": "simplu",
+    "intrebare": "Ce număr se află între $\\dfrac12$ și $1$?",
+    "variante": [
+      "$0{,}4$",
+      "$1{,}2$",
+      "$0{,}15$",
+      "$0{,}8$"
+    ],
+    "corect": 3,
+    "explicatie": "$0{,}5<0{,}8<1$."
+  },
+  {
+    "id": "compararea-rationale-6-15",
+    "tip": "simplu",
+    "intrebare": "Ce număr corespunde punctului $A$?",
+    "variante": [
+      "$2$",
+      "$2{,}5$",
+      "$3$",
+      "$-2{,}5$"
+    ],
+    "corect": 1,
+    "imagine": "data/imagini/g6-axa_a_2p5.svg",
+    "explicatie": "$A$ este la mijloc, între $2$ și $3$."
+  },
+  {
+    "id": "compararea-rationale-6-16",
+    "tip": "simplu",
+    "intrebare": "Ce număr corespunde punctului $B$?",
+    "variante": [
+      "$-1$",
+      "$-2{,}5$",
+      "$1{,}5$",
+      "$-1{,}5$"
+    ],
+    "corect": 3,
+    "imagine": "data/imagini/g6-axa_b_m1p5.svg",
+    "explicatie": "$B$ este la mijloc, între $-2$ și $-1$."
+  }
+]

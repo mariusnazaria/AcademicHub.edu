@@ -1,0 +1,210 @@
+[
+  {
+    "id": "operatii-6-01",
+    "tip": "simplu",
+    "intrebare": "$25\\cdot4=$",
+    "variante": [
+      "$125$",
+      "$90$",
+      "$80$",
+      "$100$"
+    ],
+    "corect": 3,
+    "explicatie": "$4$ sferturi de sută fac $100$."
+  },
+  {
+    "id": "operatii-6-02",
+    "tip": "simplu",
+    "intrebare": "$125\\cdot8=$",
+    "variante": [
+      "$900$",
+      "$800$",
+      "$1025$",
+      "$1000$"
+    ],
+    "corect": 3,
+    "explicatie": "$125\\cdot8=1000$ se ține minte, ca și $25\\cdot4=100$."
+  },
+  {
+    "id": "operatii-6-03",
+    "tip": "simplu",
+    "intrebare": "$37+48+63=$",
+    "variante": [
+      "$148$",
+      "$138$",
+      "$158$",
+      "$147$"
+    ],
+    "corect": 0,
+    "explicatie": "Grupăm: $37+63=100$, apoi $100+48$."
+  },
+  {
+    "id": "operatii-6-04",
+    "tip": "simplu",
+    "intrebare": "$17\\cdot10-7\\cdot10=$",
+    "variante": [
+      "$1000$",
+      "$163$",
+      "$100$",
+      "$240$"
+    ],
+    "corect": 2,
+    "explicatie": "Scoatem factorul comun: $10\\cdot(17-7)$."
+  },
+  {
+    "id": "operatii-6-05",
+    "tip": "simplu",
+    "intrebare": "$2\\cdot39\\cdot5=$",
+    "variante": [
+      "$780$",
+      "$195$",
+      "$390$",
+      "$395$"
+    ],
+    "corect": 2,
+    "explicatie": "Întâi $2\\cdot5=10$, apoi $39\\cdot10$."
+  },
+  {
+    "id": "operatii-6-06",
+    "tip": "simplu",
+    "intrebare": "$3+4\\cdot5=$",
+    "variante": [
+      "$17$",
+      "$35$",
+      "$60$",
+      "$23$"
+    ],
+    "corect": 3,
+    "explicatie": "Întâi înmulțirea: $4\\cdot5=20$."
+  },
+  {
+    "id": "operatii-6-07",
+    "tip": "simplu",
+    "intrebare": "$(3+4)\\cdot5=$",
+    "variante": [
+      "$60$",
+      "$12$",
+      "$23$",
+      "$35$"
+    ],
+    "corect": 3,
+    "explicatie": "Întâi paranteza: $3+4=7$."
+  },
+  {
+    "id": "operatii-6-08",
+    "tip": "simplu",
+    "intrebare": "$20-12:4=$",
+    "variante": [
+      "$5$",
+      "$8$",
+      "$2$",
+      "$17$"
+    ],
+    "corect": 3,
+    "explicatie": "Întâi împărțirea: $12:4=3$."
+  },
+  {
+    "id": "operatii-6-09",
+    "tip": "simplu",
+    "intrebare": "$36:6\\cdot2=$",
+    "variante": [
+      "$18$",
+      "$12$",
+      "$3$",
+      "$6$"
+    ],
+    "corect": 1,
+    "explicatie": "Înmulțirea și împărțirea se fac de la stânga la dreapta."
+  },
+  {
+    "id": "operatii-6-10",
+    "tip": "simplu",
+    "intrebare": "$48\\cdot0=$",
+    "variante": [
+      "$0$",
+      "$480$",
+      "$1$",
+      "$48$"
+    ],
+    "corect": 0,
+    "explicatie": "Orice număr înmulțit cu $0$ dă $0$."
+  },
+  {
+    "id": "operatii-6-11",
+    "tip": "simplu",
+    "intrebare": "$48:1=$",
+    "variante": [
+      "$1$",
+      "$0$",
+      "$47$",
+      "$48$"
+    ],
+    "corect": 3,
+    "explicatie": "Împărțirea la $1$ nu schimbă numărul."
+  },
+  {
+    "id": "operatii-6-12",
+    "tip": "simplu",
+    "intrebare": "$a\\cdot(b+c)=$",
+    "variante": [
+      "$a\\cdot b\\cdot c$",
+      "$a\\cdot b+a\\cdot c$",
+      "$a\\cdot b+c$",
+      "$a+b\\cdot c$"
+    ],
+    "corect": 1,
+    "explicatie": "Înmulțim $a$ cu fiecare termen din paranteză."
+  },
+  {
+    "id": "operatii-6-13",
+    "tip": "simplu",
+    "intrebare": "Rezultatul înmulțirii se numește:",
+    "variante": [
+      "diferență",
+      "sumă",
+      "cât",
+      "produs"
+    ],
+    "corect": 3,
+    "explicatie": "Factorii înmulțiți dau produsul."
+  },
+  {
+    "id": "operatii-6-14",
+    "tip": "simplu",
+    "intrebare": "Rezultatul împărțirii se numește:",
+    "variante": [
+      "cât",
+      "factor",
+      "diferență",
+      "produs"
+    ],
+    "corect": 0,
+    "explicatie": "Deîmpărțitul împărțit la împărțitor dă câtul."
+  },
+  {
+    "id": "operatii-6-15",
+    "tip": "simplu",
+    "intrebare": "Care este restul împărțirii lui $17$ la $5$?",
+    "variante": [
+      "$12$",
+      "$2$",
+      "$3$",
+      "$1$"
+    ],
+    "corect": 1,
+    "explicatie": "$17=5\\cdot3+2$."
+  },
+  {
+    "id": "operatii-6-16",
+    "tip": "simplu",
+    "intrebare": "Cel mai mic număr natural este:",
+    "variante": [
+      "$1$",
+      "$-1$",
+      "$10$",
+      "$0$"
+    ],
+    "corect": 3,
+    "explicatie": "$\\mathbb{N}=\\{0,1,2,3,\\dots\\}$."
+  }
+]

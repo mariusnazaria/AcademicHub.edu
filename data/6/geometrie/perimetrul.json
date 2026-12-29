@@ -1,0 +1,187 @@
+[
+  {
+    "id": "perimetrul-6-01",
+    "tip": "simplu",
+    "intrebare": "Perimetrul este:",
+    "variante": [
+      "lungimea diagonalei",
+      "suma tuturor laturilor",
+      "produsul laturilor",
+      "suma unghiurilor"
+    ],
+    "corect": 1,
+    "explicatie": "Mergem o dată în jurul figurii."
+  },
+  {
+    "id": "perimetrul-6-02",
+    "tip": "simplu",
+    "intrebare": "Perimetrul pătratului cu latura $a$ este:",
+    "variante": [
+      "$a+4$",
+      "$a^2$",
+      "$4a$",
+      "$2a$"
+    ],
+    "corect": 2,
+    "explicatie": "Patru laturi egale."
+  },
+  {
+    "id": "perimetrul-6-03",
+    "tip": "simplu",
+    "intrebare": "Perimetrul dreptunghiului cu laturile $L$ și $l$ este:",
+    "variante": [
+      "$4L$",
+      "$L\\cdot l$",
+      "$2(L+l)$",
+      "$L+l$"
+    ],
+    "corect": 2,
+    "explicatie": "Două lungimi și două lățimi."
+  },
+  {
+    "id": "perimetrul-6-04",
+    "tip": "simplu",
+    "intrebare": "Perimetrul pătratului este:",
+    "variante": [
+      "$25$",
+      "$15$",
+      "$10$",
+      "$20$"
+    ],
+    "corect": 3,
+    "imagine": "data/imagini/g6-poli_patrat_5.svg",
+    "explicatie": "$4\\cdot5$."
+  },
+  {
+    "id": "perimetrul-6-05",
+    "tip": "simplu",
+    "intrebare": "Perimetrul dreptunghiului este:",
+    "variante": [
+      "$10$",
+      "$17$",
+      "$21$",
+      "$20$"
+    ],
+    "corect": 3,
+    "imagine": "data/imagini/g6-poli_dreptunghi_7_3.svg",
+    "explicatie": "$2\\cdot(7+3)$."
+  },
+  {
+    "id": "perimetrul-6-06",
+    "tip": "simplu",
+    "intrebare": "Perimetrul triunghiului este:",
+    "variante": [
+      "$15$",
+      "$11$",
+      "$30$",
+      "$120$"
+    ],
+    "corect": 0,
+    "imagine": "data/imagini/g6-poli_triunghi_6_5_4.svg",
+    "explicatie": "$6+5+4$."
+  },
+  {
+    "id": "perimetrul-6-07",
+    "tip": "simplu",
+    "intrebare": "Pătratul are latura de $9$ cm. Perimetrul este:",
+    "variante": [
+      "$13$ cm",
+      "$81$ cm",
+      "$18$ cm",
+      "$36$ cm"
+    ],
+    "corect": 3,
+    "explicatie": "$4\\cdot9$."
+  },
+  {
+    "id": "perimetrul-6-08",
+    "tip": "simplu",
+    "intrebare": "Triunghiul echilateral are latura de $8$ cm. Perimetrul este:",
+    "variante": [
+      "$16$ cm",
+      "$24$ cm",
+      "$64$ cm",
+      "$32$ cm"
+    ],
+    "corect": 1,
+    "explicatie": "$3\\cdot8$."
+  },
+  {
+    "id": "perimetrul-6-09",
+    "tip": "simplu",
+    "intrebare": "Pătratul are perimetrul de $28$ cm. Latura este:",
+    "variante": [
+      "$112$ cm",
+      "$14$ cm",
+      "$7$ cm",
+      "$4$ cm"
+    ],
+    "corect": 2,
+    "explicatie": "$28:4$."
+  },
+  {
+    "id": "perimetrul-6-10",
+    "tip": "simplu",
+    "intrebare": "Dreptunghiul are perimetrul de $20$ cm și lungimea de $6$ cm. Lățimea este:",
+    "variante": [
+      "$2$ cm",
+      "$8$ cm",
+      "$14$ cm",
+      "$4$ cm"
+    ],
+    "corect": 3,
+    "explicatie": "$L+l=10$, deci $l=10-6$."
+  },
+  {
+    "id": "perimetrul-6-11",
+    "tip": "simplu",
+    "intrebare": "Rombul are latura de $11$ cm. Perimetrul este:",
+    "variante": [
+      "$44$ cm",
+      "$33$ cm",
+      "$22$ cm",
+      "$121$ cm"
+    ],
+    "corect": 0,
+    "explicatie": "$4\\cdot11$."
+  },
+  {
+    "id": "perimetrul-6-12",
+    "tip": "simplu",
+    "intrebare": "Triunghiul isoscel are baza $4$ și laturile egale de $7$. Perimetrul este:",
+    "variante": [
+      "$15$",
+      "$18$",
+      "$11$",
+      "$28$"
+    ],
+    "corect": 1,
+    "explicatie": "$4+7+7$."
+  },
+  {
+    "id": "perimetrul-6-13",
+    "tip": "simplu",
+    "intrebare": "Hexagonul cu toate laturile de $5$ cm are perimetrul:",
+    "variante": [
+      "$11$ cm",
+      "$20$ cm",
+      "$25$ cm",
+      "$30$ cm"
+    ],
+    "corect": 3,
+    "explicatie": "$6\\cdot5$."
+  },
+  {
+    "id": "perimetrul-6-14",
+    "tip": "simplu",
+    "intrebare": "Dacă dublăm latura pătratului, perimetrul:",
+    "variante": [
+      "crește cu $2$",
+      "se dublează",
+      "crește de $4$ ori",
+      "rămâne la fel"
+    ],
+    "corect": 1,
+    "explicatie": "$4\\cdot2a=2\\cdot4a$."
+  }
+]

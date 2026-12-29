@@ -1,0 +1,189 @@
+[
+  {
+    "id": "operatii-multimi-6-01",
+    "tip": "simplu",
+    "intrebare": "$A\\cup B$ se numește:",
+    "variante": [
+      "diferență",
+      "intersecție",
+      "reuniune",
+      "incluziune"
+    ],
+    "corect": 2,
+    "explicatie": "Punem toate elementele la un loc."
+  },
+  {
+    "id": "operatii-multimi-6-02",
+    "tip": "simplu",
+    "intrebare": "$A\\cap B$ se numește:",
+    "variante": [
+      "diferență",
+      "egalitate",
+      "reuniune",
+      "intersecție"
+    ],
+    "corect": 3,
+    "explicatie": "Luăm doar elementele comune."
+  },
+  {
+    "id": "operatii-multimi-6-03",
+    "tip": "simplu",
+    "intrebare": "$\\{1,2\\}\\cup\\{2,3\\}=$",
+    "variante": [
+      "$\\{1,2,3\\}$",
+      "$\\{1,2,2,3\\}$",
+      "$\\{2\\}$",
+      "$\\{1,3\\}$"
+    ],
+    "corect": 0,
+    "explicatie": "Elementul $2$ se scrie o singură dată."
+  },
+  {
+    "id": "operatii-multimi-6-04",
+    "tip": "simplu",
+    "intrebare": "$\\{1,2\\}\\cap\\{2,3\\}=$",
+    "variante": [
+      "$\\{2\\}$",
+      "$\\varnothing$",
+      "$\\{1,3\\}$",
+      "$\\{1,2,3\\}$"
+    ],
+    "corect": 0,
+    "explicatie": "Doar $2$ este în ambele."
+  },
+  {
+    "id": "operatii-multimi-6-05",
+    "tip": "simplu",
+    "intrebare": "$\\{1,2,3\\}\\setminus\\{3,4\\}=$",
+    "variante": [
+      "$\\{1,2,4\\}$",
+      "$\\{1,2\\}$",
+      "$\\{3\\}$",
+      "$\\{4\\}$"
+    ],
+    "corect": 1,
+    "explicatie": "Scoatem din prima elementele celei de-a doua."
+  },
+  {
+    "id": "operatii-multimi-6-06",
+    "tip": "simplu",
+    "intrebare": "$\\{5,6\\}\\cap\\{7,8\\}=$",
+    "variante": [
+      "$\\varnothing$",
+      "$\\{5,6,7,8\\}$",
+      "$\\{0\\}$",
+      "$\\{6,7\\}$"
+    ],
+    "corect": 0,
+    "explicatie": "Nu au elemente comune."
+  },
+  {
+    "id": "operatii-multimi-6-07",
+    "tip": "simplu",
+    "intrebare": "$A\\cup\\varnothing=$",
+    "variante": [
+      "$A$",
+      "$\\{0\\}$",
+      "$\\{A\\}$",
+      "$\\varnothing$"
+    ],
+    "corect": 0,
+    "explicatie": "Mulțimea vidă nu adaugă nimic."
+  },
+  {
+    "id": "operatii-multimi-6-08",
+    "tip": "simplu",
+    "intrebare": "$A\\cap\\varnothing=$",
+    "variante": [
+      "$\\{0\\}$",
+      "$A$",
+      "$\\{A\\}$",
+      "$\\varnothing$"
+    ],
+    "corect": 3,
+    "explicatie": "Nu există elemente comune."
+  },
+  {
+    "id": "operatii-multimi-6-09",
+    "tip": "simplu",
+    "intrebare": "Din figură, $A\\cap B=$",
+    "variante": [
+      "$\\{4,5\\}$",
+      "$\\{3\\}$",
+      "$\\{1,2\\}$",
+      "$\\{1,2,3,4,5\\}$"
+    ],
+    "corect": 1,
+    "imagine": "data/imagini/g6-venn_1_2-3-4_5.svg",
+    "explicatie": "Partea comună a cercurilor."
+  },
+  {
+    "id": "operatii-multimi-6-10",
+    "tip": "simplu",
+    "intrebare": "Din figură, $A=$",
+    "variante": [
+      "$\\{3,4,5\\}$",
+      "$\\{1,2,3\\}$",
+      "$\\{1,2\\}$",
+      "$\\{3\\}$"
+    ],
+    "corect": 1,
+    "imagine": "data/imagini/g6-venn_1_2-3-4_5.svg",
+    "explicatie": "Tot ce se află în cercul $A$, inclusiv partea comună."
+  },
+  {
+    "id": "operatii-multimi-6-11",
+    "tip": "simplu",
+    "intrebare": "Din figură, $A\\setminus B=$",
+    "variante": [
+      "$\\{3\\}$",
+      "$\\{1,2,3\\}$",
+      "$\\{1,2\\}$",
+      "$\\{4,5\\}$"
+    ],
+    "corect": 2,
+    "imagine": "data/imagini/g6-venn_1_2-3-4_5.svg",
+    "explicatie": "Elementele care sunt doar în $A$."
+  },
+  {
+    "id": "operatii-multimi-6-12",
+    "tip": "simplu",
+    "intrebare": "Din figură, $A\\cup B=$",
+    "variante": [
+      "$\\{8,9\\}$",
+      "$\\{6,7\\}$",
+      "$\\{6,7,8,9\\}$",
+      "$\\{7,8,9\\}$"
+    ],
+    "corect": 2,
+    "imagine": "data/imagini/g6-venn_7-8_9-6.svg",
+    "explicatie": "Toate elementele din cele două cercuri."
+  },
+  {
+    "id": "operatii-multimi-6-13",
+    "tip": "simplu",
+    "intrebare": "Din figură, $B\\setminus A=$",
+    "variante": [
+      "$\\{8,9\\}$",
+      "$\\{7\\}$",
+      "$\\{6\\}$",
+      "$\\{6,8,9\\}$"
+    ],
+    "corect": 2,
+    "imagine": "data/imagini/g6-venn_7-8_9-6.svg",
+    "explicatie": "Elementele care sunt doar în $B$."
+  },
+  {
+    "id": "operatii-multimi-6-14",
+    "tip": "simplu",
+    "intrebare": "$\\mathbb{N}\\cap\\mathbb{Z}=$",
+    "variante": [
+      "$\\mathbb{N}$",
+      "$\\varnothing$",
+      "$\\mathbb{Q}$",
+      "$\\mathbb{Z}$"
+    ],
+    "corect": 0,
+    "explicatie": "Toate numerele naturale sunt întregi."
+  }
+]

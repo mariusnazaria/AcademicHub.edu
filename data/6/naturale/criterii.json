@@ -1,0 +1,210 @@
+[
+  {
+    "id": "criterii-6-01",
+    "tip": "simplu",
+    "intrebare": "Un număr se divide cu $2$ dacă:",
+    "variante": [
+      "suma cifrelor este pară",
+      "prima cifră este pară",
+      "ultima cifră este $2$",
+      "ultima cifră este pară"
+    ],
+    "corect": 3,
+    "explicatie": "Ultima cifră trebuie să fie $0,2,4,6$ sau $8$."
+  },
+  {
+    "id": "criterii-6-02",
+    "tip": "simplu",
+    "intrebare": "Un număr se divide cu $5$ dacă ultima cifră este:",
+    "variante": [
+      "doar $5$",
+      "$0$ sau $5$",
+      "doar $0$",
+      "pară"
+    ],
+    "corect": 1,
+    "explicatie": "De exemplu $35$ și $40$."
+  },
+  {
+    "id": "criterii-6-03",
+    "tip": "simplu",
+    "intrebare": "Un număr se divide cu $10$ dacă ultima cifră este:",
+    "variante": [
+      "$0$",
+      "$5$",
+      "$1$",
+      "pară"
+    ],
+    "corect": 0,
+    "explicatie": "De exemplu $70$."
+  },
+  {
+    "id": "criterii-6-04",
+    "tip": "simplu",
+    "intrebare": "Un număr se divide cu $3$ dacă:",
+    "variante": [
+      "are $3$ cifre",
+      "ultima cifră se divide cu $3$",
+      "ultima cifră este $3$",
+      "suma cifrelor se divide cu $3$"
+    ],
+    "corect": 3,
+    "explicatie": "De exemplu $111$: $1+1+1=3$."
+  },
+  {
+    "id": "criterii-6-05",
+    "tip": "simplu",
+    "intrebare": "Un număr se divide cu $9$ dacă:",
+    "variante": [
+      "ultima cifră este $0$",
+      "suma cifrelor se divide cu $3$",
+      "ultima cifră este $9$",
+      "suma cifrelor se divide cu $9$"
+    ],
+    "corect": 3,
+    "explicatie": "De exemplu $234$: $2+3+4=9$."
+  },
+  {
+    "id": "criterii-6-06",
+    "tip": "simplu",
+    "intrebare": "Care număr se divide cu $2$?",
+    "variante": [
+      "$227$",
+      "$136$",
+      "$245$",
+      "$231$"
+    ],
+    "corect": 1,
+    "explicatie": "Ultima cifră este $6$, pară."
+  },
+  {
+    "id": "criterii-6-07",
+    "tip": "simplu",
+    "intrebare": "Care număr se divide cu $5$?",
+    "variante": [
+      "$552$",
+      "$501$",
+      "$245$",
+      "$154$"
+    ],
+    "corect": 2,
+    "explicatie": "Ultima cifră este $5$."
+  },
+  {
+    "id": "criterii-6-08",
+    "tip": "simplu",
+    "intrebare": "Care număr se divide cu $3$?",
+    "variante": [
+      "$133$",
+      "$313$",
+      "$203$",
+      "$123$"
+    ],
+    "corect": 3,
+    "explicatie": "$1+2+3=6$."
+  },
+  {
+    "id": "criterii-6-09",
+    "tip": "simplu",
+    "intrebare": "Care număr se divide cu $9$?",
+    "variante": [
+      "$519$",
+      "$199$",
+      "$309$",
+      "$729$"
+    ],
+    "corect": 3,
+    "explicatie": "$7+2+9=18$."
+  },
+  {
+    "id": "criterii-6-10",
+    "tip": "simplu",
+    "intrebare": "Care număr se divide cu $10$?",
+    "variante": [
+      "$105$",
+      "$350$",
+      "$101$",
+      "$1002$"
+    ],
+    "corect": 1,
+    "explicatie": "Ultima cifră este $0$."
+  },
+  {
+    "id": "criterii-6-11",
+    "tip": "simplu",
+    "intrebare": "Care număr se divide și cu $2$, și cu $5$?",
+    "variante": [
+      "$65$",
+      "$25$",
+      "$52$",
+      "$60$"
+    ],
+    "corect": 3,
+    "explicatie": "Ultima cifră trebuie să fie $0$."
+  },
+  {
+    "id": "criterii-6-12",
+    "tip": "simplu",
+    "intrebare": "Care număr se divide și cu $2$, și cu $3$?",
+    "variante": [
+      "$45$",
+      "$32$",
+      "$26$",
+      "$42$"
+    ],
+    "corect": 3,
+    "explicatie": "$42$ este par, iar $4+2=6$."
+  },
+  {
+    "id": "criterii-6-13",
+    "tip": "simplu",
+    "intrebare": "$41x$ se divide cu $10$, unde $x$ este ultima cifră. Atunci $x=$",
+    "variante": [
+      "$1$",
+      "$0$",
+      "$5$",
+      "$9$"
+    ],
+    "corect": 1,
+    "explicatie": "Ultima cifră trebuie să fie $0$."
+  },
+  {
+    "id": "criterii-6-14",
+    "tip": "simplu",
+    "intrebare": "Ce cifră punem în locul steluței, ca $5{*}$ să se dividă cu $9$?",
+    "variante": [
+      "$5$",
+      "$3$",
+      "$4$",
+      "$9$"
+    ],
+    "corect": 2,
+    "explicatie": "$5+4=9$."
+  },
+  {
+    "id": "criterii-6-15",
+    "tip": "simplu",
+    "intrebare": "Dacă un număr se divide cu $9$, atunci se divide și cu:",
+    "variante": [
+      "$3$",
+      "$5$",
+      "$2$",
+      "$10$"
+    ],
+    "corect": 0,
+    "explicatie": "$9=3\\cdot3$."
+  },
+  {
+    "id": "criterii-6-16",
+    "tip": "simplu",
+    "intrebare": "Ce rest dă $73$ la împărțirea la $5$?",
+    "variante": [
+      "$0$",
+      "$3$",
+      "$2$",
+      "$1$"
+    ],
+    "corect": 1,
+    "explicatie": "$73=70+3$."
+  }
+]

@@ -1,0 +1,171 @@
+[
+  {
+    "id": "rapoarte-6-01",
+    "tip": "simplu",
+    "intrebare": "Raportul numerelor $a$ și $b$ este:",
+    "variante": [
+      "$a-b$",
+      "$\\dfrac ab$",
+      "$a\\cdot b$",
+      "$\\dfrac ba$"
+    ],
+    "corect": 1,
+    "explicatie": "Raportul este câtul lor, cu $b\\neq0$."
+  },
+  {
+    "id": "rapoarte-6-02",
+    "tip": "simplu",
+    "intrebare": "Raportul numerelor $6$ și $8$, simplificat, este:",
+    "variante": [
+      "$\\dfrac23$",
+      "$\\dfrac34$",
+      "$\\dfrac38$",
+      "$\\dfrac43$"
+    ],
+    "corect": 1,
+    "explicatie": "Simplificăm $\\dfrac68$ cu $2$."
+  },
+  {
+    "id": "rapoarte-6-03",
+    "tip": "simplu",
+    "intrebare": "Raportul numerelor $20$ și $5$ este egal cu:",
+    "variante": [
+      "$100$",
+      "$\\dfrac14$",
+      "$15$",
+      "$4$"
+    ],
+    "corect": 3,
+    "explicatie": "$20:5=4$."
+  },
+  {
+    "id": "rapoarte-6-04",
+    "tip": "simplu",
+    "intrebare": "Raportul dintre $50$ cm și $1$ m este:",
+    "variante": [
+      "$\\dfrac1{50}$",
+      "$2$",
+      "$\\dfrac12$",
+      "$50$"
+    ],
+    "corect": 2,
+    "explicatie": "$1$ m $=100$ cm, deci $\\dfrac{50}{100}$."
+  },
+  {
+    "id": "rapoarte-6-05",
+    "tip": "simplu",
+    "intrebare": "Raportul dintre $30$ min și $2$ h este:",
+    "variante": [
+      "$4$",
+      "$\\dfrac14$",
+      "$15$",
+      "$\\dfrac12$"
+    ],
+    "corect": 1,
+    "explicatie": "$2$ h $=120$ min."
+  },
+  {
+    "id": "rapoarte-6-06",
+    "tip": "simplu",
+    "intrebare": "Ce facem mai întâi la raportul dintre $36$ cm și $2$ m?",
+    "variante": [
+      "adunăm numerele",
+      "împărțim $36$ la $2$",
+      "aducem la aceeași unitate",
+      "înmulțim numerele"
+    ],
+    "corect": 2,
+    "explicatie": "$2$ m $=200$ cm."
+  },
+  {
+    "id": "rapoarte-6-07",
+    "tip": "simplu",
+    "intrebare": "Într-o clasă sunt $12$ fete și $18$ băieți. Raportul fete/băieți este:",
+    "variante": [
+      "$\\dfrac32$",
+      "$\\dfrac25$",
+      "$\\dfrac35$",
+      "$\\dfrac23$"
+    ],
+    "corect": 3,
+    "explicatie": "$\\dfrac{12}{18}=\\dfrac23$."
+  },
+  {
+    "id": "rapoarte-6-08",
+    "tip": "simplu",
+    "intrebare": "Într-o clasă sunt $12$ fete și $18$ băieți. Raportul fete/toți elevii este:",
+    "variante": [
+      "$\\dfrac25$",
+      "$\\dfrac32$",
+      "$\\dfrac23$",
+      "$\\dfrac35$"
+    ],
+    "corect": 0,
+    "explicatie": "$\\dfrac{12}{30}=\\dfrac25$."
+  },
+  {
+    "id": "rapoarte-6-09",
+    "tip": "simplu",
+    "intrebare": "$4$ kg costă $180$ lei. Prețul unui kilogram este:",
+    "variante": [
+      "$40$ lei/kg",
+      "$176$ lei/kg",
+      "$45$ lei/kg",
+      "$720$ lei/kg"
+    ],
+    "corect": 2,
+    "explicatie": "$180:4=45$."
+  },
+  {
+    "id": "rapoarte-6-10",
+    "tip": "simplu",
+    "intrebare": "Viteza este raportul dintre:",
+    "variante": [
+      "masă și timp",
+      "timp și distanță",
+      "distanță și masă",
+      "distanță și timp"
+    ],
+    "corect": 3,
+    "explicatie": "$v=\\dfrac st$."
+  },
+  {
+    "id": "rapoarte-6-11",
+    "tip": "simplu",
+    "intrebare": "$240$ km în $4$ h. Viteza este:",
+    "variante": [
+      "$960$ km/h",
+      "$60$ km/h",
+      "$236$ km/h",
+      "$80$ km/h"
+    ],
+    "corect": 1,
+    "explicatie": "$240:4=60$."
+  },
+  {
+    "id": "rapoarte-6-12",
+    "tip": "simplu",
+    "intrebare": "Care raport este egal cu $\\dfrac35$?",
+    "variante": [
+      "$\\dfrac{5}{3}$",
+      "$\\dfrac{6}{15}$",
+      "$\\dfrac{12}{20}$",
+      "$\\dfrac{13}{15}$"
+    ],
+    "corect": 2,
+    "explicatie": "Amplificăm cu $4$."
+  },
+  {
+    "id": "rapoarte-6-13",
+    "tip": "simplu",
+    "intrebare": "$20$ g de sare se află în $100$ g de soluție. Concentrația este:",
+    "variante": [
+      "$\\dfrac1{20}$",
+      "$\\dfrac14$",
+      "$\\dfrac15$",
+      "$5$"
+    ],
+    "corect": 2,
+    "explicatie": "$\\dfrac{20}{100}=\\dfrac15$."
+  }
+]

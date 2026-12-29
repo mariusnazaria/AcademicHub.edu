@@ -1,0 +1,184 @@
+[
+  {
+    "id": "puteri-rationale-6-01",
+    "tip": "simplu",
+    "intrebare": "$\\left(\\dfrac12\\right)^2=$",
+    "variante": [
+      "$1$",
+      "$\\dfrac34$",
+      "$\\dfrac14$",
+      "$\\dfrac12$"
+    ],
+    "corect": 2,
+    "explicatie": "$\\dfrac12\\cdot\\dfrac12$."
+  },
+  {
+    "id": "puteri-rationale-6-02",
+    "tip": "simplu",
+    "intrebare": "$\\left(\\dfrac23\\right)^2=$",
+    "variante": [
+      "$\\dfrac43$",
+      "$\\dfrac49$",
+      "$\\dfrac29$",
+      "$\\dfrac46$"
+    ],
+    "corect": 1,
+    "explicatie": "Ridicăm la pătrat și sus, și jos."
+  },
+  {
+    "id": "puteri-rationale-6-03",
+    "tip": "simplu",
+    "intrebare": "$\\left(\\dfrac12\\right)^3=$",
+    "variante": [
+      "$\\dfrac14$",
+      "$\\dfrac18$",
+      "$\\dfrac32$",
+      "$\\dfrac16$"
+    ],
+    "corect": 1,
+    "explicatie": "$2^3=8$."
+  },
+  {
+    "id": "puteri-rationale-6-04",
+    "tip": "simplu",
+    "intrebare": "$\\left(\\dfrac32\\right)^4=$",
+    "variante": [
+      "$\\dfrac{27}{16}$",
+      "$\\dfrac{81}{16}$",
+      "$\\dfrac{12}8$",
+      "$6$"
+    ],
+    "corect": 1,
+    "explicatie": "$3^4=81$, iar $2^4=16$."
+  },
+  {
+    "id": "puteri-rationale-6-05",
+    "tip": "simplu",
+    "intrebare": "$\\left(-\\dfrac12\\right)^2=$",
+    "variante": [
+      "$\\dfrac14$",
+      "$-1$",
+      "$1$",
+      "$-\\dfrac14$"
+    ],
+    "corect": 0,
+    "explicatie": "Exponent par: rezultat pozitiv."
+  },
+  {
+    "id": "puteri-rationale-6-06",
+    "tip": "simplu",
+    "intrebare": "$\\left(-\\dfrac13\\right)^3=$",
+    "variante": [
+      "$\\dfrac1{27}$",
+      "$-\\dfrac1{27}$",
+      "$-\\dfrac19$",
+      "$-1$"
+    ],
+    "corect": 1,
+    "explicatie": "Exponent impar: rezultat negativ."
+  },
+  {
+    "id": "puteri-rationale-6-07",
+    "tip": "simplu",
+    "intrebare": "$0{,}1^2=$",
+    "variante": [
+      "$0{,}1$",
+      "$0{,}01$",
+      "$0{,}001$",
+      "$0{,}2$"
+    ],
+    "corect": 1,
+    "explicatie": "$0{,}1\\cdot0{,}1$."
+  },
+  {
+    "id": "puteri-rationale-6-08",
+    "tip": "simplu",
+    "intrebare": "$0{,}5^2=$",
+    "variante": [
+      "$0{,}25$",
+      "$2{,}5$",
+      "$1$",
+      "$0{,}025$"
+    ],
+    "corect": 0,
+    "explicatie": "$5^2=25$, cu două cifre după virgulă."
+  },
+  {
+    "id": "puteri-rationale-6-09",
+    "tip": "simplu",
+    "intrebare": "$(-0{,}2)^3=$",
+    "variante": [
+      "$-0{,}08$",
+      "$-0{,}6$",
+      "$0{,}008$",
+      "$-0{,}008$"
+    ],
+    "corect": 3,
+    "explicatie": "$2^3=8$, cu trei cifre după virgulă, minus."
+  },
+  {
+    "id": "puteri-rationale-6-10",
+    "tip": "simplu",
+    "intrebare": "$\\left(\\dfrac57\\right)^0=$",
+    "variante": [
+      "$\\dfrac57$",
+      "$\\dfrac75$",
+      "$1$",
+      "$0$"
+    ],
+    "corect": 2,
+    "explicatie": "Orice număr nenul la puterea $0$ este $1$."
+  },
+  {
+    "id": "puteri-rationale-6-11",
+    "tip": "simplu",
+    "intrebare": "$\\left(\\dfrac ab\\right)^n=$",
+    "variante": [
+      "$\\dfrac{a^n}b$",
+      "$\\dfrac{a^n}{b^n}$",
+      "$\\dfrac{n\\cdot a}{n\\cdot b}$",
+      "$\\dfrac a{b^n}$"
+    ],
+    "corect": 1,
+    "explicatie": "Ridicăm la putere și numărătorul, și numitorul."
+  },
+  {
+    "id": "puteri-rationale-6-12",
+    "tip": "simplu",
+    "intrebare": "$\\left(\\dfrac23\\right)^3\\cdot\\left(\\dfrac23\\right)^4=$",
+    "variante": [
+      "$\\dfrac23$",
+      "$\\left(\\dfrac49\\right)^7$",
+      "$\\left(\\dfrac23\\right)^7$",
+      "$\\left(\\dfrac23\\right)^{12}$"
+    ],
+    "corect": 2,
+    "explicatie": "Aceeași bază: adunăm exponenții."
+  },
+  {
+    "id": "puteri-rationale-6-13",
+    "tip": "simplu",
+    "intrebare": "$\\left(\\dfrac15\\right)^8:\\left(\\dfrac15\\right)^6=$",
+    "variante": [
+      "$25$",
+      "$\\dfrac15$",
+      "$\\dfrac1{10}$",
+      "$\\dfrac1{25}$"
+    ],
+    "corect": 3,
+    "explicatie": "$\\left(\\dfrac15\\right)^2$."
+  },
+  {
+    "id": "puteri-rationale-6-14",
+    "tip": "simplu",
+    "intrebare": "$1{,}1^2=$",
+    "variante": [
+      "$1{,}11$",
+      "$12{,}1$",
+      "$2{,}2$",
+      "$1{,}21$"
+    ],
+    "corect": 3,
+    "explicatie": "$11^2=121$, cu două cifre după virgulă."
+  }
+]

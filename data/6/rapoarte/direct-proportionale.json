@@ -1,0 +1,171 @@
+[
+  {
+    "id": "direct-proportionale-6-01",
+    "tip": "simplu",
+    "intrebare": "Două mărimi sunt direct proporționale dacă, atunci când una se dublează, cealaltă:",
+    "variante": [
+      "crește cu $2$",
+      "se dublează",
+      "se înjumătățește",
+      "rămâne la fel"
+    ],
+    "corect": 1,
+    "explicatie": "Cresc și scad de același număr de ori."
+  },
+  {
+    "id": "direct-proportionale-6-02",
+    "tip": "simplu",
+    "intrebare": "La mărimi direct proporționale, constant este:",
+    "variante": [
+      "produsul",
+      "suma",
+      "diferența",
+      "raportul"
+    ],
+    "corect": 3,
+    "explicatie": "$\\dfrac xy=k$."
+  },
+  {
+    "id": "direct-proportionale-6-03",
+    "tip": "simplu",
+    "intrebare": "Care mărimi sunt direct proporționale?",
+    "variante": [
+      "numărul de caiete și prețul total",
+      "numărul de muncitori și timpul",
+      "viteza și timpul",
+      "vârsta și înălțimea"
+    ],
+    "corect": 0,
+    "explicatie": "De două ori mai multe caiete costă de două ori mai mult."
+  },
+  {
+    "id": "direct-proportionale-6-04",
+    "tip": "simplu",
+    "intrebare": "$2$ pixuri costă $10$ lei. $6$ pixuri costă:",
+    "variante": [
+      "$60$ lei",
+      "$20$ lei",
+      "$14$ lei",
+      "$30$ lei"
+    ],
+    "corect": 3,
+    "explicatie": "De $3$ ori mai multe, deci de $3$ ori mai scump."
+  },
+  {
+    "id": "direct-proportionale-6-05",
+    "tip": "simplu",
+    "intrebare": "$3$ kg costă $24$ lei. $5$ kg costă:",
+    "variante": [
+      "$26$ lei",
+      "$40$ lei",
+      "$72$ lei",
+      "$120$ lei"
+    ],
+    "corect": 1,
+    "explicatie": "Un kilogram costă $8$ lei."
+  },
+  {
+    "id": "direct-proportionale-6-06",
+    "tip": "simplu",
+    "intrebare": "O imprimantă scoate $21$ de pagini în $3$ minute. În $10$ minute scoate:",
+    "variante": [
+      "$63$ de pagini",
+      "$70$ de pagini",
+      "$28$ de pagini",
+      "$210$ pagini"
+    ],
+    "corect": 1,
+    "explicatie": "Într-un minut scoate $7$ pagini."
+  },
+  {
+    "id": "direct-proportionale-6-07",
+    "tip": "simplu",
+    "intrebare": "O mașină consumă $6$ l la $100$ km. La $300$ km consumă:",
+    "variante": [
+      "$2$ l",
+      "$18$ l",
+      "$12$ l",
+      "$9$ l"
+    ],
+    "corect": 1,
+    "explicatie": "De $3$ ori mai mult."
+  },
+  {
+    "id": "direct-proportionale-6-08",
+    "tip": "simplu",
+    "intrebare": "$x$ și $y$ sunt direct proporționale cu $2$ și $3$. Atunci:",
+    "variante": [
+      "$\\dfrac x3=\\dfrac y2$",
+      "$2x=3y$",
+      "$x\\cdot y=6$",
+      "$\\dfrac x2=\\dfrac y3$"
+    ],
+    "corect": 3,
+    "explicatie": "Împărțim fiecare număr la numărul lui."
+  },
+  {
+    "id": "direct-proportionale-6-09",
+    "tip": "simplu",
+    "intrebare": "$\\dfrac x2=\\dfrac y3=4$. Atunci $x=$",
+    "variante": [
+      "$8$",
+      "$2$",
+      "$6$",
+      "$12$"
+    ],
+    "corect": 0,
+    "explicatie": "$x=2\\cdot4$."
+  },
+  {
+    "id": "direct-proportionale-6-10",
+    "tip": "simplu",
+    "intrebare": "$\\dfrac x2=\\dfrac y5=3$. Atunci $y=$",
+    "variante": [
+      "$\\dfrac53$",
+      "$8$",
+      "$6$",
+      "$15$"
+    ],
+    "corect": 3,
+    "explicatie": "$y=5\\cdot3$."
+  },
+  {
+    "id": "direct-proportionale-6-11",
+    "tip": "simplu",
+    "intrebare": "Împărțim $20$ în părți direct proporționale cu $2$ și $3$. Coeficientul $k$ este:",
+    "variante": [
+      "$5$",
+      "$20$",
+      "$4$",
+      "$10$"
+    ],
+    "corect": 2,
+    "explicatie": "$k=20:(2+3)$."
+  },
+  {
+    "id": "direct-proportionale-6-12",
+    "tip": "simplu",
+    "intrebare": "Împărțim $20$ în părți direct proporționale cu $2$ și $3$. Părțile sunt:",
+    "variante": [
+      "$5$ și $15$",
+      "$8$ și $12$",
+      "$6$ și $14$",
+      "$10$ și $10$"
+    ],
+    "corect": 1,
+    "explicatie": "$k=4$, deci $2\\cdot4$ și $3\\cdot4$."
+  },
+  {
+    "id": "direct-proportionale-6-13",
+    "tip": "simplu",
+    "intrebare": "Împărțim $30$ în părți direct proporționale cu $1$ și $2$. Părțile sunt:",
+    "variante": [
+      "$5$ și $25$",
+      "$12$ și $18$",
+      "$15$ și $15$",
+      "$10$ și $20$"
+    ],
+    "corect": 3,
+    "explicatie": "$k=30:3=10$."
+  }
+]
