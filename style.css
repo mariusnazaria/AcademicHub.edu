@@ -1635,3 +1635,19 @@ a.contact-value:hover { text-decoration: underline; }
 
 .mat-card { display: block; text-decoration: none; margin-bottom: 10px; }
 .st-rand .mp-sterge { margin-left: auto; flex: 0 0 auto; }
+
+/* Culorile colecțiilor */
+.pick-card.culoare-verde { border-color: #58CA00; border-left-width: 6px; background: rgba(88,202,0,0.13); }
+.pick-card.culoare-verde .pick-title { color: #58CA00; }
+.pick-card.culoare-galben { border-color: #FACC15; border-left-width: 6px; background: rgba(250,204,21,0.13); }
+.pick-card.culoare-galben .pick-title { color: #FACC15; }
+.pick-card.culoare-albastru { border-color: #60A5FA; border-left-width: 6px; background: rgba(96,165,250,0.13); }
+.pick-card.culoare-albastru .pick-title { color: #60A5FA; }
+.pick-card.culoare-portocaliu { border-color: #FB923C; border-left-width: 6px; background: rgba(251,146,60,0.13); }
+.pick-card.culoare-portocaliu .pick-title { color: #FB923C; }
+.pick-card.culoare-rosu { border-color: #F87171; border-left-width: 6px; background: rgba(248,113,113,0.13); }
+.pick-card.culoare-rosu .pick-title { color: #F87171; }
+.pick-card.culoare-mov { border-color: #C084FC; border-left-width: 6px; background: rgba(192,132,252,0.13); }
+.pick-card.culoare-mov .pick-title { color: #C084FC; }
+.manage-row .select-culoare { width: auto; margin: 0 0 0 auto; padding: 7px 10px; font-size: 0.85rem; }
+@media (max-width: 560px) { .manage-row .select-culoare { width: 100%; margin: 0; } }

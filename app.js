@@ -488,6 +488,17 @@ function renderBreadcrumb(parts) {
   });
 }
 
+// ---------------- Culorile colecțiilor ----------------
+
+const CULORI = [
+  ['', 'Fără culoare'], ['verde', 'Verde'], ['galben', 'Galben'], ['albastru', 'Albastru'],
+  ['portocaliu', 'Portocaliu'], ['rosu', 'Roșu'], ['mov', 'Mov']
+];
+
+function optiuniCulori(selectata) {
+  return CULORI.map(([v, n]) => `<option value="${v}"${v === (selectata || '') ? ' selected' : ''}>${n}</option>`).join('');
+}
+
 // ---------------- Ecrane elev ----------------
 
 function cardEl(titlu, meta, onClick) {
@@ -579,6 +590,7 @@ function renderColectii(clasa, materie) {
     const card = cardEl(colectie.nume, meta,
       () => mergiLa(`/clasa/${clasa.id}/${materie.id}/${colectie.id}`));
     card.classList.add('pick-' + st.stare);
+    if (colectie.culoare) card.classList.add('culoare-' + colectie.culoare);
     if (st.n > 0 && st.stare !== 'nou') {
       const bar = document.createElement('span');
       bar.className = 'pick-bar';
@@ -1270,6 +1282,9 @@ function renderColectieNoua() {
   umpleMaterii(selClasa, selMaterie);
   selClasa.addEventListener('change', () => umpleMaterii(selClasa, selMaterie));
 
+  const selCuloare = document.getElementById('cn-culoare');
+  selCuloare.innerHTML = optiuniCulori('galben');
+
   document.getElementById('cn-inapoi').addEventListener('click', () => mergiLa('/profesor'));
 
   const err = document.getElementById('cn-error');
@@ -1298,7 +1313,7 @@ function renderColectieNoua() {
       const clasa = date.clase.find(c => c.id === clasaId);
       const materie = clasa.materii.find(m => m.id === materieId);
       if (materie.colectii.some(c => c.id === colId)) throw new Error('Colecția e deja în listă.');
-      materie.colectii.push({ id: colId, nume: nume, fisier: cale });
+      materie.colectii.push({ id: colId, nume: nume, fisier: cale, culoare: selCuloare.value });
 
       await ghScrieText('data/manifest.json', JSON.stringify(date, null, 2) + '\n',
         `Adaugă colecția ${nume}`, man.sha);
@@ -1555,7 +1570,11 @@ function renderGestionare() {
       rand.className = 'manage-row';
       rand.innerHTML = `
         <div><span class="manage-name">${colectie.nume}</span></div>
+        <select class="text-input select-culoare" aria-label="Culoarea colecției">${optiuniCulori(colectie.culoare)}</select>
         <button class="btn-danger">Șterge</button>`;
+      const sel = rand.querySelector('select');
+      sel.dataset.culoare = colectie.culoare || '';
+      sel.addEventListener('change', () => schimbaCuloare(clasa, materie, colectie, sel));
       rand.querySelector('button').addEventListener('click', () =>
         stergeColectie(clasa, materie, colectie, rand.querySelector('button')));
       listaColectii.appendChild(rand);
@@ -1565,6 +1584,30 @@ function renderGestionare() {
   selClasa.addEventListener('change', deseneazaMaterii);
   selMaterie.addEventListener('change', deseneazaColectii);
   deseneazaMaterii();
+
+  // ---- Schimbă culoarea ----
+  async function schimbaCuloare(clasa, materie, colectie, sel) {
+    const culoare = sel.value;
+    const toate = listaColectii.querySelectorAll('select, button');
+    toate.forEach(el => { el.disabled = true; });
+    try {
+      const man = await ghCiteste('data/manifest.json');
+      const date = JSON.parse(man.continut);
+      const k = date.clase.find(c => c.id === clasa.id)
+        .materii.find(m => m.id === materie.id)
+        .colectii.find(c => c.id === colectie.id);
+      k.culoare = culoare;
+      await ghScrieText('data/manifest.json', JSON.stringify(date, null, 2) + '\n',
+        `Culoare pentru colecția ${colectie.nume}`, man.sha);
+      manifest = date;
+      deseneazaColectii();
+      mesajOk(`Culoarea pentru „${colectie.nume}" a fost salvată. Poate dura un minut până apare pe site.`);
+    } catch (e) {
+      sel.value = sel.dataset.culoare;
+      mesajEroare(e.message);
+      toate.forEach(el => { el.disabled = false; });
+    }
+  }
 
   // ---- Adaugă materie ----
   document.getElementById('ge-adauga-materie').addEventListener('click', async () => {

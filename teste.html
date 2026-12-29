@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.11/katex.min.css">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
 
@@ -337,6 +337,9 @@ const CONFIG = {
     <label class="field-label">Numele colecției</label>
     <input class="text-input" type="text" id="cn-nume" placeholder="ex. Ecuații de gradul I">
 
+    <label class="field-label">Culoarea</label>
+    <select class="text-input" id="cn-culoare"></select>
+
     <p class="form-error" id="cn-error" hidden></p>
     <p class="form-ok" id="cn-ok" hidden></p>
     <div class="form-actions">
@@ -395,6 +398,6 @@ const CONFIG = {
 </template>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.11/katex.min.js"></script>
-<script src="app.js"></script>
+<script src="app.js?v=2"></script>
 </body>
 </html>
