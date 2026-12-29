@@ -1,272 +1,243 @@
 [
- {
-  "id": "aplicatii-arii-si-volume-001",
-  "tip": "simplu",
-  "intrebare": "Cum aflăm aria de sub graficul lui $f\\geq0$, între $x=a$ și $x=b$?",
-  "variante": [
-   "$\\int_a^bf(x)\\,dx$",
-   "$\\int_a^bf^2(x)\\,dx$",
-   "$f(b)-f(a)$",
-   "$\\pi\\int_a^bf(x)\\,dx$"
-  ],
-  "corect": 0,
-  "explicatie": "Pentru $f\\geq0$ graficul e deasupra axei $Ox$, deci aria este chiar integrala definită a lui $f$ de la $a$ la $b$."
- },
- {
-  "id": "aplicatii-arii-si-volume-002",
-  "tip": "simplu",
-  "intrebare": "Dacă $f\\leq0$ pe $[a;b]$, aria figurii dintre grafic și axa $Ox$ este:",
-  "variante": [
-   "$-\\int_a^bf(x)\\,dx$",
-   "$0$",
-   "$\\int_a^bf(x)\\,dx$",
-   "$\\pi\\int_a^bf(x)\\,dx$"
-  ],
-  "corect": 0,
-  "explicatie": "Dacă $f\\leq0$, integrala iese negativă, dar aria nu poate fi negativă; de aceea punem semnul minus în față."
- },
- {
-  "id": "aplicatii-arii-si-volume-003",
-  "tip": "simplu",
-  "intrebare": "Aria dintre graficele $f$ și $g$, cu $f\\geq g$, este:",
-  "variante": [
-   "$\\int_a^b(g-f)\\,dx$ cu $f\\geq g$",
-   "$\\int_a^b(f-g)\\,dx$",
-   "$\\int_a^bf\\,dx\\cdot\\int_a^bg\\,dx$",
-   "$\\int_a^b(f+g)\\,dx$"
-  ],
-  "corect": 1,
-  "explicatie": "Aria dintre două grafice este integrala diferenței dintre funcția de sus și cea de jos: $f-g\\geq0$."
- },
- {
-  "id": "aplicatii-arii-si-volume-004",
-  "tip": "simplu",
-  "intrebare": "Care este formula volumului corpului obținut prin rotirea lui $f$ în jurul axei $Ox$?",
-  "variante": [
-   "$V=\\frac{\\pi}{3}\\int_a^bf(x)\\,dx$",
-   "$V=\\pi\\int_a^bf^2(x)\\,dx$",
-   "$V=\\pi\\int_a^bf(x)\\,dx$",
-   "$V=\\int_a^bf^2(x)\\,dx$"
-  ],
-  "corect": 1,
-  "explicatie": "Corpul de rotație se obține însumând discuri de rază $f(x)$ și arie $\\pi f^2(x)$, deci $V=\\pi\\int_a^bf^2(x)\\,dx$."
- },
- {
-  "id": "aplicatii-arii-si-volume-005",
-  "tip": "simplu",
-  "intrebare": "Ce se ridică la pătrat în formula volumului de rotație?",
-  "variante": [
-   "funcția $f(x)$",
-   "$dx$",
-   "niciun termen",
-   "limitele $a$ și $b$"
-  ],
-  "corect": 0,
-  "explicatie": "În formula volumului ridicăm la pătrat funcția $f(x)$, fiindcă este raza discului, iar aria discului e $\\pi r^2$."
- },
- {
-  "id": "aplicatii-arii-si-volume-006",
-  "tip": "simplu",
-  "intrebare": "Cât este aria sub $y=3$, între $x=0$ și $x=4$?",
-  "variante": [
-   "$3$",
-   "$7$",
-   "$4$",
-   "$12$"
-  ],
-  "corect": 3,
-  "explicatie": "Aria este un dreptunghi de laturi $4$ și $3$: $\\int_0^43\\,dx=3\\cdot4=12$."
- },
- {
-  "id": "aplicatii-arii-si-volume-007",
-  "tip": "simplu",
-  "intrebare": "Cât este aria sub $y=x$, între $x=0$ și $x=2$?",
-  "variante": [
-   "$2$",
-   "$4$",
-   "$\\frac12$",
-   "$1$"
-  ],
-  "corect": 0,
-  "explicatie": "Aria este un triunghi cu baza $2$ și înălțimea $2$: $\\int_0^2x\\,dx=\\frac{x^2}{2}\\Big|_0^2=2$."
- },
- {
-  "id": "aplicatii-arii-si-volume-008",
-  "tip": "simplu",
-  "intrebare": "Cât este aria sub $y=2x$, între $x=0$ și $x=1$?",
-  "variante": [
-   "$2$",
-   "$\\frac12$",
-   "$1$",
-   "$0$"
-  ],
-  "corect": 2,
-  "explicatie": "$\\int_0^12x\\,dx=x^2\\Big|_0^1=1-0=1$ (triunghi cu baza $1$ și înălțimea $2$, deci aria $1$)."
- },
- {
-  "id": "aplicatii-arii-si-volume-011",
-  "tip": "simplu",
-  "intrebare": "Cum aflăm limitele integralei pentru aria dintre $y=x^2$ și $y=x$?",
-  "variante": [
-   "rezolvăm $x=1$",
-   "rezolvăm $x^2=0$",
-   "rezolvăm $x^2=x$ (intersecțiile)",
-   "le alegem oricum"
-  ],
-  "corect": 2,
-  "explicatie": "Limitele integralei sunt abscisele punctelor de intersecție, deci rezolvăm $x^2=x$, adică $x=0$ și $x=1$."
- },
- {
-  "id": "aplicatii-arii-si-volume-012",
-  "tip": "simplu",
-  "intrebare": "La rotația lui $y=x$ în jurul lui $Ox$, între $0$ și $1$, avem:",
-  "variante": [
-   "$V=\\int_0^1x^2\\,dx$",
-   "$V=\\pi\\int_0^1x^2\\,dx$",
-   "$V=\\pi\\int_0^1x\\,dx$",
-   "$V=\\pi\\int_0^1\\sqrt{x}\\,dx$"
-  ],
-  "corect": 1,
-  "explicatie": "Cu $f(x)=x$ avem $f^2(x)=x^2$, deci $V=\\pi\\int_0^1x^2\\,dx$."
- },
- {
-  "id": "aplicatii-arii-si-volume-013",
-  "tip": "simplu",
-  "intrebare": "La rotația lui $y=2$ în jurul lui $Ox$, între $0$ și $3$, avem:",
-  "variante": [
-   "$V=\\int_0^34\\,dx$",
-   "$V=\\pi\\int_0^34\\,dx$",
-   "$V=\\pi\\int_0^3 2x\\,dx$",
-   "$V=\\pi\\int_0^32\\,dx$"
-  ],
-  "corect": 1,
-  "explicatie": "Cu $f(x)=2$ avem $f^2(x)=4$, deci $V=\\pi\\int_0^34\\,dx$."
- },
- {
-  "id": "aplicatii-arii-si-volume-016",
-  "tip": "simplu",
-  "intrebare": "Ce corp se obține prin rotirea lui $y=r$ (constantă) în jurul lui $Ox$?",
-  "variante": [
-   "con",
-   "cub",
-   "sferă",
-   "cilindru"
-  ],
-  "corect": 3,
-  "explicatie": "Rotind o dreaptă orizontală $y=r$ în jurul lui $Ox$, fiecare secțiune e un disc de rază $r$: obținem un cilindru."
- },
- {
-  "id": "aplicatii-arii-si-volume-017",
-  "tip": "simplu",
-  "intrebare": "Ce corp se obține prin rotirea lui $y=x$ în jurul lui $Ox$?",
-  "variante": [
-   "sferă",
-   "cilindru",
-   "piramidă",
-   "con"
-  ],
-  "corect": 3,
-  "explicatie": "Rotind dreapta $y=x$ în jurul lui $Ox$, raza crește liniar de la $0$: obținem un con."
- },
- {
-  "id": "aplicatii-arii-si-volume-018",
-  "tip": "simplu",
-  "intrebare": "Dacă graficul trece sub axa $Ox$ pe o parte din interval, aria totală se află:",
-  "variante": [
-   "calculând doar $\\int_a^bf\\,dx$",
-   "înmulțind cu $\\pi$",
-   "luând doar partea pozitivă",
-   "separat pe fiecare parte, cu semnul corect"
-  ],
-  "corect": 3,
-  "explicatie": "Aria nu se compensează cu semne: calculăm separat părțile de deasupra și de sub $Ox$, fiecare cu semnul corect (modul)."
- },
- {
-  "id": "aplicatii-arii-si-volume-019",
-  "tip": "multiplu",
-  "intrebare": "Care formule sunt corecte?",
-  "variante": [
-   "$V=\\pi\\int_a^bf^2\\,dx$",
-   "$S=\\pi\\int_a^bf\\,dx$",
-   "$S=\\int_a^bf\\,dx$ (pentru $f\\geq0$)",
-   "$V=\\int_a^bf^2\\,dx$"
-  ],
-  "corect": [
-   0,
-   2
-  ],
-  "explicatie": "Volumul de rotație este $\\pi\\int f^2$, iar aria pentru $f\\geq0$ este $\\int f$. Celelalte variante au formule greșite."
- },
- {
-  "id": "aplicatii-arii-si-volume-020",
-  "tip": "multiplu",
-  "intrebare": "Ce trebuie să știm ca să scriem integrala pentru arie?",
-  "variante": [
-   "limitele $a$ și $b$",
-   "funcția",
-   "raza sferei",
-   "volumul corpului"
-  ],
-  "corect": [
-   0,
-   1
-  ],
-  "explicatie": "Pentru integrală avem nevoie de funcția de integrat și de capetele intervalului, $a$ și $b$."
- },
- {
-  "id": "aplicatii-arii-si-volume-gar1",
-  "tip": "simplu",
-  "intrebare": "Care integrală dă aria hașurată de sub $y=x^2$?",
-  "variante": [
-   "$\\int_0^2x^2\\,dx$",
-   "$\\int_0^4x^2\\,dx$",
-   "$\\int_{-1}^{2}x^2\\,dx$",
-   "$\\pi\\int_0^2x^4\\,dx$"
-  ],
-  "corect": 0,
-  "imagine": "data/imagini/g-ar1.svg",
-  "explicatie": "Pe grafic aria e între $x=0$ și $x=2$, sub parabola $y=x^2$, deci integrăm $x^2$ de la $0$ la $2$."
- },
- {
-  "id": "aplicatii-arii-si-volume-gar2",
-  "tip": "simplu",
-  "intrebare": "Care integrală dă aria hașurată de sub $y=\\cos x$?",
-  "variante": [
-   "$\\int_0^{\\pi/2}\\cos x\\,dx$",
-   "$\\int_0^{\\pi}\\cos x\\,dx$",
-   "$\\int_0^{\\pi/2}\\sin x\\,dx$",
-   "$\\pi\\int_0^{\\pi/2}\\cos x\\,dx$"
-  ],
-  "corect": 0,
-  "imagine": "data/imagini/g-ar2.svg",
-  "explicatie": "Aria începe la $x=0$ și se oprește la $x=\\frac{\\pi}{2}$, unde $\\cos x$ ajunge la $0$: integrăm $\\cos x$ pe $[0;\\frac{\\pi}{2}]$."
- },
- {
-  "id": "aplicatii-arii-si-volume-gar3",
-  "tip": "simplu",
-  "intrebare": "Aria hașurată de sub $y=x$ este aria unui triunghi. Care integrală o exprimă?",
-  "variante": [
-   "$\\int_0^3x\\,dx$",
-   "$\\int_0^3x^2\\,dx$",
-   "$\\int_0^1x\\,dx$",
-   "$\\int_3^0x\\,dx$"
-  ],
-  "corect": 0,
-  "imagine": "data/imagini/g-ar3.svg",
-  "explicatie": "Triunghiul e delimitat de dreapta $y=x$, axa $Ox$ și $x=3$, deci aria este $\\int_0^3x\\,dx$ (adică $\\frac92$)."
- },
- {
-  "id": "aplicatii-arii-si-volume-gar4",
-  "tip": "simplu",
-  "intrebare": "Care integrală dă aria hașurată de sub $y=\\sqrt{x}$?",
-  "variante": [
-   "$\\int_0^4\\sqrt{x}\\,dx$",
-   "$\\int_0^2\\sqrt{x}\\,dx$",
-   "$\\int_0^4x^2\\,dx$",
-   "$\\pi\\int_0^4x\\,dx$"
-  ],
-  "corect": 0,
-  "imagine": "data/imagini/g-ar4.svg",
-  "explicatie": "Aria hașurată e de la $x=0$ la $x=4$, sub curba $y=\\sqrt{x}$, deci integrăm $\\sqrt{x}$ de la $0$ la $4$."
- }
+  {
+    "id": "aplicatii-arii-si-volume-m01",
+    "tip": "simplu",
+    "intrebare": "Cum aflăm aria de sub graficul lui $f\\geq0$, între $x=a$ și $x=b$?",
+    "variante": [
+      "$\\int_a^bf(x)\\,dx$",
+      "$\\int_a^bf^2(x)\\,dx$",
+      "$f(b)-f(a)$",
+      "$\\pi\\int_a^bf(x)\\,dx$"
+    ],
+    "corect": 0,
+    "explicatie": "Pentru $f\\geq0$ graficul e deasupra axei $Ox$, deci aria este chiar integrala definită a lui $f$ de la $a$ la $b$."
+  },
+  {
+    "id": "aplicatii-arii-si-volume-m02",
+    "tip": "simplu",
+    "intrebare": "Dacă $f\\leq0$ pe $[a;b]$, aria figurii dintre grafic și axa $Ox$ este:",
+    "variante": [
+      "$-\\int_a^bf(x)\\,dx$",
+      "$0$",
+      "$\\int_a^bf(x)\\,dx$",
+      "$\\pi\\int_a^bf(x)\\,dx$"
+    ],
+    "corect": 0,
+    "explicatie": "Dacă $f\\leq0$, integrala iese negativă, dar aria nu poate fi negativă; de aceea punem semnul minus în față."
+  },
+  {
+    "id": "aplicatii-arii-si-volume-m03",
+    "tip": "simplu",
+    "intrebare": "Aria dintre graficele $f$ și $g$, cu $f\\geq g$, este:",
+    "variante": [
+      "$\\int_a^b(g-f)\\,dx$ cu $f\\geq g$",
+      "$\\int_a^b(f-g)\\,dx$",
+      "$\\int_a^bf\\,dx\\cdot\\int_a^bg\\,dx$",
+      "$\\int_a^b(f+g)\\,dx$"
+    ],
+    "corect": 1,
+    "explicatie": "Aria dintre două grafice este integrala diferenței dintre funcția de sus și cea de jos: $f-g\\geq0$."
+  },
+  {
+    "id": "aplicatii-arii-si-volume-m04",
+    "tip": "simplu",
+    "intrebare": "Care este formula volumului corpului obținut prin rotirea lui $f$ în jurul axei $Ox$?",
+    "variante": [
+      "$V=\\frac{\\pi}{3}\\int_a^bf(x)\\,dx$",
+      "$V=\\pi\\int_a^bf^2(x)\\,dx$",
+      "$V=\\pi\\int_a^bf(x)\\,dx$",
+      "$V=\\int_a^bf^2(x)\\,dx$"
+    ],
+    "corect": 1,
+    "explicatie": "Corpul de rotație se obține însumând discuri de rază $f(x)$ și arie $\\pi f^2(x)$, deci $V=\\pi\\int_a^bf^2(x)\\,dx$."
+  },
+  {
+    "id": "aplicatii-arii-si-volume-m05",
+    "tip": "simplu",
+    "intrebare": "Cât este aria sub $y=3$, între $x=0$ și $x=4$?",
+    "variante": [
+      "$3$",
+      "$7$",
+      "$4$",
+      "$12$"
+    ],
+    "corect": 3,
+    "explicatie": "Aria este un dreptunghi de laturi $4$ și $3$: $\\int_0^43\\,dx=3\\cdot4=12$."
+  },
+  {
+    "id": "aplicatii-arii-si-volume-m06",
+    "tip": "simplu",
+    "intrebare": "Cât este aria sub $y=x$, între $x=0$ și $x=2$?",
+    "variante": [
+      "$2$",
+      "$4$",
+      "$\\frac12$",
+      "$1$"
+    ],
+    "corect": 0,
+    "explicatie": "Aria este un triunghi cu baza $2$ și înălțimea $2$: $\\int_0^2x\\,dx=\\frac{x^2}{2}\\Big|_0^2=2$."
+  },
+  {
+    "id": "aplicatii-arii-si-volume-m07",
+    "tip": "simplu",
+    "intrebare": "Cât este aria sub $y=2x$, între $x=0$ și $x=1$?",
+    "variante": [
+      "$2$",
+      "$\\frac12$",
+      "$1$",
+      "$0$"
+    ],
+    "corect": 2,
+    "explicatie": "$\\int_0^12x\\,dx=x^2\\Big|_0^1=1-0=1$ (triunghi cu baza $1$ și înălțimea $2$, deci aria $1$)."
+  },
+  {
+    "id": "aplicatii-arii-si-volume-m08",
+    "tip": "simplu",
+    "intrebare": "La rotația lui $y=x$ în jurul lui $Ox$, între $0$ și $1$, avem:",
+    "variante": [
+      "$V=\\int_0^1x^2\\,dx$",
+      "$V=\\pi\\int_0^1x^2\\,dx$",
+      "$V=\\pi\\int_0^1x\\,dx$",
+      "$V=\\pi\\int_0^1\\sqrt{x}\\,dx$"
+    ],
+    "corect": 1,
+    "explicatie": "Cu $f(x)=x$ avem $f^2(x)=x^2$, deci $V=\\pi\\int_0^1x^2\\,dx$."
+  },
+  {
+    "id": "aplicatii-arii-si-volume-m09",
+    "tip": "simplu",
+    "intrebare": "La rotația lui $y=2$ în jurul lui $Ox$, între $0$ și $3$, avem:",
+    "variante": [
+      "$V=\\int_0^34\\,dx$",
+      "$V=\\pi\\int_0^34\\,dx$",
+      "$V=\\pi\\int_0^3 2x\\,dx$",
+      "$V=\\pi\\int_0^32\\,dx$"
+    ],
+    "corect": 1,
+    "explicatie": "Cu $f(x)=2$ avem $f^2(x)=4$, deci $V=\\pi\\int_0^34\\,dx$."
+  },
+  {
+    "id": "aplicatii-arii-si-volume-m10",
+    "tip": "simplu",
+    "intrebare": "Ce corp se obține prin rotirea lui $y=r$ (constantă) în jurul lui $Ox$?",
+    "variante": [
+      "con",
+      "cub",
+      "sferă",
+      "cilindru"
+    ],
+    "corect": 3,
+    "explicatie": "Rotind o dreaptă orizontală $y=r$ în jurul lui $Ox$, fiecare secțiune e un disc de rază $r$: obținem un cilindru."
+  },
+  {
+    "id": "aplicatii-arii-si-volume-m11",
+    "tip": "simplu",
+    "intrebare": "Ce corp se obține prin rotirea lui $y=x$ în jurul lui $Ox$?",
+    "variante": [
+      "sferă",
+      "cilindru",
+      "piramidă",
+      "con"
+    ],
+    "corect": 3,
+    "explicatie": "Rotind dreapta $y=x$ în jurul lui $Ox$, raza crește liniar de la $0$: obținem un con."
+  },
+  {
+    "id": "aplicatii-arii-si-volume-m12",
+    "tip": "multiplu",
+    "intrebare": "Care formule sunt corecte?",
+    "variante": [
+      "$V=\\pi\\int_a^bf^2\\,dx$",
+      "$S=\\pi\\int_a^bf\\,dx$",
+      "$S=\\int_a^bf\\,dx$ (pentru $f\\geq0$)",
+      "$V=\\int_a^bf^2\\,dx$"
+    ],
+    "corect": [
+      0,
+      2
+    ],
+    "explicatie": "Volumul de rotație este $\\pi\\int f^2$, iar aria pentru $f\\geq0$ este $\\int f$. Celelalte variante au formule greșite."
+  },
+  {
+    "id": "aplicatii-arii-si-volume-m13",
+    "tip": "simplu",
+    "intrebare": "Care integrală dă aria hașurată de sub $y=x^2$?",
+    "variante": [
+      "$\\int_0^2x^2\\,dx$",
+      "$\\int_0^4x^2\\,dx$",
+      "$\\int_{-1}^{2}x^2\\,dx$",
+      "$\\pi\\int_0^2x^4\\,dx$"
+    ],
+    "corect": 0,
+    "imagine": "data/imagini/g-ar1.svg",
+    "explicatie": "Pe grafic aria e între $x=0$ și $x=2$, sub parabola $y=x^2$, deci integrăm $x^2$ de la $0$ la $2$."
+  },
+  {
+    "id": "aplicatii-arii-si-volume-m14",
+    "tip": "simplu",
+    "intrebare": "Care integrală dă aria hașurată de sub $y=\\cos x$?",
+    "variante": [
+      "$\\int_0^{\\pi/2}\\cos x\\,dx$",
+      "$\\int_0^{\\pi}\\cos x\\,dx$",
+      "$\\int_0^{\\pi/2}\\sin x\\,dx$",
+      "$\\pi\\int_0^{\\pi/2}\\cos x\\,dx$"
+    ],
+    "corect": 0,
+    "imagine": "data/imagini/g-ar2.svg",
+    "explicatie": "Aria începe la $x=0$ și se oprește la $x=\\frac{\\pi}{2}$, unde $\\cos x$ ajunge la $0$: integrăm $\\cos x$ pe $[0;\\frac{\\pi}{2}]$."
+  },
+  {
+    "id": "aplicatii-arii-si-volume-m15",
+    "tip": "simplu",
+    "intrebare": "Aria hașurată de sub $y=x$ este aria unui triunghi. Care integrală o exprimă?",
+    "variante": [
+      "$\\int_0^3x\\,dx$",
+      "$\\int_0^3x^2\\,dx$",
+      "$\\int_0^1x\\,dx$",
+      "$\\int_3^0x\\,dx$"
+    ],
+    "corect": 0,
+    "imagine": "data/imagini/g-ar3.svg",
+    "explicatie": "Triunghiul e delimitat de dreapta $y=x$, axa $Ox$ și $x=3$, deci aria este $\\int_0^3x\\,dx$ (adică $\\frac92$)."
+  },
+  {
+    "id": "aplicatii-arii-si-volume-m16",
+    "tip": "simplu",
+    "intrebare": "Care integrală dă aria hașurată de sub $y=\\sqrt{x}$?",
+    "variante": [
+      "$\\int_0^4\\sqrt{x}\\,dx$",
+      "$\\int_0^2\\sqrt{x}\\,dx$",
+      "$\\int_0^4x^2\\,dx$",
+      "$\\pi\\int_0^4x\\,dx$"
+    ],
+    "corect": 0,
+    "imagine": "data/imagini/g-ar4.svg",
+    "explicatie": "Aria hașurată e de la $x=0$ la $x=4$, sub curba $y=\\sqrt{x}$, deci integrăm $\\sqrt{x}$ de la $0$ la $4$."
+  },
+  {
+    "id": "aplicatii-arii-si-volume-m17",
+    "tip": "simplu",
+    "intrebare": "Aria de sub $y=x^2$, între $x=0$ și $x=3$, este:",
+    "variante": [
+      "$3$",
+      "$9$",
+      "$6$",
+      "$27$"
+    ],
+    "corect": 1,
+    "explicatie": "$\\dfrac{x^3}3$ de la $0$ la $3$."
+  },
+  {
+    "id": "aplicatii-arii-si-volume-m18",
+    "tip": "simplu",
+    "intrebare": "Aria de sub $y=4$, între $x=1$ și $x=3$, este:",
+    "variante": [
+      "$8$",
+      "$16$",
+      "$4$",
+      "$12$"
+    ],
+    "corect": 0,
+    "explicatie": "$4x$ de la $1$ la $3$: $12-4=8$."
+  }
 ]
